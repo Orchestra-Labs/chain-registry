@@ -1,6 +1,6 @@
 {
   "sha": "faa9bfb64c9d3fc2ee2384216180c39a3e66e24c",
-  "lastUpdated": "2026-11-28T03:09:53.770Z",
+  "lastUpdated": "2026-11-29T03:09:41.394Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -23266,7 +23266,7 @@
         },
         "66": {
           "chain_name": "okt",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.okex.com/okc",
           "network_level": "mainnet",
           "pretty_name": "OKXChain Mainnet",
@@ -23306,9 +23306,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -24579,7 +24579,7 @@
         },
         "88": {
           "chain_name": "vic",
-          "status": "killed",
+          "status": "live",
           "website": "https://viction.xyz",
           "network_level": "mainnet",
           "pretty_name": "Viction",
@@ -24609,9 +24609,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -47267,7 +47267,7 @@
         },
         "1062": {
           "chain_name": "bighive",
-          "status": "killed",
+          "status": "live",
           "website": "https://bighive-beets.com",
           "network_level": "mainnet",
           "pretty_name": "Bighive Mainnet",
@@ -47304,9 +47304,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -51807,7 +51807,7 @@
         },
         "1425": {
           "chain_name": "onino",
-          "status": "live",
+          "status": "killed",
           "website": "https://onino.io",
           "network_level": "mainnet",
           "pretty_name": "ONINO Mainnet",
@@ -51847,8 +51847,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -58463,7 +58462,7 @@
         },
         "2099": {
           "chain_name": "pikochain",
-          "status": "killed",
+          "status": "live",
           "website": "https://pikochain.serveousercontent.com",
           "network_level": "mainnet",
           "pretty_name": "PikoChain",
@@ -58493,9 +58492,9 @@
           "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_pikochain.jpg",
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -63944,7 +63943,7 @@
         },
         "3210": {
           "chain_name": "avi-os",
-          "status": "live",
+          "status": "killed",
           "website": "https://os.avicoin.org",
           "network_level": "mainnet",
           "pretty_name": "AVI OS",
@@ -63983,8 +63982,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -90467,7 +90465,7 @@
         },
         "10011": {
           "chain_name": "DeepSafe",
-          "status": "live",
+          "status": "killed",
           "website": "https://deepsafe.network/",
           "network_level": "mainnet",
           "pretty_name": "DeepSafe Beta Mainnet",
@@ -90497,9 +90495,9 @@
           "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_deepsafe.jpg",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -123233,7 +123231,7 @@
         },
         "140586": {
           "chain_name": "bexchain",
-          "status": "live",
+          "status": "killed",
           "website": "https://bexchain.com",
           "network_level": "mainnet",
           "pretty_name": "BEXChain",
@@ -139043,7 +139041,7 @@
         },
         "65000000": {
           "chain_name": "aut",
-          "status": "killed",
+          "status": "live",
           "website": "https://autonity.org/",
           "network_level": "mainnet",
           "pretty_name": "Autonity Mainnet",
@@ -139092,7 +139090,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -149065,7 +149064,7 @@
         },
         "296": {
           "chain_name": "hedera-testnet",
-          "status": "live",
+          "status": "killed",
           "website": "https://hedera.com",
           "network_level": "testnet",
           "pretty_name": "Hedera Testnet",
@@ -149103,9 +149102,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -173584,7 +173583,7 @@
         },
         "6060": {
           "chain_name": "BCH",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.versatizecoin.com/",
           "network_level": "testnet",
           "pretty_name": "BC Hyper Chain Testnet",
@@ -173621,9 +173620,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -203464,7 +203463,7 @@
         },
         "153871": {
           "chain_name": "orqus-testnet",
-          "status": "killed",
+          "status": "live",
           "website": "https://orqus.io",
           "network_level": "testnet",
           "pretty_name": "Orqus Testnet",
@@ -216189,9 +216188,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
