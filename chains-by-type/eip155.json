@@ -1,6 +1,6 @@
 {
-  "sha": "faa9bfb64c9d3fc2ee2384216180c39a3e66e24c",
-  "lastUpdated": "2026-12-02T03:11:14.413Z",
+  "sha": "c4d98a8494126d7811a59a45ea176cf2d5cdb493",
+  "lastUpdated": "2026-12-03T03:09:48.770Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -14912,7 +14912,7 @@
         },
         "2": {
           "chain_name": "exp",
-          "status": "killed",
+          "status": "live",
           "website": "https://expanse.tech",
           "network_level": "mainnet",
           "pretty_name": "Expanse Network",
@@ -19363,7 +19363,7 @@
         },
         "15": {
           "chain_name": "diode",
-          "status": "live",
+          "status": "killed",
           "website": "https://diode.io/prenet",
           "network_level": "mainnet",
           "pretty_name": "Diode Prenet",
@@ -23025,7 +23025,7 @@
         },
         "60": {
           "chain_name": "go",
-          "status": "killed",
+          "status": "live",
           "website": "https://gochain.io",
           "network_level": "mainnet",
           "pretty_name": "GoChain",
@@ -23062,9 +23062,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -28667,7 +28667,7 @@
         },
         "138": {
           "chain_name": "dfio-meta-main",
-          "status": "live",
+          "status": "killed",
           "website": "https://d-bis.org",
           "network_level": "mainnet",
           "pretty_name": "Defi Oracle Meta Mainnet",
@@ -28721,9 +28721,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -29939,7 +29939,7 @@
         },
         "168": {
           "chain_name": "aioz",
-          "status": "live",
+          "status": "killed",
           "website": "https://aioz.network",
           "network_level": "mainnet",
           "pretty_name": "AIOZ Network",
@@ -29977,9 +29977,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -30458,7 +30458,7 @@
         },
         "179": {
           "chain_name": "abey",
-          "status": "killed",
+          "status": "live",
           "website": "https://abey.com",
           "network_level": "mainnet",
           "pretty_name": "Abey Mainnet",
@@ -30495,9 +30495,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -33210,7 +33210,7 @@
         },
         "238": {
           "chain_name": "blast",
-          "status": "live",
+          "status": "killed",
           "website": "https://docs.blastchain.org",
           "network_level": "mainnet",
           "pretty_name": "Blast Mainnet",
@@ -33247,9 +33247,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -33696,10 +33696,11 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
-              ]
+                "ethereum-lists"
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": true,
@@ -36605,7 +36606,7 @@
         "329": {
           "chain_name": "virbicoin",
           "status": "live",
-          "website": "https://vbc.digitalregion.jp",
+          "website": "https://www.virbicoin.com",
           "network_level": "mainnet",
           "pretty_name": "VirBiCoin",
           "chain_type": "eip155",
@@ -36626,8 +36627,8 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.digitalregion.jp",
-              "provider": "digitalregion"
+              "address": "https://rpc.virbicoin.com",
+              "provider": "virbicoin"
             }
           ],
           "rest_uris": [],
@@ -36635,8 +36636,8 @@
           "explorers": [
             {
               "kind": "VirBiCoin Explorer",
-              "url": "https://explorer.digitalregion.jp",
-              "tx_page": "https://explorer.digitalregion.jp/tx/${txHash}"
+              "url": "https://explorer.virbicoin.com",
+              "tx_page": "https://explorer.virbicoin.com/tx/${txHash}"
             }
           ],
           "verification": {
@@ -38636,6 +38637,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -38707,6 +38709,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -41207,7 +41210,7 @@
         },
         "648": {
           "chain_name": "ace",
-          "status": "killed",
+          "status": "live",
           "website": "https://ace.fusionist.io/",
           "network_level": "mainnet",
           "pretty_name": "Endurance Smart Chain Mainnet",
@@ -41243,9 +41246,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -42006,7 +42009,7 @@
         },
         "717": {
           "chain_name": "l7c",
-          "status": "killed",
+          "status": "live",
           "website": "https://l7c.ai",
           "network_level": "mainnet",
           "pretty_name": "L7C",
@@ -42038,7 +42041,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -44948,7 +44952,7 @@
         },
         "944": {
           "chain_name": "zigchain",
-          "status": "killed",
+          "status": "live",
           "website": "https://zigchain.com/",
           "network_level": "mainnet",
           "pretty_name": "ZIGChain",
@@ -44984,9 +44988,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -51303,7 +51307,7 @@
         },
         "1370": {
           "chain_name": "RAMA",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.ramestta.com",
           "network_level": "mainnet",
           "pretty_name": "Ramestta Mainnet",
@@ -51344,9 +51348,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -56821,7 +56825,7 @@
         },
         "1989": {
           "chain_name": "lydia",
-          "status": "live",
+          "status": "killed",
           "website": "https://raas.gelato.network/rollups/details/public/lydia-coin",
           "network_level": "mainnet",
           "pretty_name": "Lydia Coin",
@@ -56850,9 +56854,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -60330,6 +60334,77 @@
               "price": 0,
               "originDenom": "wei",
               "originChainId": "2310",
+              "tokenType": "native"
+            }
+          }
+        },
+        "2325": {
+          "chain_name": "mcn",
+          "status": "live",
+          "website": "https://mcnblockchain.com",
+          "network_level": "mainnet",
+          "pretty_name": "MCN Blockchain",
+          "chain_type": "eip155",
+          "chain_id": "2325",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://rpc.mcnblockchain.com",
+              "provider": "mcnblockchain"
+            }
+          ],
+          "rest_uris": [],
+          "explorers": [
+            {
+              "kind": "MCNScan",
+              "url": "https://mcnscan.org",
+              "tx_page": "https://mcnscan.org/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "chainlist.org",
+                "slip44"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "",
+              "symbol": "MCN",
+              "name": "MCN",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "MCN Blockchain",
+              "chainId": "2325",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "2325",
               "tokenType": "native"
             }
           }
@@ -71639,7 +71714,7 @@
         },
         "5464": {
           "chain_name": "sagaevm",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.saga.xyz",
           "network_level": "mainnet",
           "pretty_name": "SagaEVM",
@@ -71676,9 +71751,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -71711,7 +71786,7 @@
         },
         "5511": {
           "chain_name": "PP",
-          "status": "killed",
+          "status": "live",
           "website": "https://pointpay.io",
           "network_level": "mainnet",
           "pretty_name": "PointPay Mainnet",
@@ -71748,9 +71823,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -76380,6 +76455,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -77998,7 +78074,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -88092,9 +88169,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -88364,9 +88441,9 @@
           "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_shidochain.jpg",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -94651,7 +94728,7 @@
         },
         "15551": {
           "chain_name": "loop",
-          "status": "killed",
+          "status": "live",
           "website": "http://theloopnetwork.org/",
           "network_level": "mainnet",
           "pretty_name": "LoopNetwork Mainnet",
@@ -94683,7 +94760,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -100259,6 +100337,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -103566,6 +103645,77 @@
               "price": 0,
               "originDenom": "wei",
               "originChainId": "40000",
+              "tokenType": "native"
+            }
+          }
+        },
+        "41234": {
+          "chain_name": "bwsc",
+          "status": "live",
+          "website": "https://www.bluewolfchain.com",
+          "network_level": "mainnet",
+          "pretty_name": "Bluewolfchain Mainnet",
+          "chain_type": "eip155",
+          "chain_id": "41234",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://syncblock.network/evm",
+              "provider": "syncblock"
+            }
+          ],
+          "rest_uris": [],
+          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_bluewolfchain.jpg",
+          "explorers": [
+            {
+              "kind": "Bluewolfchain Explorer",
+              "url": "https://syncblock.network/evm/explorer",
+              "tx_page": "https://syncblock.network/evm/explorer/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "names"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "https://icons.llamao.fi/icons/chains/rsz_bluewolfchain.jpg",
+              "symbol": "BWSC",
+              "name": "Bluewolfchain",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "Bluewolfchain Mainnet",
+              "chainId": "41234",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "41234",
               "tokenType": "native"
             }
           }
@@ -111331,6 +111481,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -116814,7 +116965,7 @@
         },
         "72020": {
           "chain_name": "eav7",
-          "status": "live",
+          "status": "killed",
           "website": "https://eavscan.com",
           "network_level": "mainnet",
           "pretty_name": "EAV7",
@@ -116851,9 +117002,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -123283,6 +123434,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -125197,7 +125349,7 @@
         },
         "200901": {
           "chain_name": "btr",
-          "status": "live",
+          "status": "killed",
           "website": "https://docs.bitlayer.org/",
           "network_level": "mainnet",
           "pretty_name": "Bitlayer Mainnet",
@@ -125247,9 +125399,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -126957,7 +127109,7 @@
         },
         "271828": {
           "chain_name": "datachain",
-          "status": "live",
+          "status": "killed",
           "website": "https://datachain.network",
           "network_level": "mainnet",
           "pretty_name": "Datachain Rope",
@@ -126998,9 +127150,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -135136,6 +135288,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -137048,7 +137201,7 @@
         },
         "12082025": {
           "chain_name": "onfachain",
-          "status": "live",
+          "status": "killed",
           "website": "https://onfachain.com",
           "network_level": "mainnet",
           "pretty_name": "ONFA Chain Mainnet",
@@ -137093,9 +137246,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -138120,7 +138273,7 @@
         },
         "20240603": {
           "chain_name": "dbkchain",
-          "status": "live",
+          "status": "killed",
           "website": "https://docs.dbkchain.io",
           "network_level": "mainnet",
           "pretty_name": "DBK Chain",
@@ -138157,9 +138310,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -147730,9 +147883,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -203770,9 +203923,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
