@@ -1,6 +1,6 @@
 {
   "sha": "a96da9911ac69d7a5ab97b4f7795dfe32a4b090c",
-  "lastUpdated": "2026-12-09T17:21:05.608Z",
+  "lastUpdated": "2026-12-09T20:47:17.504Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -29,24 +29,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://api.mycryptoapi.com/eth",
-              "provider": "mycryptoapi"
-            },
-            {
-              "address": "https://cloudflare-eth.com",
-              "provider": "cloudflare-eth"
-            },
-            {
               "address": "https://ethereum-rpc.publicnode.com",
               "provider": "publicnode"
             },
             {
               "address": "https://mainnet.gateway.tenderly.co",
               "provider": "tenderly"
-            },
-            {
-              "address": "https://rpc.blocknative.com/boost",
-              "provider": "blocknative"
             },
             {
               "address": "https://rpc.flashbots.net",
@@ -19260,6 +19248,14 @@
               "provider": "flare"
             },
             {
+              "address": "https://rpc.ankr.com/flare",
+              "provider": "ankr"
+            },
+            {
+              "address": "https://rpc.au.cc/flare",
+              "provider": "au"
+            },
+            {
               "address": "https://flare.rpc.thirdweb.com",
               "provider": "thirdweb"
             },
@@ -19268,20 +19264,12 @@
               "provider": "etherspot"
             },
             {
-              "address": "https://rpc.ankr.com/flare",
-              "provider": "ankr"
-            },
-            {
               "address": "https://01-gravelines-003-01.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
             {
               "address": "https://01-vinthill-003-02.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
-            },
-            {
-              "address": "https://rpc.au.cc/flare",
-              "provider": "au"
             },
             {
               "address": "https://flare.enosys.global/ext/C/rpc",
@@ -19363,7 +19351,7 @@
         },
         "15": {
           "chain_name": "diode",
-          "status": "live",
+          "status": "killed",
           "website": "https://diode.io/prenet",
           "network_level": "mainnet",
           "pretty_name": "Diode Prenet",
@@ -19518,6 +19506,10 @@
               "provider": "flare"
             },
             {
+              "address": "https://rpc.au.cc/songbird",
+              "provider": "au"
+            },
+            {
               "address": "https://01-gravelines-006-01.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
@@ -19528,10 +19520,6 @@
             {
               "address": "https://02-tokyo-006-03.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
-            },
-            {
-              "address": "https://rpc.au.cc/songbird",
-              "provider": "au"
             },
             {
               "address": "https://songbird.enosys.global/ext/C/rpc",
@@ -20834,18 +20822,6 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://erpc.xinfin.network",
-              "provider": "xinfin"
-            },
-            {
-              "address": "https://rpc.xinfin.network",
-              "provider": "xinfin"
-            },
-            {
-              "address": "https://rpc1.xinfin.network",
-              "provider": "xinfin"
-            },
-            {
               "address": "https://rpc.xdcrpc.com",
               "provider": "xdcrpc"
             },
@@ -20856,6 +20832,18 @@
             {
               "address": "https://rpc.ankr.com/xdc",
               "provider": "ankr"
+            },
+            {
+              "address": "https://erpc.xinfin.network",
+              "provider": "xinfin"
+            },
+            {
+              "address": "https://rpc.xinfin.network",
+              "provider": "xinfin"
+            },
+            {
+              "address": "https://rpc1.xinfin.network",
+              "provider": "xinfin"
             },
             {
               "address": "https://rpc.xdc.org",
@@ -22822,16 +22810,16 @@
               "provider": "syscoin"
             },
             {
+              "address": "https://syscoin-evm.publicnode.com",
+              "provider": "publicnode"
+            },
+            {
               "address": "https://syscoin.public-rpc.com",
               "provider": "public-rpc"
             },
             {
               "address": "https://57.rpc.thirdweb.com",
               "provider": "thirdweb"
-            },
-            {
-              "address": "https://syscoin-evm.publicnode.com",
-              "provider": "publicnode"
             }
           ],
           "rest_uris": [],
@@ -23120,20 +23108,20 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://etc.rivet.link",
-              "provider": "rivet"
-            },
-            {
-              "address": "https://besu-at.etc-network.info",
-              "provider": "etc-network"
-            },
-            {
               "address": "https://geth-at.etc-network.info",
               "provider": "etc-network"
             },
             {
               "address": "https://etc.etcdesktop.com",
               "provider": "etcdesktop"
+            },
+            {
+              "address": "https://etc.rivet.link",
+              "provider": "rivet"
+            },
+            {
+              "address": "https://besu-at.etc-network.info",
+              "provider": "etc-network"
             },
             {
               "address": "https://etc.mytokenpocket.vip",
@@ -25171,6 +25159,14 @@
               "provider": "gateway"
             },
             {
+              "address": "https://gnosis.oat.farm",
+              "provider": "oat"
+            },
+            {
+              "address": "https://gnosis-rpc.publicnode.com",
+              "provider": "publicnode"
+            },
+            {
               "address": "https://rpc.ankr.com/gnosis",
               "provider": "ankr"
             },
@@ -25185,14 +25181,6 @@
             {
               "address": "https://gnosis.blockpi.network/v1/rpc/public",
               "provider": "blockpi"
-            },
-            {
-              "address": "https://gnosis.oat.farm",
-              "provider": "oat"
-            },
-            {
-              "address": "https://gnosis-rpc.publicnode.com",
-              "provider": "publicnode"
             }
           ],
           "rest_uris": [],
@@ -28689,6 +28677,10 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://rpc.public-0138.defi-oracle.io",
+              "provider": "defi-oracle"
+            },
+            {
               "address": "https://rpc-http-pub.d-bis.org",
               "provider": "d-bis"
             },
@@ -28699,10 +28691,6 @@
             {
               "address": "https://rpc2.d-bis.org",
               "provider": "d-bis"
-            },
-            {
-              "address": "https://rpc.public-0138.defi-oracle.io",
-              "provider": "defi-oracle"
             },
             {
               "address": "https://rpc.defi-oracle.io",
@@ -29938,7 +29926,7 @@
         },
         "168": {
           "chain_name": "aioz",
-          "status": "killed",
+          "status": "live",
           "website": "https://aioz.network",
           "network_level": "mainnet",
           "pretty_name": "AIOZ Network",
@@ -29976,9 +29964,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -31903,12 +31891,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://opbnb.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://opbnb-rpc.blockreq.com/v1/rpc/public",
               "provider": "blockreq"
+            },
+            {
+              "address": "https://opbnb.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -32810,16 +32798,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://mainnet.b2-rpc.com",
-              "provider": "b2-rpc"
-            },
-            {
               "address": "https://rpc.bsquared.network",
               "provider": "bsquared"
             },
             {
               "address": "https://b2-mainnet.alt.technology",
               "provider": "alt"
+            },
+            {
+              "address": "https://mainnet.b2-rpc.com",
+              "provider": "b2-rpc"
             },
             {
               "address": "https://rpc.ankr.com/b2",
@@ -33672,16 +33660,16 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://fantom.drpc.org",
+              "provider": "drpc"
+            },
+            {
               "address": "https://rpc.ftm.tools",
               "provider": "ftm"
             },
             {
               "address": "https://fantom-rpc.publicnode.com",
               "provider": "publicnode"
-            },
-            {
-              "address": "https://fantom.drpc.org",
-              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -35993,16 +35981,16 @@
               "provider": "ankr"
             },
             {
-              "address": "https://filecoin-mainnet.chainstacklabs.com/rpc/v1",
-              "provider": "chainstacklabs"
-            },
-            {
               "address": "https://filfox.info/rpc/v1",
               "provider": "filfox"
             },
             {
               "address": "https://filecoin.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://filecoin-mainnet.chainstacklabs.com/rpc/v1",
+              "provider": "chainstacklabs"
             }
           ],
           "rest_uris": [],
@@ -37210,12 +37198,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://rpc-pulsechain.g4mm4.io",
-              "provider": "g4mm4"
-            },
-            {
               "address": "https://builder.pulsonic.cloud/rpc",
               "provider": "pulsonic"
+            },
+            {
+              "address": "https://rpc-pulsechain.g4mm4.io",
+              "provider": "g4mm4"
             }
           ],
           "rest_uris": [],
@@ -42908,12 +42896,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.qom.one",
-              "provider": "qom"
-            },
-            {
               "address": "https://evm-rpc-ql1.foxxone.one",
               "provider": "foxxone"
+            },
+            {
+              "address": "https://rpc.qom.one",
+              "provider": "qom"
             }
           ],
           "rest_uris": [],
@@ -43457,6 +43445,18 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://qng.rpc.qitmeer.io",
+              "provider": "qitmeer"
+            },
+            {
+              "address": "https://rpc.dimai.ai",
+              "provider": "dimai"
+            },
+            {
+              "address": "https://rpc.woowow.io",
+              "provider": "woowow"
+            },
+            {
               "address": "https://evm-dataseed1.meerscan.io",
               "provider": "meerscan"
             },
@@ -43473,20 +43473,8 @@
               "provider": "meerscan"
             },
             {
-              "address": "https://qng.rpc.qitmeer.io",
-              "provider": "qitmeer"
-            },
-            {
               "address": "https://mainnet.meerlabs.com",
               "provider": "meerlabs"
-            },
-            {
-              "address": "https://rpc.dimai.ai",
-              "provider": "dimai"
-            },
-            {
-              "address": "https://rpc.woowow.io",
-              "provider": "woowow"
             }
           ],
           "rest_uris": [],
@@ -46721,7 +46709,7 @@
         },
         "1010": {
           "chain_name": "EVC",
-          "status": "killed",
+          "status": "live",
           "website": "https://evrice.com",
           "network_level": "mainnet",
           "pretty_name": "Evrice Network",
@@ -46754,7 +46742,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -47600,12 +47589,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://jsonrpc.humans.nodestake.top",
-              "provider": "nodestake"
-            },
-            {
               "address": "https://humans-mainnet-evm.itrocket.net",
               "provider": "itrocket"
+            },
+            {
+              "address": "https://mainnet-humans-evm.konsortech.xyz",
+              "provider": "konsortech"
+            },
+            {
+              "address": "https://jsonrpc.humans.nodestake.top",
+              "provider": "nodestake"
             },
             {
               "address": "https://humans-evm-rpc.staketab.org:443",
@@ -47614,10 +47607,6 @@
             {
               "address": "https://evm.humans.stakepool.dev.br",
               "provider": "dev"
-            },
-            {
-              "address": "https://mainnet-humans-evm.konsortech.xyz",
-              "provider": "konsortech"
             },
             {
               "address": "https://evm-rpc.mainnet.humans.zone",
@@ -47991,12 +47980,12 @@
               "provider": "coredao"
             },
             {
-              "address": "https://rpc-core.icecreamswap.com",
-              "provider": "icecreamswap"
-            },
-            {
               "address": "https://core.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://rpc-core.icecreamswap.com",
+              "provider": "icecreamswap"
             }
           ],
           "rest_uris": [],
@@ -50028,16 +50017,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.api.moonbeam.network",
-              "provider": "moonbeam"
-            },
-            {
               "address": "https://moonbeam.public.blastapi.io",
               "provider": "blastapi"
             },
             {
               "address": "https://moonbeam.api.onfinality.io/public",
               "provider": "onfinality"
+            },
+            {
+              "address": "https://rpc.api.moonbeam.network",
+              "provider": "moonbeam"
             },
             {
               "address": "https://moonbeam.unitedbloc.com",
@@ -50218,16 +50207,16 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://moonriver.api.onfinality.io/public",
+              "provider": "onfinality"
+            },
+            {
               "address": "https://rpc.api.moonriver.moonbeam.network",
               "provider": "moonbeam"
             },
             {
               "address": "https://moonriver.public.blastapi.io",
               "provider": "blastapi"
-            },
-            {
-              "address": "https://moonriver.api.onfinality.io/public",
-              "provider": "onfinality"
             },
             {
               "address": "https://moonriver.unitedbloc.com",
@@ -55562,11 +55551,11 @@
           ],
           "rpc_uris": [
             {
-              "address": "http://rpc.boyanet.org:8545",
+              "address": "ws://rpc.boyanet.org:8546",
               "provider": "boyanet"
             },
             {
-              "address": "ws://rpc.boyanet.org:8546",
+              "address": "http://rpc.boyanet.org:8545",
               "provider": "boyanet"
             }
           ],
@@ -59851,10 +59840,6 @@
               "provider": "kava"
             },
             {
-              "address": "https://kava-evm.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
               "address": "https://kava-evm-rpc.publicnode.com",
               "provider": "publicnode"
             },
@@ -59869,6 +59854,10 @@
             {
               "address": "https://kava.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://kava-evm.rpc.thirdweb.com",
+              "provider": "thirdweb"
             }
           ],
           "rest_uris": [],
@@ -62153,11 +62142,11 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc1.pocrnet.ca-dag.work",
+              "address": "https://rpc2.pocrnet.ca-dag.work",
               "provider": "ca-dag"
             },
             {
-              "address": "https://rpc2.pocrnet.ca-dag.work",
+              "address": "https://rpc1.pocrnet.ca-dag.work",
               "provider": "ca-dag"
             }
           ],
@@ -68023,16 +68012,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://layeredge.rpc.subquery.network/public",
-              "provider": "subquery"
-            },
-            {
               "address": "https://rpc.layeredge.io",
               "provider": "layeredge"
             },
             {
               "address": "https://rpc.layeredge.foundation",
               "provider": "layeredge"
+            },
+            {
+              "address": "https://layeredge.rpc.subquery.network/public",
+              "provider": "subquery"
             }
           ],
           "rest_uris": [],
@@ -68332,7 +68321,7 @@
         },
         "4289": {
           "chain_name": "tpix",
-          "status": "killed",
+          "status": "live",
           "website": "https://tpix.online",
           "network_level": "mainnet",
           "pretty_name": "TPIX Chain",
@@ -68369,9 +68358,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -68592,12 +68581,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://build.onbeam.com/rpc",
-              "provider": "onbeam"
-            },
-            {
               "address": "https://subnets.avax.network/beam/mainnet/rpc",
               "provider": "avax"
+            },
+            {
+              "address": "https://build.onbeam.com/rpc",
+              "provider": "onbeam"
             }
           ],
           "rest_uris": [],
@@ -74567,7 +74556,7 @@
         },
         "6880": {
           "chain_name": "mtt-network",
-          "status": "live",
+          "status": "killed",
           "website": "https://mtt.network",
           "network_level": "mainnet",
           "pretty_name": "MTT Network",
@@ -74604,9 +74593,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -76376,7 +76365,7 @@
         },
         "7518": {
           "chain_name": "MEV",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.meverse.sg",
           "network_level": "mainnet",
           "pretty_name": "MEVerse Chain Mainnet",
@@ -76409,7 +76398,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -78283,7 +78273,7 @@
         },
         "8004": {
           "chain_name": "probe",
-          "status": "killed",
+          "status": "live",
           "website": "https://probechain.org",
           "network_level": "mainnet",
           "pretty_name": "ProbeChain Mainnet",
@@ -78315,7 +78305,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -79549,10 +79540,6 @@
               "provider": "base"
             },
             {
-              "address": "https://developer-access-mainnet.base.org/",
-              "provider": "base"
-            },
-            {
               "address": "https://base.gateway.tenderly.co",
               "provider": "tenderly"
             },
@@ -79561,20 +79548,24 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://rpcfree.com/base-rpc",
-              "provider": "rpcfree"
-            },
-            {
               "address": "https://rpc.baseazul.dev",
               "provider": "baseazul"
             },
             {
-              "address": "https://rpc.satelink.network/rpc/base",
-              "provider": "satelink"
-            },
-            {
               "address": "https://xrpc.cl/base",
               "provider": "xrpc"
+            },
+            {
+              "address": "https://developer-access-mainnet.base.org/",
+              "provider": "base"
+            },
+            {
+              "address": "https://rpcfree.com/base-rpc",
+              "provider": "rpcfree"
+            },
+            {
+              "address": "https://rpc.satelink.network/rpc/base",
+              "provider": "satelink"
             }
           ],
           "rest_uris": [],
@@ -92081,11 +92072,11 @@
           ],
           "rpc_uris": [
             {
-              "address": "http://node106.cryptocoinpay.info:8545",
+              "address": "ws://node106.cryptocoinpay.info:8546",
               "provider": "cryptocoinpay"
             },
             {
-              "address": "ws://node106.cryptocoinpay.info:8546",
+              "address": "http://node106.cryptocoinpay.info:8545",
               "provider": "cryptocoinpay"
             }
           ],
@@ -92916,7 +92907,7 @@
         },
         "11504": {
           "chain_name": "geb-signet",
-          "status": "killed",
+          "status": "live",
           "website": "https://geb.network",
           "network_level": "mainnet",
           "pretty_name": "GEB Signet",
@@ -92946,9 +92937,9 @@
           "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_geb.jpg",
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -94900,7 +94891,7 @@
         },
         "15259": {
           "chain_name": "poodle",
-          "status": "killed",
+          "status": "live",
           "website": "https://poodl.org",
           "network_level": "mainnet",
           "pretty_name": "Poodl Mainnet",
@@ -94940,7 +94931,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -98930,7 +98922,7 @@
         },
         "21816": {
           "chain_name": "omc",
-          "status": "live",
+          "status": "killed",
           "website": "https://omchain.io",
           "network_level": "mainnet",
           "pretty_name": "omChain Mainnet",
@@ -98967,9 +98959,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -101688,10 +101680,6 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc_evm-mezo.imperator.co",
-              "provider": "imperator"
-            },
-            {
               "address": "https://mezo-mainnet.boar.network",
               "provider": "boar"
             },
@@ -101702,6 +101690,10 @@
             {
               "address": "https://rpc-internal.mezo.org",
               "provider": "mezo"
+            },
+            {
+              "address": "https://rpc_evm-mezo.imperator.co",
+              "provider": "imperator"
             }
           ],
           "rest_uris": [],
@@ -104679,14 +104671,6 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://rpcfree.com/arbitrum-rpc",
-              "provider": "rpcfree"
-            },
-            {
-              "address": "https://rpc.satelink.network/rpc/arbitrum",
-              "provider": "satelink"
-            },
-            {
               "address": "https://xrpc.cl/arbitrum",
               "provider": "xrpc"
             },
@@ -104701,6 +104685,14 @@
             {
               "address": "https://arbitrum.daybreak-rpc.network",
               "provider": "daybreak-rpc"
+            },
+            {
+              "address": "https://rpcfree.com/arbitrum-rpc",
+              "provider": "rpcfree"
+            },
+            {
+              "address": "https://rpc.satelink.network/rpc/arbitrum",
+              "provider": "satelink"
             }
           ],
           "rest_uris": [],
@@ -113261,12 +113253,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://linea-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
               "address": "https://api.blockvectra.com/v1/linea_mainnet/public",
               "provider": "blockvectra"
+            },
+            {
+              "address": "https://linea-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
             }
           ],
           "rest_uris": [],
@@ -118713,16 +118705,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://dragonfly-rpc.switch.ch",
-              "provider": "switch"
-            },
-            {
               "address": "https://dragonfly-rpc.phoenix-systems.io",
               "provider": "phoenix-systems"
             },
             {
               "address": "https://dragonfly-rpc.block-spirit.ch",
               "provider": "block-spirit"
+            },
+            {
+              "address": "https://dragonfly-rpc.switch.ch",
+              "provider": "switch"
             }
           ],
           "rest_uris": [],
@@ -119470,6 +119462,14 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://blastl2-mainnet.public.blastapi.io",
+              "provider": "blastapi"
+            },
+            {
+              "address": "https://blast-rpc.publicnode.com",
+              "provider": "publicnode"
+            },
+            {
               "address": "https://rpc.blast.io",
               "provider": "blast"
             },
@@ -119482,16 +119482,8 @@
               "provider": "din"
             },
             {
-              "address": "https://blastl2-mainnet.public.blastapi.io",
-              "provider": "blastapi"
-            },
-            {
               "address": "https://blast.blockpi.network/v1/rpc/public",
               "provider": "blockpi"
-            },
-            {
-              "address": "https://blast-rpc.publicnode.com",
-              "provider": "publicnode"
             }
           ],
           "rest_uris": [],
@@ -124405,7 +124397,7 @@
         },
         "140586": {
           "chain_name": "bexchain",
-          "status": "killed",
+          "status": "live",
           "website": "https://bexchain.com",
           "network_level": "mainnet",
           "pretty_name": "BEXChain",
@@ -124443,9 +124435,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -126995,12 +126987,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.hydradx.cloud",
-              "provider": "hydradx"
-            },
-            {
               "address": "https://hydration-rpc.n.dwellir.com",
               "provider": "dwellir"
+            },
+            {
+              "address": "https://rpc.hydradx.cloud",
+              "provider": "hydradx"
             },
             {
               "address": "https://rpc.helikon.io/hydradx",
@@ -127376,20 +127368,20 @@
               "provider": "studio-blockchain"
             },
             {
-              "address": "https://mainnet2.studio-blockchain.com",
-              "provider": "studio-blockchain"
-            },
-            {
-              "address": "https://mainnet3.studio-blockchain.com",
-              "provider": "studio-blockchain"
-            },
-            {
               "address": "https://mainnet.studio-scan.com",
               "provider": "studio-scan"
             },
             {
               "address": "https://mainnet2.studio-scan.com",
               "provider": "studio-scan"
+            },
+            {
+              "address": "https://mainnet2.studio-blockchain.com",
+              "provider": "studio-blockchain"
+            },
+            {
+              "address": "https://mainnet3.studio-blockchain.com",
+              "provider": "studio-blockchain"
             }
           ],
           "rest_uris": [],
@@ -130716,16 +130708,16 @@
               "provider": "scroll"
             },
             {
+              "address": "https://scroll-rpc.publicnode.com",
+              "provider": "publicnode"
+            },
+            {
               "address": "https://rpc.ankr.com/scroll",
               "provider": "ankr"
             },
             {
               "address": "https://scroll-mainnet.chainstacklabs.com",
               "provider": "chainstacklabs"
-            },
-            {
-              "address": "https://scroll-rpc.publicnode.com",
-              "provider": "publicnode"
             },
             {
               "address": "https://scroll-rpc.blockreq.com/v1/rpc/public",
@@ -132763,12 +132755,12 @@
               "provider": "katana"
             },
             {
-              "address": "https://katana.gateway.tenderly.co/",
-              "provider": "tenderly"
-            },
-            {
               "address": "https://rpc.katanarpc.com/",
               "provider": "katanarpc"
+            },
+            {
+              "address": "https://katana.gateway.tenderly.co/",
+              "provider": "tenderly"
             }
           ],
           "rest_uris": [],
@@ -133616,9 +133608,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -133867,7 +133859,7 @@
         },
         "838838": {
           "chain_name": "HYPEC",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.hypercluster.org/",
           "network_level": "mainnet",
           "pretty_name": "HyperCluster",
@@ -133904,9 +133896,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -134707,10 +134699,6 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://host-76-74-28-226.contentfabric.io/eth/",
-              "provider": "contentfabric"
-            },
-            {
               "address": "https://host-76-74-28-232.contentfabric.io/eth/",
               "provider": "contentfabric"
             },
@@ -134723,15 +134711,7 @@
               "provider": "contentfabric"
             },
             {
-              "address": "https://host-76-74-29-34.contentfabric.io/eth/",
-              "provider": "contentfabric"
-            },
-            {
               "address": "https://host-76-74-29-35.contentfabric.io/eth/",
-              "provider": "contentfabric"
-            },
-            {
-              "address": "https://host-154-14-211-98.contentfabric.io/eth/",
               "provider": "contentfabric"
             },
             {
@@ -134739,11 +134719,23 @@
               "provider": "contentfabric"
             },
             {
-              "address": "https://host-60-240-133-202.contentfabric.io/eth/",
+              "address": "https://host-64-235-250-98.contentfabric.io/eth/",
               "provider": "contentfabric"
             },
             {
-              "address": "https://host-64-235-250-98.contentfabric.io/eth/",
+              "address": "https://host-76-74-28-226.contentfabric.io/eth/",
+              "provider": "contentfabric"
+            },
+            {
+              "address": "https://host-76-74-29-34.contentfabric.io/eth/",
+              "provider": "contentfabric"
+            },
+            {
+              "address": "https://host-154-14-211-98.contentfabric.io/eth/",
+              "provider": "contentfabric"
+            },
+            {
+              "address": "https://host-60-240-133-202.contentfabric.io/eth/",
               "provider": "contentfabric"
             }
           ],
@@ -135070,7 +135062,7 @@
         },
         "1000001": {
           "chain_name": "wvm",
-          "status": "live",
+          "status": "killed",
           "website": "https://e-talk.xyz/webchain",
           "network_level": "mainnet",
           "pretty_name": "WebChain ETK",
@@ -135107,9 +135099,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -138228,15 +138220,15 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.onfachain.com",
-              "provider": "onfachain"
-            },
-            {
               "address": "https://rpc.onfachain.net",
               "provider": "onfachain"
             },
             {
               "address": "https://main.onfachain.net",
+              "provider": "onfachain"
+            },
+            {
+              "address": "https://rpc.onfachain.com",
               "provider": "onfachain"
             }
           ],
@@ -143327,16 +143319,16 @@
               "provider": "hmny"
             },
             {
+              "address": "https://harmony-0.drpc.org",
+              "provider": "drpc"
+            },
+            {
               "address": "https://rpc.ankr.com/harmony",
               "provider": "ankr"
             },
             {
               "address": "https://1rpc.io/one",
               "provider": "1rpc"
-            },
-            {
-              "address": "https://harmony-0.drpc.org",
-              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -146814,7 +146806,7 @@
         },
         "89": {
           "chain_name": "vict",
-          "status": "killed",
+          "status": "live",
           "website": "https://viction.xyz",
           "network_level": "testnet",
           "pretty_name": "Viction Testnet",
@@ -146844,9 +146836,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -151411,7 +151403,7 @@
         },
         "365": {
           "chain_name": "theta-testnet",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.thetatoken.org/",
           "network_level": "testnet",
           "pretty_name": "Theta Testnet",
@@ -151448,9 +151440,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -155890,12 +155882,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rinia-rpc1.thefirechain.com",
-              "provider": "thefirechain"
-            },
-            {
               "address": "https://rpc-rinia.firestation.io",
               "provider": "firestation"
+            },
+            {
+              "address": "https://rinia-rpc1.thefirechain.com",
+              "provider": "thefirechain"
             }
           ],
           "rest_uris": [],
@@ -159644,6 +159636,14 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://moonbeam-alpha.api.onfinality.io/public",
+              "provider": "onfinality"
+            },
+            {
+              "address": "https://moonbase-alpha.drpc.org",
+              "provider": "drpc"
+            },
+            {
               "address": "https://rpc.api.moonbase.moonbeam.network",
               "provider": "moonbeam"
             },
@@ -159652,16 +159652,8 @@
               "provider": "blastapi"
             },
             {
-              "address": "https://moonbeam-alpha.api.onfinality.io/public",
-              "provider": "onfinality"
-            },
-            {
               "address": "https://moonbase.unitedbloc.com",
               "provider": "unitedbloc"
-            },
-            {
-              "address": "https://moonbase-alpha.drpc.org",
-              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -165934,12 +165926,12 @@
               "provider": "kava"
             },
             {
-              "address": "https://kava-evm-testnet.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
               "address": "https://kava-testnet.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://kava-evm-testnet.rpc.thirdweb.com",
+              "provider": "thirdweb"
             }
           ],
           "rest_uris": [],
@@ -175561,7 +175553,7 @@
         },
         "6423": {
           "chain_name": "ynxtest",
-          "status": "killed",
+          "status": "live",
           "website": "https://ynxweb4.com",
           "network_level": "testnet",
           "pretty_name": "YNX Testnet",
@@ -175599,9 +175591,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -176427,10 +176419,6 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://zetachain-athens-evm.blockpi.network/v1/rpc/public",
-              "provider": "blockpi"
-            },
-            {
               "address": "https://zetachain-testnet.public.blastapi.io",
               "provider": "blastapi"
             },
@@ -176439,12 +176427,16 @@
               "provider": "allthatnode"
             },
             {
-              "address": "https://7001.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
               "address": "https://zeta-chain-testnet.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://zetachain-athens-evm.blockpi.network/v1/rpc/public",
+              "provider": "blockpi"
+            },
+            {
+              "address": "https://7001.rpc.thirdweb.com",
+              "provider": "thirdweb"
             }
           ],
           "rest_uris": [],
@@ -176955,7 +176947,7 @@
         },
         "7336": {
           "chain_name": "pruvtestnet",
-          "status": "live",
+          "status": "killed",
           "website": "https://pruv.gitbook.io/pruv-network/",
           "network_level": "testnet",
           "pretty_name": "Pruv Testnet",
@@ -176992,9 +176984,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -184404,12 +184396,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://build.onbeam.com/rpc/testnet",
-              "provider": "onbeam"
-            },
-            {
               "address": "https://subnets.avax.network/beam/testnet/rpc",
               "provider": "avax"
+            },
+            {
+              "address": "https://build.onbeam.com/rpc/testnet",
+              "provider": "onbeam"
             }
           ],
           "rest_uris": [],
@@ -191859,9 +191851,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -199100,16 +199092,16 @@
               "provider": "drpc"
             },
             {
-              "address": "https://rpc.satelink.network/rpc/amoy",
-              "provider": "satelink"
-            },
-            {
               "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
               "provider": "blockreq"
             },
             {
               "address": "https://polygon-amoy.rpc.thyme.sh/public",
               "provider": "thyme"
+            },
+            {
+              "address": "https://rpc.satelink.network/rpc/amoy",
+              "provider": "satelink"
             }
           ],
           "rest_uris": [],
@@ -199994,7 +199986,7 @@
         },
         "88001": {
           "chain_name": "aze-floripa",
-          "status": "killed",
+          "status": "live",
           "website": "https://azorescan.com",
           "network_level": "testnet",
           "pretty_name": "Azore Testnet Floripa",
@@ -200032,9 +200024,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -201425,12 +201417,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://mantis-rpc.switch.ch",
-              "provider": "switch"
-            },
-            {
               "address": "https://mantis-rpc.phoenix-systems.io",
               "provider": "phoenix-systems"
+            },
+            {
+              "address": "https://mantis-rpc.switch.ch",
+              "provider": "switch"
             }
           ],
           "rest_uris": [],
@@ -205281,9 +205273,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -208996,20 +208988,20 @@
               "provider": "ankr"
             },
             {
-              "address": "https://filecoin-calibration.chainstacklabs.com/rpc/v1",
-              "provider": "chainstacklabs"
-            },
-            {
-              "address": "https://filecoin-calibration.chainup.net/rpc/v1",
-              "provider": "chainup"
-            },
-            {
               "address": "https://calibration.filfox.info/rpc/v1",
               "provider": "filfox"
             },
             {
               "address": "https://filecoin-calibration.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://filecoin-calibration.chainstacklabs.com/rpc/v1",
+              "provider": "chainstacklabs"
+            },
+            {
+              "address": "https://filecoin-calibration.chainup.net/rpc/v1",
+              "provider": "chainup"
             }
           ],
           "rest_uris": [],
@@ -211156,6 +211148,10 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://scroll-sepolia-rpc.publicnode.com",
+              "provider": "publicnode"
+            },
+            {
               "address": "https://sepolia-rpc.scroll.io",
               "provider": "scroll"
             },
@@ -211170,10 +211166,6 @@
             {
               "address": "https://scroll-testnet-public.unifra.io",
               "provider": "unifra"
-            },
-            {
-              "address": "https://scroll-sepolia-rpc.publicnode.com",
-              "provider": "publicnode"
             }
           ],
           "rest_uris": [],
@@ -219281,14 +219273,6 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.sepolia.org",
-              "provider": "sepolia"
-            },
-            {
-              "address": "https://rpc2.sepolia.org",
-              "provider": "sepolia"
-            },
-            {
               "address": "https://rpc.sepolia.ethpandaops.io",
               "provider": "ethpandaops"
             },
@@ -219301,12 +219285,20 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://sepolia.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://eth-sepolia.g.alchemy.com/v2/WddzdzI2o9S3COdT73d5w6AIogbKq4X-",
               "provider": "alchemy"
+            },
+            {
+              "address": "https://rpc.sepolia.org",
+              "provider": "sepolia"
+            },
+            {
+              "address": "https://rpc2.sepolia.org",
+              "provider": "sepolia"
+            },
+            {
+              "address": "https://sepolia.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
