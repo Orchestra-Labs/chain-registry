@@ -1,6 +1,6 @@
 {
   "sha": "a96da9911ac69d7a5ab97b4f7795dfe32a4b090c",
-  "lastUpdated": "2026-12-09T20:47:17.504Z",
+  "lastUpdated": "2026-12-10T03:09:34.628Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -19350,7 +19350,7 @@
         },
         "15": {
           "chain_name": "diode",
-          "status": "killed",
+          "status": "live",
           "website": "https://diode.io/prenet",
           "network_level": "mainnet",
           "pretty_name": "Diode Prenet",
@@ -33632,11 +33632,10 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+                "rpc-probe"
+              ]
             },
             "network_level": {
               "verified": true,
@@ -47190,7 +47189,7 @@
         },
         "1062": {
           "chain_name": "bighive",
-          "status": "killed",
+          "status": "live",
           "website": "https://bighive-beets.com",
           "network_level": "mainnet",
           "pretty_name": "Bighive Mainnet",
@@ -47226,9 +47225,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -51708,7 +51707,7 @@
         },
         "1425": {
           "chain_name": "onino",
-          "status": "live",
+          "status": "killed",
           "website": "https://onino.io",
           "network_level": "mainnet",
           "pretty_name": "ONINO Mainnet",
@@ -51747,8 +51746,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -60241,7 +60239,7 @@
         },
         "2330": {
           "chain_name": "alt",
-          "status": "killed",
+          "status": "live",
           "website": "https://altcoinchain.org",
           "network_level": "mainnet",
           "pretty_name": "Altcoinchain",
@@ -60277,9 +60275,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -60529,7 +60527,7 @@
         },
         "2355": {
           "chain_name": "silicon-zk",
-          "status": "killed",
+          "status": "live",
           "website": "https://docs.silicon.network",
           "network_level": "mainnet",
           "pretty_name": "Silicon zkEVM",
@@ -60569,9 +60567,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -67753,7 +67751,7 @@
         },
         "4217": {
           "chain_name": "tempo-presto",
-          "status": "live",
+          "status": "killed",
           "website": "https://tempo.xyz",
           "network_level": "mainnet",
           "pretty_name": "Tempo Mainnet Presto",
@@ -67795,9 +67793,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -74182,7 +74180,7 @@
         },
         "6880": {
           "chain_name": "mtt-network",
-          "status": "killed",
+          "status": "live",
           "website": "https://mtt.network",
           "network_level": "mainnet",
           "pretty_name": "MTT Network",
@@ -74218,9 +74216,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -92461,9 +92459,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -118903,7 +118901,7 @@
         },
         "81630": {
           "chain_name": "steemvm",
-          "status": "killed",
+          "status": "live",
           "website": "https://svmapp.com",
           "network_level": "mainnet",
           "pretty_name": "SteemVM",
@@ -118940,9 +118938,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -132861,9 +132859,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -134304,7 +134302,7 @@
         },
         "1000001": {
           "chain_name": "wvm",
-          "status": "killed",
+          "status": "live",
           "website": "https://e-talk.xyz/webchain",
           "network_level": "mainnet",
           "pretty_name": "WebChain ETK",
@@ -134340,9 +134338,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -135472,7 +135470,7 @@
         },
         "3690369": {
           "chain_name": "pagachain",
-          "status": "killed",
+          "status": "live",
           "website": "https://explorer.pagachain.com",
           "network_level": "mainnet",
           "pretty_name": "Pagachain",
@@ -135508,9 +135506,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -139681,7 +139679,7 @@
         },
         "65000000": {
           "chain_name": "aut",
-          "status": "killed",
+          "status": "live",
           "website": "https://autonity.org/",
           "network_level": "mainnet",
           "pretty_name": "Autonity Mainnet",
@@ -139729,7 +139727,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -143591,7 +143590,7 @@
         },
         "383414847825": {
           "chain_name": "zeniq",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.zeniq.dev/",
           "network_level": "mainnet",
           "pretty_name": "Zeniq",
@@ -143633,9 +143632,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -150546,7 +150545,7 @@
         },
         "365": {
           "chain_name": "theta-testnet",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.thetatoken.org/",
           "network_level": "testnet",
           "pretty_name": "Theta Testnet",
@@ -150583,9 +150582,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -175205,7 +175204,7 @@
         },
         "6934": {
           "chain_name": "xyl",
-          "status": "live",
+          "status": "killed",
           "website": "https://debxylen.github.io/Xylume_TestNet",
           "network_level": "testnet",
           "pretty_name": "Xylume TestNet",
@@ -175241,9 +175240,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -175894,7 +175893,7 @@
         },
         "7336": {
           "chain_name": "pruvtestnet",
-          "status": "killed",
+          "status": "live",
           "website": "https://pruv.gitbook.io/pruv-network/",
           "network_level": "testnet",
           "pretty_name": "Pruv Testnet",
@@ -175930,9 +175929,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -185132,7 +185131,7 @@
         },
         "16869": {
           "chain_name": "tngrx",
-          "status": "live",
+          "status": "killed",
           "website": "https://nagara.network",
           "network_level": "testnet",
           "pretty_name": "Nagara Testnet",
@@ -185162,9 +185161,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -191071,7 +191070,7 @@
         },
         "42431": {
           "chain_name": "tempo-moderato",
-          "status": "live",
+          "status": "killed",
           "website": "https://tempo.xyz",
           "network_level": "testnet",
           "pretty_name": "Tempo Testnet Moderato",
@@ -191108,9 +191107,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -204013,9 +204012,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -206277,9 +206276,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
