@@ -1,6 +1,6 @@
 {
   "sha": "a4a47a4aacefa8a9b0799c411bbc9bb3f27fc173",
-  "lastUpdated": "2026-12-12T03:13:10.479Z",
+  "lastUpdated": "2026-12-12T03:14:13.371Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -19257,16 +19257,16 @@
               "provider": "au"
             },
             {
+              "address": "https://01-gravelines-003-01.rpc.tatum.io/ext/bc/C/rpc",
+              "provider": "tatum"
+            },
+            {
               "address": "https://flare.rpc.thirdweb.com",
               "provider": "thirdweb"
             },
             {
               "address": "https://flare-bundler.etherspot.io",
               "provider": "etherspot"
-            },
-            {
-              "address": "https://01-gravelines-003-01.rpc.tatum.io/ext/bc/C/rpc",
-              "provider": "tatum"
             },
             {
               "address": "https://01-vinthill-003-02.rpc.tatum.io/ext/bc/C/rpc",
@@ -19510,15 +19510,15 @@
               "provider": "au"
             },
             {
-              "address": "https://01-gravelines-006-01.rpc.tatum.io/ext/bc/C/rpc",
-              "provider": "tatum"
-            },
-            {
               "address": "https://01-vinthill-006-02.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
             {
               "address": "https://02-tokyo-006-03.rpc.tatum.io/ext/bc/C/rpc",
+              "provider": "tatum"
+            },
+            {
+              "address": "https://01-gravelines-006-01.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
             {
@@ -31884,12 +31884,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://opbnb.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://opbnb-rpc.blockreq.com/v1/rpc/public",
               "provider": "blockreq"
+            },
+            {
+              "address": "https://opbnb.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -47565,16 +47565,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://humans-mainnet-evm.itrocket.net",
-              "provider": "itrocket"
-            },
-            {
               "address": "https://mainnet-humans-evm.konsortech.xyz",
               "provider": "konsortech"
             },
             {
               "address": "https://jsonrpc.humans.nodestake.top",
               "provider": "nodestake"
+            },
+            {
+              "address": "https://humans-mainnet-evm.itrocket.net",
+              "provider": "itrocket"
             },
             {
               "address": "https://humans-evm-rpc.staketab.org:443",
@@ -74941,12 +74941,12 @@
               "provider": "drpc"
             },
             {
-              "address": "https://zetachain-mainnet.g.allthatnode.com/archive/evm",
-              "provider": "allthatnode"
-            },
-            {
               "address": "https://zetachain-mainnet.public.blastapi.io",
               "provider": "blastapi"
+            },
+            {
+              "address": "https://zetachain-mainnet.g.allthatnode.com/archive/evm",
+              "provider": "allthatnode"
             },
             {
               "address": "https://7000.rpc.thirdweb.com",
@@ -96207,7 +96207,8 @@
               "originChainId": "18122",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/18122.png"
         },
         "18159": {
           "chain_name": "pom",
@@ -126869,12 +126870,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://hydration-rpc.n.dwellir.com",
-              "provider": "dwellir"
-            },
-            {
               "address": "https://rpc.hydradx.cloud",
               "provider": "hydradx"
+            },
+            {
+              "address": "https://hydration-rpc.n.dwellir.com",
+              "provider": "dwellir"
             },
             {
               "address": "https://rpc.helikon.io/hydradx",
@@ -145140,16 +145141,16 @@
               "provider": "flare"
             },
             {
-              "address": "https://songbird-testnet-coston.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
               "address": "https://01-gravelines-004-01.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
             {
               "address": "https://02-chicago-004-02.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
+            },
+            {
+              "address": "https://songbird-testnet-coston.rpc.thirdweb.com",
+              "provider": "thirdweb"
             },
             {
               "address": "https://02-tokyo-004-03.rpc.tatum.io/ext/bc/C/rpc",
@@ -147244,16 +147245,8 @@
               "provider": "flare"
             },
             {
-              "address": "https://flare-testnet-coston2.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
-              "address": "https://flaretestnet-bundler.etherspot.io",
-              "provider": "etherspot"
-            },
-            {
-              "address": "https://01-gravelines-005-01.rpc.tatum.io/ext/bc/C/rpc",
-              "provider": "tatum"
+              "address": "https://coston2.enosys.global/ext/C/rpc",
+              "provider": "enosys"
             },
             {
               "address": "https://02-chicago-005-02.rpc.tatum.io/ext/bc/C/rpc",
@@ -147264,8 +147257,16 @@
               "provider": "tatum"
             },
             {
-              "address": "https://coston2.enosys.global/ext/C/rpc",
-              "provider": "enosys"
+              "address": "https://flare-testnet-coston2.rpc.thirdweb.com",
+              "provider": "thirdweb"
+            },
+            {
+              "address": "https://flaretestnet-bundler.etherspot.io",
+              "provider": "etherspot"
+            },
+            {
+              "address": "https://01-gravelines-005-01.rpc.tatum.io/ext/bc/C/rpc",
+              "provider": "tatum"
             }
           ],
           "rest_uris": [],
@@ -159485,16 +159486,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.api.moonbase.moonbeam.network",
-              "provider": "moonbeam"
-            },
-            {
               "address": "https://moonbeam-alpha.api.onfinality.io/public",
               "provider": "onfinality"
             },
             {
               "address": "https://moonbase-alpha.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://rpc.api.moonbase.moonbeam.network",
+              "provider": "moonbeam"
             },
             {
               "address": "https://moonbase-alpha.public.blastapi.io",
@@ -176251,12 +176252,12 @@
               "provider": "blastapi"
             },
             {
-              "address": "https://zetachain-athens.g.allthatnode.com/archive/evm",
-              "provider": "allthatnode"
-            },
-            {
               "address": "https://zeta-chain-testnet.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://zetachain-athens.g.allthatnode.com/archive/evm",
+              "provider": "allthatnode"
             },
             {
               "address": "https://zetachain-athens-evm.blockpi.network/v1/rpc/public",
@@ -200900,7 +200901,8 @@
               "originChainId": "92001",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/92001.png"
         },
         "93572": {
           "chain_name": "tLILA",
@@ -200970,7 +200972,8 @@
               "originChainId": "93572",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/93572.png"
         },
         "93747": {
           "chain_name": "stratovm",
@@ -201108,7 +201111,8 @@
               "originChainId": "96368",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/96368.png"
         },
         "96371": {
           "chain_name": "wndr",
@@ -201178,7 +201182,8 @@
               "originChainId": "96371",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/96371.png"
         },
         "96970": {
           "chain_name": "mantis",
@@ -201253,7 +201258,8 @@
               "originChainId": "96970",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/96970.png"
         },
         "97053": {
           "chain_name": "TetronTestnet",
@@ -201393,7 +201399,8 @@
               "originChainId": "97435",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/97435.png"
         },
         "97476": {
           "chain_name": "doma-testnet",
@@ -201534,7 +201541,8 @@
               "originChainId": "97531",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/97531.png"
         },
         "97970": {
           "chain_name": "OZ7t",
@@ -201748,7 +201756,8 @@
               "originChainId": "98875",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/98875.png"
         },
         "98985": {
           "chain_name": "superposition-testnet",
@@ -201959,7 +201968,8 @@
               "originChainId": "99110",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/99110.png"
         },
         "99119": {
           "chain_name": "dorsen-main",
@@ -202029,7 +202039,8 @@
               "originChainId": "99119",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/99119.png"
         },
         "99801": {
           "chain_name": "elysium-testnet",
@@ -202170,7 +202181,8 @@
               "originChainId": "99876",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/99876.png"
         },
         "99879": {
           "chain_name": "EMCSepolia",
@@ -202240,7 +202252,8 @@
               "originChainId": "99879",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/99879.png"
         },
         "99998": {
           "chain_name": "usctest",
@@ -202374,7 +202387,8 @@
               "originChainId": "101089",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/101089.png"
         },
         "101102": {
           "chain_name": "vord-testnet",
@@ -202445,7 +202459,8 @@
               "originChainId": "101102",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/101102.png"
         },
         "101122": {
           "chain_name": "ima-test",
@@ -202579,7 +202594,8 @@
               "originChainId": "102031",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/102031.png"
         },
         "102032": {
           "chain_name": "ctcdev",
@@ -202649,7 +202665,8 @@
               "originChainId": "102032",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/102032.png"
         },
         "103454": {
           "chain_name": "masatest",
@@ -202719,7 +202736,8 @@
               "originChainId": "103454",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/103454.png"
         },
         "105363": {
           "chain_name": "Lumoz-Chain-Testnet",
@@ -202790,7 +202808,8 @@
               "originChainId": "105363",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/105363.png"
         },
         "110000": {
           "chain_name": "qkc-d-r",
@@ -203548,7 +203567,8 @@
               "originChainId": "110110",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/110110.png"
         },
         "111000": {
           "chain_name": "testsbr",
@@ -203619,7 +203639,8 @@
               "originChainId": "111000",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/111000.png"
         },
         "111451": {
           "chain_name": "egoldchaint",
@@ -203682,7 +203703,8 @@
               "originChainId": "111451",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/111451.png"
         },
         "119139": {
           "chain_name": "MetaDAP-T",
@@ -203745,7 +203767,8 @@
               "originChainId": "119139",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/119139.png"
         },
         "120893": {
           "chain_name": "sovasep",
@@ -203816,7 +203839,8 @@
               "originChainId": "120893",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/120893.png"
         },
         "121212": {
           "chain_name": "rome-devnet-esquiline",
@@ -203886,7 +203910,8 @@
               "originChainId": "121212",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/121212.png"
         },
         "121213": {
           "chain_name": "rome-devnet-subura",
@@ -203956,7 +203981,8 @@
               "originChainId": "121213",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/121213.png"
         },
         "121214": {
           "chain_name": "rome-testnet-martius",
@@ -204026,7 +204052,8 @@
               "originChainId": "121214",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/121214.png"
         },
         "122766": {
           "chain_name": "acechain-testnet",
@@ -204230,7 +204257,8 @@
               "originChainId": "123456",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/123456.png"
         },
         "124832": {
           "chain_name": "mitosis-testnet",
@@ -204924,7 +204952,8 @@
               "originChainId": "141319",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/141319.png"
         },
         "141491": {
           "chain_name": "BitharvestTestnet",
@@ -204994,7 +205023,8 @@
               "originChainId": "141491",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/141491.png"
         },
         "153871": {
           "chain_name": "orqus-testnet",
@@ -205134,7 +205164,8 @@
               "originChainId": "161201",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/161201.png"
         },
         "167004": {
           "chain_name": "taiko-a2",
@@ -205415,7 +205446,8 @@
               "originChainId": "175177",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/175177.png"
         },
         "175188": {
           "chain_name": "lpy",
@@ -205485,7 +205517,8 @@
               "originChainId": "175188",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/175188.png"
         },
         "175190": {
           "chain_name": "lpl",
@@ -205555,7 +205588,8 @@
               "originChainId": "175190",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/175190.png"
         },
         "181228": {
           "chain_name": "hpp-sepolia",
@@ -205690,7 +205724,8 @@
               "originChainId": "188881",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/188881.png"
         },
         "192940": {
           "chain_name": "fhet",
@@ -205879,7 +205914,8 @@
               "originChainId": "199991",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/199991.png"
         },
         "200000": {
           "chain_name": "fait",
@@ -206013,7 +206049,8 @@
               "originChainId": "200024",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/200024.png"
         },
         "200101": {
           "chain_name": "milkTAda",
@@ -206287,7 +206324,8 @@
               "originChainId": "201030",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/201030.png"
         },
         "202020": {
           "chain_name": "tDSC",
@@ -206643,7 +206681,8 @@
               "originChainId": "202599",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/202599.png"
         },
         "202601": {
           "chain_name": "ronin-saigon",
@@ -206852,7 +206891,8 @@
               "originChainId": "202624",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/202624.png"
         },
         "204005": {
           "chain_name": "x1-testnet",
@@ -207186,7 +207226,8 @@
               "originChainId": "221231",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/221231.png"
         },
         "222666": {
           "chain_name": "tdeepl",
@@ -207256,7 +207297,8 @@
               "originChainId": "222666",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/222666.png"
         },
         "222888": {
           "chain_name": "moca-testnet",
@@ -207391,7 +207433,8 @@
               "originChainId": "223344",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/223344.png"
         },
         "224422": {
           "chain_name": "conet-sebolia",
@@ -207462,7 +207505,8 @@
               "originChainId": "224422",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/224422.png"
         },
         "229772": {
           "chain_name": "abyss",
@@ -207532,7 +207576,8 @@
               "originChainId": "229772",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/229772.png"
         },
         "230315": {
           "chain_name": "hsktest",
@@ -207596,7 +207641,8 @@
               "originChainId": "230315",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/230315.png"
         },
         "234666": {
           "chain_name": "hym",
@@ -207863,7 +207909,8 @@
               "originChainId": "240515",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/240515.png"
         },
         "241120": {
           "chain_name": "anomaly-andromeda-testnet",
@@ -208339,7 +208386,8 @@
               "originChainId": "271271",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/271271.png"
         },
         "271829": {
           "chain_name": "rope-testnet",
@@ -208410,7 +208458,8 @@
               "originChainId": "271829",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/271829.png"
         },
         "274630": {
           "chain_name": "brainchain-testnet",
@@ -208545,7 +208594,8 @@
               "originChainId": "282828",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/282828.png"
         },
         "292003": {
           "chain_name": "CIP",
@@ -208616,7 +208666,8 @@
               "originChainId": "292003",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/292003.png"
         },
         "313313": {
           "chain_name": "saharatest",
@@ -208686,7 +208737,8 @@
               "originChainId": "313313",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/313313.png"
         },
         "314159": {
           "chain_name": "filecoin-calibration",
@@ -208912,7 +208964,8 @@
               "originChainId": "323213",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/323213.png"
         },
         "323432": {
           "chain_name": "WMCTEST",
@@ -209125,7 +209178,8 @@
               "originChainId": "333331",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/333331.png"
         },
         "333333": {
           "chain_name": "N3-Test",
@@ -209597,7 +209651,8 @@
               "originChainId": "373737",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/373737.png"
         },
         "413413": {
           "chain_name": "aie",
@@ -209660,7 +209715,8 @@
               "originChainId": "413413",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/413413.png"
         },
         "420666": {
           "chain_name": "tKEK",
@@ -209732,7 +209788,8 @@
               "originChainId": "420666",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/420666.png"
         },
         "420692": {
           "chain_name": "alterium",
@@ -209803,7 +209860,8 @@
               "originChainId": "420692",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/420692.png"
         },
         "421611": {
           "chain_name": "arb-rinkeby",
@@ -210368,7 +210426,8 @@
               "originChainId": "450815",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/450815.png"
         },
         "471100": {
           "chain_name": "psep",
@@ -210503,7 +210562,8 @@
               "originChainId": "485590",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/485590.png"
         },
         "486487": {
           "chain_name": "gbl-testnet",
@@ -210573,7 +210633,8 @@
               "originChainId": "486487",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/486487.png"
         },
         "490000": {
           "chain_name": "ATN-deprecated",
@@ -210636,7 +210697,8 @@
               "originChainId": "490000",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/490000.png"
         },
         "490092": {
           "chain_name": "pumpfi-testnet",
@@ -210777,7 +210839,8 @@
               "originChainId": "511111",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/511111.png"
         },
         "512512": {
           "chain_name": "cmp",
@@ -211212,7 +211275,8 @@
               "originChainId": "552981",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/552981.png"
         },
         "555555": {
           "chain_name": "pentagon-testnet",
@@ -211282,7 +211346,8 @@
               "originChainId": "555555",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/555555.png"
         },
         "555666": {
           "chain_name": "eclipset",
@@ -211423,7 +211488,8 @@
               "originChainId": "555777",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/555777.png"
         },
         "555888": {
           "chain_name": "DustBoy_IoT",
@@ -211494,7 +211560,8 @@
               "originChainId": "555888",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/555888.png"
         },
         "560048": {
           "chain_name": "hoe",
@@ -211770,7 +211837,8 @@
               "originChainId": "621847",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/621847.png"
         },
         "622463": {
           "chain_name": "atlas-testnet",
@@ -211840,7 +211908,8 @@
               "originChainId": "622463",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/622463.png"
         },
         "631571": {
           "chain_name": "poltergeist",
@@ -211910,7 +211979,8 @@
               "originChainId": "631571",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/631571.png"
         },
         "656476": {
           "chain_name": "open-campus-codex",
@@ -211973,7 +212043,8 @@
               "originChainId": "656476",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/656476.png"
         },
         "666666": {
           "chain_name": "vpioneer",
@@ -212179,7 +212250,8 @@
               "originChainId": "685685",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/685685.png"
         },
         "686868": {
           "chain_name": "WonChain",
@@ -212249,7 +212321,8 @@
               "originChainId": "686868",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/686868.png"
         },
         "695569": {
           "chain_name": "pyrope",
@@ -212319,7 +212392,8 @@
               "originChainId": "695569",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/695569.png"
         },
         "696969": {
           "chain_name": "galadriel-devnet",
@@ -212453,7 +212527,8 @@
               "originChainId": "710823",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/710823.png"
         },
         "713715": {
           "chain_name": "sei-devnet",
@@ -212740,7 +212815,8 @@
               "originChainId": "751230",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/751230.png"
         },
         "752024": {
           "chain_name": "ternoa",
@@ -212944,7 +213020,8 @@
               "originChainId": "763375",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/763375.png"
         },
         "764984": {
           "chain_name": "lamina1test",
@@ -213157,7 +213234,8 @@
               "originChainId": "770101",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/770101.png"
         },
         "777772": {
           "chain_name": "manora-testnet",
@@ -213299,7 +213377,8 @@
               "originChainId": "787111",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/787111.png"
         },
         "797290": {
           "chain_name": "syrax-testnet",
@@ -213433,7 +213512,8 @@
               "originChainId": "806582",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/806582.png"
         },
         "808080": {
           "chain_name": "bizt-testnet",
@@ -213504,7 +213584,8 @@
               "originChainId": "808080",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/808080.png"
         },
         "808813": {
           "chain_name": "bob-sepolia",
@@ -213789,7 +213870,8 @@
               "originChainId": "812242",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/812242.png"
         },
         "820522": {
           "chain_name": "tTSC",
@@ -213852,7 +213934,8 @@
               "originChainId": "820522",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/820522.png"
         },
         "821207": {
           "chain_name": "gembatest",
@@ -213930,7 +214013,8 @@
               "originChainId": "821207",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/821207.png"
         },
         "839320": {
           "chain_name": "prmtest",
@@ -214274,7 +214358,8 @@
               "originChainId": "886699",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/886699.png"
         },
         "888991": {
           "chain_name": "unitetestnet",
@@ -214695,7 +214780,8 @@
               "originChainId": "923018",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/923018.png"
         },
         "978658": {
           "chain_name": "treasure-topaz",
@@ -214766,7 +214852,8 @@
               "originChainId": "978658",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/978658.png"
         },
         "984123": {
           "chain_name": "sketchpad",
@@ -214836,7 +214923,8 @@
               "originChainId": "984123",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/984123.png"
         },
         "998899": {
           "chain_name": "supernetchain",
@@ -214970,7 +215058,8 @@
               "originChainId": "1001996",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1001996.png"
         },
         "1008686": {
           "chain_name": "Naga",
@@ -215040,7 +215129,8 @@
               "originChainId": "1008686",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1008686.png"
         },
         "1100789": {
           "chain_name": "nmtTest",
@@ -215110,7 +215200,8 @@
               "originChainId": "1100789",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1100789.png"
         },
         "1212101": {
           "chain_name": "1money-testnet",
@@ -215192,7 +215283,8 @@
               "originChainId": "1212101",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1212101.png"
         },
         "1212111": {
           "chain_name": "1money-sc-testnet",
@@ -215267,7 +215359,8 @@
               "originChainId": "1212111",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1212111.png"
         },
         "1234571": {
           "chain_name": "primium-testnet",
@@ -215421,7 +215514,8 @@
               "originChainId": "1261120",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1261120.png"
         },
         "1337702": {
           "chain_name": "kintsugi",
@@ -215558,7 +215652,8 @@
               "originChainId": "1398243",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1398243.png"
         },
         "1398244": {
           "chain_name": "automataorbittestnet",
@@ -215628,7 +215723,8 @@
               "originChainId": "1398244",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1398244.png"
         },
         "1440002": {
           "chain_name": "xrplevmdevnet",
@@ -215699,7 +215795,8 @@
               "originChainId": "1440002",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1440002.png"
         },
         "1449000": {
           "chain_name": "xrplevmtestnet",
@@ -215769,7 +215866,8 @@
               "originChainId": "1449000",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1449000.png"
         },
         "1501869": {
           "chain_name": "water9",
@@ -216045,7 +216143,8 @@
               "originChainId": "1698369",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1698369.png"
         },
         "1998991": {
           "chain_name": "xp-test",
@@ -216238,7 +216337,8 @@
               "originChainId": "2019775",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/2019775.png"
         },
         "2021398": {
           "chain_name": "dbk",
@@ -216310,7 +216410,8 @@
               "tokenType": "native"
             }
           },
-          "insecure_endpoints": true
+          "insecure_endpoints": true,
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/2021398.png"
         },
         "2203181": {
           "chain_name": "platondev",
@@ -216932,7 +217033,8 @@
               "originChainId": "4284265",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/4284265.png"
         },
         "4444444": {
           "chain_name": "altarTestnet",
@@ -217067,7 +217169,8 @@
               "originChainId": "4457845",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/4457845.png"
         },
         "5042002": {
           "chain_name": "arc-testnet",
@@ -217154,7 +217257,8 @@
               "originChainId": "5042002",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/5042002.png"
         },
         "5167003": {
           "chain_name": "MXCdiscontinued",
@@ -217225,7 +217329,8 @@
               "originChainId": "5167003",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/5167003.png"
         },
         "5167004": {
           "chain_name": "MXC",
@@ -217296,7 +217401,8 @@
               "originChainId": "5167004",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/5167004.png"
         },
         "5201420": {
           "chain_name": "etn-testnet",
@@ -217431,7 +217537,8 @@
               "originChainId": "5318007",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/5318007.png"
         },
         "5318008": {
           "chain_name": "kreact",
@@ -217494,7 +217601,8 @@
               "originChainId": "5318008",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/5318008.png"
         },
         "5511555": {
           "chain_name": "PPTEST",
@@ -217564,7 +217672,8 @@
               "originChainId": "5511555",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/5511555.png"
         },
         "5555558": {
           "chain_name": "imversed-testnet",
@@ -217639,7 +217748,8 @@
               "originChainId": "5555558",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/5555558.png"
         },
         "6038361": {
           "chain_name": "azkyt",
@@ -217713,7 +217823,8 @@
               "originChainId": "6038361",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/6038361.png"
         },
         "6231991": {
           "chain_name": "block-chain-lol-testnet",
@@ -217858,7 +217969,8 @@
               "originChainId": "6281971",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/6281971.png"
         },
         "6666666": {
           "chain_name": "SafeTestnet",
@@ -217928,7 +218040,8 @@
               "originChainId": "6666666",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/6666666.png"
         },
         "6666689": {
           "chain_name": "ting-testnet",
@@ -218211,7 +218324,8 @@
               "originChainId": "7668378",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/7668378.png"
         },
         "7849306": {
           "chain_name": "ozean-poseidon",
@@ -218281,7 +218395,8 @@
               "originChainId": "7849306",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/7849306.png"
         },
         "8000800": {
           "chain_name": "tjmdt",
@@ -218351,7 +218466,8 @@
               "originChainId": "8000800",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/8000800.png"
         },
         "8008135": {
           "chain_name": "fhe-helium",
@@ -218700,7 +218816,8 @@
               "originChainId": "10241025",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/10241025.png"
         },
         "11111110": {
           "chain_name": "cc-testnet",
@@ -218764,7 +218881,8 @@
               "originChainId": "11111110",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/11111110.png"
         },
         "11142220": {
           "chain_name": "celo-sep",
@@ -218906,7 +219024,8 @@
               "originChainId": "11145513",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/11145513.png"
         },
         "11155111": {
           "chain_name": "sep",
@@ -219308,7 +219427,8 @@
               "originChainId": "11166111",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/11166111.png"
         },
         "12227331": {
           "chain_name": "neox",
@@ -219378,7 +219498,8 @@
               "originChainId": "12227331",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/12227331.png"
         },
         "12227332": {
           "chain_name": "neox-t4",
@@ -219449,7 +219570,8 @@
               "originChainId": "12227332",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/12227332.png"
         },
         "13068200": {
           "chain_name": "coti-devnet",
@@ -219662,7 +219784,8 @@
               "originChainId": "17000920",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/17000920.png"
         },
         "17081945": {
           "chain_name": "satutestnet",
@@ -219803,7 +219926,8 @@
               "originChainId": "19850818",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/19850818.png"
         },
         "20180427": {
           "chain_name": "stabilitytestnet",
@@ -219874,7 +219998,8 @@
               "originChainId": "20180427",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/20180427.png"
         },
         "20221001": {
           "chain_name": "Soon-Devnet",
@@ -220009,7 +220134,8 @@
               "tokenType": "native"
             }
           },
-          "insecure_endpoints": true
+          "insecure_endpoints": true,
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/20230825.png"
         },
         "20240324": {
           "chain_name": "dbkse",
@@ -220080,7 +220206,8 @@
               "originChainId": "20240324",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/20240324.png"
         },
         "20241133": {
           "chain_name": "Proxima",
@@ -220423,7 +220550,8 @@
               "originChainId": "20482050",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/20482050.png"
         },
         "21000001": {
           "chain_name": "corn-testnet",
@@ -220576,7 +220704,8 @@
               "originChainId": "24772477",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/24772477.png"
         },
         "27082017": {
           "chain_name": "exlvolta",
@@ -220938,7 +221067,8 @@
               "originChainId": "37084624",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/37084624.png"
         },
         "43214913": {
           "chain_name": "mais",
@@ -221074,7 +221204,8 @@
               "originChainId": "50591822",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/50591822.png"
         },
         "52027080": {
           "chain_name": "tdtbc",
@@ -221405,7 +221536,8 @@
               "originChainId": "68840142",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/68840142.png"
         },
         "77777777": {
           "chain_name": "cryptos-testnet-beta",
@@ -221681,7 +221813,8 @@
               "originChainId": "88558801",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/88558801.png"
         },
         "89127398": {
           "chain_name": "krown-testnet",
@@ -221755,7 +221888,8 @@
               "originChainId": "89127398",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/89127398.png"
         },
         "91562037": {
           "chain_name": "mst-testnet",
@@ -221966,7 +222100,8 @@
               "originChainId": "96969696",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/96969696.png"
         },
         "99415706": {
           "chain_name": "TOYS",
@@ -222315,7 +222450,8 @@
               "originChainId": "188962142",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/188962142.png"
         },
         "188962150": {
           "chain_name": "crynux-rh-testnet",
@@ -222378,7 +222514,8 @@
               "originChainId": "188962150",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/188962150.png"
         },
         "222000222": {
           "chain_name": "kanazawa",
@@ -222454,7 +222591,8 @@
               "originChainId": "222000222",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/222000222.png"
         },
         "245022929": {
           "chain_name": "neonevm-devnet-rollup",
@@ -222736,7 +222874,8 @@
               "originChainId": "328527624",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/328527624.png"
         },
         "344106930": {
           "chain_name": "deprected-calypso-testnet",
@@ -222807,7 +222946,8 @@
               "originChainId": "344106930",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/344106930.png"
         },
         "356256156": {
           "chain_name": "tGTH",
@@ -222941,7 +223081,8 @@
               "originChainId": "420420417",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/420420417.png"
         },
         "476158412": {
           "chain_name": "deprecated-europa-testnet",
@@ -223012,7 +223153,8 @@
               "originChainId": "476158412",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/476158412.png"
         },
         "476462898": {
           "chain_name": "Skopje",
@@ -223082,7 +223224,8 @@
               "originChainId": "476462898",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/476462898.png"
         },
         "486217935": {
           "chain_name": "dGTH",
@@ -223216,7 +223359,8 @@
               "originChainId": "503129905",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/503129905.png"
         },
         "531050104": {
           "chain_name": "sophon-testnet",
@@ -223349,7 +223493,8 @@
               "originChainId": "737998412",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/737998412.png"
         },
         "889910245": {
           "chain_name": "PTCE",
@@ -223490,7 +223635,8 @@
               "originChainId": "974399131",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/974399131.png"
         },
         "999999999": {
           "chain_name": "zsep",
@@ -223632,7 +223778,8 @@
               "originChainId": "1000000003",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1000000003.png"
         },
         "1020352220": {
           "chain_name": "titan-testnet",
@@ -224062,7 +224209,8 @@
               "originChainId": "1417429182",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1417429182.png"
         },
         "1444673419": {
           "chain_name": "europa-testnet",
@@ -224133,7 +224281,8 @@
               "originChainId": "1444673419",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1444673419.png"
         },
         "1517929550": {
           "chain_name": "deprecated-titan-testnet",
@@ -224275,7 +224424,8 @@
               "originChainId": "1523903251",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1523903251.png"
         },
         "1570754601": {
           "chain_name": "hst-test",
@@ -224345,7 +224495,8 @@
               "originChainId": "1570754601",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1570754601.png"
         },
         "1660990954": {
           "chain_name": "sn-sepolia",
@@ -224415,7 +224566,8 @@
               "originChainId": "1660990954",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1660990954.png"
         },
         "1666700000": {
           "chain_name": "hmy-b-s0",
@@ -225244,7 +225396,8 @@
               "originChainId": "4216137055",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/4216137055.png"
         },
         "7088110746": {
           "chain_name": "pectra5",
@@ -225389,7 +225542,8 @@
               "originChainId": "8691942025",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/8691942025.png"
         },
         "11297108099": {
           "chain_name": "tpalm",
@@ -225525,7 +225679,8 @@
               "originChainId": "28872323069",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/28872323069.png"
         },
         "37714555429": {
           "chain_name": "xaitestnet",
@@ -225666,7 +225821,8 @@
               "originChainId": "44474237230",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/44474237230.png"
         },
         "60531373273": {
           "chain_name": "lth-test",
@@ -225878,7 +226034,8 @@
               "originChainId": "96737205180",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/96737205180.png"
         },
         "111551119090": {
           "chain_name": "thanos-sepolia",
@@ -226232,7 +226389,8 @@
               "originChainId": "197710212031",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/197710212031.png"
         },
         "202402181627": {
           "chain_name": "gmnetwork-testnet",
@@ -226583,7 +226741,8 @@
               "originChainId": "920637907288165",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/920637907288165.png"
         },
         "2713017997578000": {
           "chain_name": "dchaint",
@@ -226653,7 +226812,8 @@
               "originChainId": "2713017997578000",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/2713017997578000.png"
         }
       }
     }
