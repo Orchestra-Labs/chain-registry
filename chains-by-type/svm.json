@@ -1,6 +1,6 @@
 {
   "sha": "a4a47a4aacefa8a9b0799c411bbc9bb3f27fc173",
-  "lastUpdated": "2026-12-13T03:12:04.224Z",
+  "lastUpdated": "2026-12-13T03:12:39.691Z",
   "data": {
     "mainnet": {
       "svm": {
@@ -248701,12 +248701,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://solana-devnet.api.onfinality.io/public",
-              "provider": "OnFinality"
-            },
-            {
               "address": "https://api.devnet.solana.com",
               "provider": "Solana"
+            },
+            {
+              "address": "https://solana-devnet.api.onfinality.io/public",
+              "provider": "OnFinality"
             }
           ],
           "rest_uris": [],
