@@ -1,6 +1,6 @@
 {
   "sha": "a4a47a4aacefa8a9b0799c411bbc9bb3f27fc173",
-  "lastUpdated": "2026-12-14T03:11:37.972Z",
+  "lastUpdated": "2026-12-14T03:14:12.196Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -19256,12 +19256,12 @@
               "provider": "au"
             },
             {
-              "address": "https://01-gravelines-003-01.rpc.tatum.io/ext/bc/C/rpc",
-              "provider": "tatum"
-            },
-            {
               "address": "https://flare.rpc.thirdweb.com",
               "provider": "thirdweb"
+            },
+            {
+              "address": "https://01-gravelines-003-01.rpc.tatum.io/ext/bc/C/rpc",
+              "provider": "tatum"
             },
             {
               "address": "https://flare-bundler.etherspot.io",
@@ -19411,7 +19411,8 @@
               "originChainId": "15",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/15.png"
         },
         "17": {
           "chain_name": "tfi",
@@ -20821,15 +20822,15 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://erpc.xdcrpc.com",
+              "provider": "xdcrpc"
+            },
+            {
               "address": "https://rpc.ankr.com/xdc",
               "provider": "ankr"
             },
             {
               "address": "https://rpc.xdcrpc.com",
-              "provider": "xdcrpc"
-            },
-            {
-              "address": "https://erpc.xdcrpc.com",
               "provider": "xdcrpc"
             },
             {
@@ -22813,12 +22814,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://syscoin.public-rpc.com",
-              "provider": "public-rpc"
-            },
-            {
               "address": "https://57.rpc.thirdweb.com",
               "provider": "thirdweb"
+            },
+            {
+              "address": "https://syscoin.public-rpc.com",
+              "provider": "public-rpc"
             }
           ],
           "rest_uris": [],
@@ -23111,16 +23112,16 @@
               "provider": "etc-network"
             },
             {
-              "address": "https://etc.etcdesktop.com",
-              "provider": "etcdesktop"
-            },
-            {
               "address": "https://etc.rivet.link",
               "provider": "rivet"
             },
             {
               "address": "https://besu-at.etc-network.info",
               "provider": "etc-network"
+            },
+            {
+              "address": "https://etc.etcdesktop.com",
+              "provider": "etcdesktop"
             },
             {
               "address": "https://etc.mytokenpocket.vip",
@@ -25167,16 +25168,16 @@
               "provider": "publicnode"
             },
             {
+              "address": "https://gnosis.api.onfinality.io/public",
+              "provider": "onfinality"
+            },
+            {
               "address": "https://rpc.ankr.com/gnosis",
               "provider": "ankr"
             },
             {
               "address": "https://gnosis-mainnet.public.blastapi.io",
               "provider": "blastapi"
-            },
-            {
-              "address": "https://gnosis.api.onfinality.io/public",
-              "provider": "onfinality"
             },
             {
               "address": "https://gnosis.blockpi.network/v1/rpc/public",
@@ -43426,10 +43427,6 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://qng.rpc.qitmeer.io",
-              "provider": "qitmeer"
-            },
-            {
               "address": "https://rpc.dimai.ai",
               "provider": "dimai"
             },
@@ -43452,6 +43449,10 @@
             {
               "address": "https://evm-dataseed.meerscan.com",
               "provider": "meerscan"
+            },
+            {
+              "address": "https://qng.rpc.qitmeer.io",
+              "provider": "qitmeer"
             },
             {
               "address": "https://mainnet.meerlabs.com",
@@ -60692,12 +60693,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.silicon.network",
-              "provider": "silicon"
-            },
-            {
               "address": "https://silicon-mainnet.nodeinfra.com",
               "provider": "nodeinfra"
+            },
+            {
+              "address": "https://rpc.silicon.network",
+              "provider": "silicon"
             }
           ],
           "rest_uris": [],
@@ -66529,7 +66530,8 @@
               "originChainId": "3864",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/3864.png"
         },
         "3888": {
           "chain_name": "kalymainnet",
@@ -74942,12 +74944,12 @@
               "provider": "blastapi"
             },
             {
-              "address": "https://zetachain-mainnet.g.allthatnode.com/archive/evm",
-              "provider": "allthatnode"
-            },
-            {
               "address": "https://7000.rpc.thirdweb.com",
               "provider": "thirdweb"
+            },
+            {
+              "address": "https://zetachain-mainnet.g.allthatnode.com/archive/evm",
+              "provider": "allthatnode"
             }
           ],
           "rest_uris": [],
@@ -92702,16 +92704,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.eth.haqq.network",
-              "provider": "haqq"
-            },
-            {
               "address": "https://haqq-evm-rpc.publicnode.com",
               "provider": "publicnode"
             },
             {
               "address": "https://haqq.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://rpc.eth.haqq.network",
+              "provider": "haqq"
             }
           ],
           "rest_uris": [],
@@ -131828,6 +131830,10 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://hypra.rpc.thirdweb.com",
+              "provider": "thirdweb"
+            },
+            {
               "address": "https://rpc.hypra.network",
               "provider": "hypra"
             },
@@ -131842,10 +131848,6 @@
             {
               "address": "https://rpc.rthcentral.org",
               "provider": "rthcentral"
-            },
-            {
-              "address": "https://hypra.rpc.thirdweb.com",
-              "provider": "thirdweb"
             }
           ],
           "rest_uris": [],
@@ -145675,16 +145677,16 @@
               "provider": "flare"
             },
             {
+              "address": "https://songbird-testnet-coston.rpc.thirdweb.com",
+              "provider": "thirdweb"
+            },
+            {
               "address": "https://01-gravelines-004-01.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
             {
               "address": "https://02-chicago-004-02.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
-            },
-            {
-              "address": "https://songbird-testnet-coston.rpc.thirdweb.com",
-              "provider": "thirdweb"
             },
             {
               "address": "https://02-tokyo-004-03.rpc.tatum.io/ext/bc/C/rpc",
@@ -147783,16 +147785,16 @@
               "provider": "enosys"
             },
             {
+              "address": "https://flare-testnet-coston2.rpc.thirdweb.com",
+              "provider": "thirdweb"
+            },
+            {
               "address": "https://02-chicago-005-02.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
             {
               "address": "https://02-tokyo-005-03.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
-            },
-            {
-              "address": "https://flare-testnet-coston2.rpc.thirdweb.com",
-              "provider": "thirdweb"
             },
             {
               "address": "https://flaretestnet-bundler.etherspot.io",
@@ -176862,16 +176864,16 @@
               "provider": "drpc"
             },
             {
-              "address": "https://zetachain-athens.g.allthatnode.com/archive/evm",
-              "provider": "allthatnode"
+              "address": "https://7001.rpc.thirdweb.com",
+              "provider": "thirdweb"
             },
             {
               "address": "https://zetachain-athens-evm.blockpi.network/v1/rpc/public",
               "provider": "blockpi"
             },
             {
-              "address": "https://7001.rpc.thirdweb.com",
-              "provider": "thirdweb"
+              "address": "https://zetachain-athens.g.allthatnode.com/archive/evm",
+              "provider": "allthatnode"
             }
           ],
           "rest_uris": [],
@@ -193740,12 +193742,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc-floripa.wireshape.org",
-              "provider": "wireshape"
-            },
-            {
               "address": "https://wireshape-floripa-testnet.rpc.thirdweb.com",
               "provider": "thirdweb"
+            },
+            {
+              "address": "https://rpc-floripa.wireshape.org",
+              "provider": "wireshape"
             }
           ],
           "rest_uris": [],
@@ -200131,12 +200133,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.o.xyz",
-              "provider": "o"
-            },
-            {
               "address": "https://84841.rpc.thirdweb.com",
               "provider": "thirdweb"
+            },
+            {
+              "address": "https://rpc.o.xyz",
+              "provider": "o"
             }
           ],
           "rest_uris": [],
@@ -219734,6 +219736,10 @@
               "provider": "publicnode"
             },
             {
+              "address": "https://sepolia.drpc.org",
+              "provider": "drpc"
+            },
+            {
               "address": "https://eth-sepolia.g.alchemy.com/v2/WddzdzI2o9S3COdT73d5w6AIogbKq4X-",
               "provider": "alchemy"
             },
@@ -219744,10 +219750,6 @@
             {
               "address": "https://rpc2.sepolia.org",
               "provider": "sepolia"
-            },
-            {
-              "address": "https://sepolia.drpc.org",
-              "provider": "drpc"
             }
           ],
           "rest_uris": [],
