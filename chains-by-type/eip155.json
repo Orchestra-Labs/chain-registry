@@ -1,6 +1,6 @@
 {
   "sha": "a4a47a4aacefa8a9b0799c411bbc9bb3f27fc173",
-  "lastUpdated": "2026-12-13T03:12:39.691Z",
+  "lastUpdated": "2026-12-14T03:11:37.972Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -14900,7 +14900,7 @@
         },
         "2": {
           "chain_name": "exp",
-          "status": "killed",
+          "status": "live",
           "website": "https://expanse.tech",
           "network_level": "mainnet",
           "pretty_name": "Expanse Network",
@@ -19351,7 +19351,7 @@
         },
         "15": {
           "chain_name": "diode",
-          "status": "killed",
+          "status": "live",
           "website": "https://diode.io/prenet",
           "network_level": "mainnet",
           "pretty_name": "Diode Prenet",
@@ -33678,10 +33678,11 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
-              ]
+                "ethereum-lists"
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": true,
@@ -44930,78 +44931,6 @@
             }
           }
         },
-        "938": {
-          "chain_name": "haust",
-          "status": "live",
-          "website": "https://haust.network/",
-          "network_level": "mainnet",
-          "pretty_name": "Haust Mainnet",
-          "chain_type": "eip155",
-          "chain_id": "938",
-          "bech32_prefix": "",
-          "fees": [
-            {
-              "denom": "wei",
-              "gasPriceStep": {
-                "low": 0.01,
-                "average": 0.025,
-                "high": 0.04
-              }
-            }
-          ],
-          "staking_denoms": [
-            "wei"
-          ],
-          "rpc_uris": [
-            {
-              "address": "https://haust-network-rpc.eu-north-2.gateway.fm",
-              "provider": "gateway"
-            }
-          ],
-          "rest_uris": [],
-          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/938.png",
-          "explorers": [
-            {
-              "kind": "blockscout",
-              "url": "https://haust-network-blockscout.eu-north-2.gateway.fm",
-              "tx_page": "https://haust-network-blockscout.eu-north-2.gateway.fm/tx/${txHash}"
-            }
-          ],
-          "verification": {
-            "chain_type": {
-              "verified": false,
-              "by": [
-                "ethereum-lists"
-              ],
-              "note": "its RPC answers another chain ID"
-            },
-            "network_level": {
-              "verified": false,
-              "by": [
-                "names"
-              ]
-            }
-          },
-          "assets": {
-            "wei": {
-              "denom": "wei",
-              "amount": "0",
-              "displayAmount": "0",
-              "isIbc": false,
-              "logo": "https://icons.llamao.fi/icons/chains/rsz_haust.jpg",
-              "symbol": "HAUST",
-              "name": "HAUST",
-              "exponent": 18,
-              "isFeeToken": true,
-              "networkName": "Haust Mainnet",
-              "chainId": "938",
-              "price": 0,
-              "originDenom": "wei",
-              "originChainId": "938",
-              "tokenType": "native"
-            }
-          }
-        },
         "944": {
           "chain_name": "zigchain",
           "status": "live",
@@ -45431,7 +45360,7 @@
         },
         "970": {
           "chain_name": "ccn",
-          "status": "live",
+          "status": "killed",
           "website": "https://oortech.com",
           "network_level": "mainnet",
           "pretty_name": "Oort Mainnet",
@@ -45461,9 +45390,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/970.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -46684,7 +46613,7 @@
         },
         "1010": {
           "chain_name": "EVC",
-          "status": "live",
+          "status": "killed",
           "website": "https://evrice.com",
           "network_level": "mainnet",
           "pretty_name": "Evrice Network",
@@ -46717,8 +46646,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -47163,7 +47091,7 @@
         },
         "1030": {
           "chain_name": "cfx",
-          "status": "live",
+          "status": "killed",
           "website": "https://confluxnetwork.org",
           "network_level": "mainnet",
           "pretty_name": "Conflux eSpace",
@@ -47193,9 +47121,9 @@
           "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_conflux.jpg",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -47230,7 +47158,7 @@
               "amount": "0",
               "displayAmount": "0",
               "isIbc": false,
-              "logo": "https://coin-images.coingecko.com/coins/images/53705/large/usdt0.jpg?1737086183",
+              "logo": "",
               "symbol": "USDT0",
               "name": "USDT0",
               "exponent": 6,
@@ -47242,8 +47170,7 @@
               "originChainId": "1030",
               "contractAddress": "0xaf37e8b6c9ed7f6318979f56fc287d76c30847ff",
               "tokenType": "erc20",
-              "verified": true,
-              "coinGeckoId": "usdt0"
+              "verified": true
             }
           }
         },
@@ -47320,7 +47247,7 @@
         },
         "1062": {
           "chain_name": "bighive",
-          "status": "killed",
+          "status": "live",
           "website": "https://bighive-beets.com",
           "network_level": "mainnet",
           "pretty_name": "Bighive Mainnet",
@@ -47357,9 +47284,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -51718,7 +51645,7 @@
         },
         "1404": {
           "chain_name": "bdag",
-          "status": "live",
+          "status": "killed",
           "website": "https://bdagexplorer.com",
           "network_level": "mainnet",
           "pretty_name": "BlockDAG",
@@ -51754,9 +51681,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -51861,7 +51788,7 @@
         },
         "1425": {
           "chain_name": "onino",
-          "status": "killed",
+          "status": "live",
           "website": "https://onino.io",
           "network_level": "mainnet",
           "pretty_name": "ONINO Mainnet",
@@ -51901,7 +51828,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -58510,7 +58438,7 @@
         },
         "2099": {
           "chain_name": "pikochain",
-          "status": "live",
+          "status": "killed",
           "website": "https://pikochain.serveousercontent.com",
           "network_level": "mainnet",
           "pretty_name": "PikoChain",
@@ -58539,9 +58467,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -60742,7 +60670,7 @@
         },
         "2355": {
           "chain_name": "silicon-zk",
-          "status": "killed",
+          "status": "live",
           "website": "https://docs.silicon.network",
           "network_level": "mainnet",
           "pretty_name": "Silicon zkEVM",
@@ -60782,9 +60710,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -64338,7 +64266,7 @@
         },
         "3269": {
           "chain_name": "dubx",
-          "status": "killed",
+          "status": "live",
           "website": "https://arabianchain.org",
           "network_level": "mainnet",
           "pretty_name": "Dubxcoin network",
@@ -64367,9 +64295,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -66528,6 +66456,77 @@
               "price": 0,
               "originDenom": "wei",
               "originChainId": "3838",
+              "tokenType": "native"
+            }
+          }
+        },
+        "3864": {
+          "chain_name": "haust-network",
+          "status": "live",
+          "website": "https://haust.network/",
+          "network_level": "mainnet",
+          "pretty_name": "Haust Network",
+          "chain_type": "eip155",
+          "chain_id": "3864",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://rpc.haust.gateway.fm",
+              "provider": "gateway"
+            }
+          ],
+          "rest_uris": [],
+          "explorers": [
+            {
+              "kind": "Haustscan",
+              "url": "https://haustscan.com",
+              "tx_page": "https://haustscan.com/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "chainlist.org",
+                "slip44"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "https://icons.llamao.fi/icons/chains/rsz_haust.jpg",
+              "symbol": "HAUST",
+              "name": "Haust",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "Haust Network",
+              "chainId": "3864",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "3864",
               "tokenType": "native"
             }
           }
@@ -74493,7 +74492,7 @@
         },
         "6880": {
           "chain_name": "mtt-network",
-          "status": "killed",
+          "status": "live",
           "website": "https://mtt.network",
           "network_level": "mainnet",
           "pretty_name": "MTT Network",
@@ -74529,9 +74528,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -75683,7 +75682,7 @@
         },
         "7217": {
           "chain_name": "qsc",
-          "status": "killed",
+          "status": "live",
           "website": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev",
           "network_level": "mainnet",
           "pretty_name": "Quantum Solution Coin Mainnet",
@@ -75715,7 +75714,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -92757,6 +92757,77 @@
             }
           }
         },
+        "11415": {
+          "chain_name": "ulejra",
+          "status": "live",
+          "website": "https://ulejra.ai",
+          "network_level": "mainnet",
+          "pretty_name": "Ulejra Network",
+          "chain_type": "eip155",
+          "chain_id": "11415",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://rpc.ulejra.org",
+              "provider": "ulejra"
+            }
+          ],
+          "rest_uris": [],
+          "explorers": [
+            {
+              "kind": "Ulejra Network Explorer",
+              "url": "https://explorer-new.ulejra.org",
+              "tx_page": "https://explorer-new.ulejra.org/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": false,
+              "by": [
+                "ethereum-lists"
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "slip44"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "",
+              "symbol": "ULJGAS",
+              "name": "Ulejra Network Gas (no value)",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "Ulejra Network",
+              "chainId": "11415",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "11415",
+              "tokenType": "native"
+            }
+          }
+        },
         "11451": {
           "chain_name": "egoldchain",
           "status": "killed",
@@ -95090,7 +95161,7 @@
         },
         "15551": {
           "chain_name": "loop",
-          "status": "killed",
+          "status": "live",
           "website": "http://theloopnetwork.org/",
           "network_level": "mainnet",
           "pretty_name": "LoopNetwork Mainnet",
@@ -97657,9 +97728,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -115962,9 +116033,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -118961,7 +119032,7 @@
         },
         "80096": {
           "chain_name": "hzc",
-          "status": "killed",
+          "status": "live",
           "website": "http://hizoco.net",
           "network_level": "mainnet",
           "pretty_name": "Hizoco mainnet",
@@ -118991,9 +119062,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/80096.png",
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -121430,7 +121501,7 @@
         },
         "96369": {
           "chain_name": "lux",
-          "status": "killed",
+          "status": "live",
           "website": "https://lux.network",
           "network_level": "mainnet",
           "pretty_name": "Lux Mainnet",
@@ -121472,9 +121543,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -123342,9 +123413,9 @@
         "102030": {
           "chain_name": "ctc",
           "status": "live",
-          "website": "https://creditcoin.org",
+          "website": "https://ctcchain.org",
           "network_level": "mainnet",
-          "pretty_name": "Creditcoin",
+          "pretty_name": "CTC Chain",
           "chain_type": "eip155",
           "chain_id": "102030",
           "bech32_prefix": "",
@@ -123401,7 +123472,7 @@
               "name": "CTC",
               "exponent": 18,
               "isFeeToken": true,
-              "networkName": "Creditcoin",
+              "networkName": "CTC Chain",
               "chainId": "102030",
               "price": 0,
               "originDenom": "wei",
@@ -124445,9 +124516,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -130465,7 +130536,7 @@
         },
         "482120": {
           "chain_name": "btcwchain",
-          "status": "killed",
+          "status": "live",
           "website": "https://btcw.tech",
           "network_level": "mainnet",
           "pretty_name": "Bitcoin Swap",
@@ -130502,9 +130573,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -131897,7 +131968,7 @@
         },
         "651940": {
           "chain_name": "ALL",
-          "status": "killed",
+          "status": "live",
           "website": "https://alltra.world",
           "network_level": "mainnet",
           "pretty_name": "ALL Mainnet",
@@ -131934,9 +132005,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -135197,7 +135268,7 @@
         },
         "1000001": {
           "chain_name": "wvm",
-          "status": "killed",
+          "status": "live",
           "website": "https://e-talk.xyz/webchain",
           "network_level": "mainnet",
           "pretty_name": "WebChain ETK",
@@ -135234,9 +135305,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -136707,6 +136778,76 @@
               "price": 0,
               "originDenom": "wei",
               "originChainId": "5112023",
+              "tokenType": "native"
+            }
+          }
+        },
+        "5200207": {
+          "chain_name": "oyo",
+          "status": "live",
+          "website": "https://oyonetwork.com",
+          "network_level": "mainnet",
+          "pretty_name": "OYO Network",
+          "chain_type": "eip155",
+          "chain_id": "5200207",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://rpc.oyonetwork.com",
+              "provider": "oyonetwork"
+            }
+          ],
+          "rest_uris": [],
+          "explorers": [
+            {
+              "kind": "Orunmila",
+              "url": "https://scan.oyonetwork.com",
+              "tx_page": "https://scan.oyonetwork.com/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "slip44"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "",
+              "symbol": "OYO",
+              "name": "OYO",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "OYO Network",
+              "chainId": "5200207",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "5200207",
               "tokenType": "native"
             }
           }
@@ -169071,6 +169212,7 @@
             }
           ],
           "rest_uris": [],
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/3290.png",
           "explorers": [
             {
               "kind": "VirBiCoin Testnet Explorer",
@@ -169110,8 +169252,7 @@
               "originChainId": "3290",
               "tokenType": "native"
             }
-          },
-          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/3290.png"
+          }
         },
         "3300": {
           "chain_name": "realiotestnet",
@@ -198574,7 +198715,7 @@
         },
         "77410": {
           "chain_name": "rwachain-sepolia",
-          "status": "live",
+          "status": "killed",
           "website": "https://rwa-chain.io",
           "network_level": "testnet",
           "pretty_name": "RWA Chain Sepolia",
@@ -198610,9 +198751,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -202995,9 +203136,9 @@
         "102031": {
           "chain_name": "ctctest",
           "status": "live",
-          "website": "https://creditcoin.org",
+          "website": "https://ctcchain.org",
           "network_level": "testnet",
-          "pretty_name": "Creditcoin Testnet",
+          "pretty_name": "CTC Chain Testnet",
           "chain_type": "eip155",
           "chain_id": "102031",
           "bech32_prefix": "",
@@ -203054,7 +203195,7 @@
               "name": "Testnet CTC",
               "exponent": 18,
               "isFeeToken": true,
-              "networkName": "Creditcoin Testnet",
+              "networkName": "CTC Chain Testnet",
               "chainId": "102031",
               "price": 0,
               "originDenom": "wei",
@@ -203066,9 +203207,9 @@
         "102032": {
           "chain_name": "ctcdev",
           "status": "live",
-          "website": "https://creditcoin.org",
+          "website": "https://ctcchain.org",
           "network_level": "testnet",
-          "pretty_name": "Creditcoin Devnet",
+          "pretty_name": "CTC Chain Devnet",
           "chain_type": "eip155",
           "chain_id": "102032",
           "bech32_prefix": "",
@@ -203125,7 +203266,7 @@
               "name": "Devnet CTC",
               "exponent": 18,
               "isFeeToken": true,
-              "networkName": "Creditcoin Devnet",
+              "networkName": "CTC Chain Devnet",
               "chainId": "102032",
               "price": 0,
               "originDenom": "wei",
@@ -205494,7 +205635,7 @@
         },
         "153871": {
           "chain_name": "orqus-testnet",
-          "status": "live",
+          "status": "killed",
           "website": "https://orqus.io",
           "network_level": "testnet",
           "pretty_name": "Orqus Testnet",
@@ -216742,7 +216883,7 @@
         },
         "2000251": {
           "chain_name": "aegis-testnet",
-          "status": "killed",
+          "status": "live",
           "website": "https://testnet.aegscan.com",
           "network_level": "testnet",
           "pretty_name": "Aegis Testnet",
@@ -216771,9 +216912,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -224915,13 +225056,6 @@
           ],
           "rest_uris": [],
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1523903251.png",
-          "explorers": [
-            {
-              "kind": "Haust Network Testnet Explorer",
-              "url": "https://explorer-testnet.haust.app",
-              "tx_page": "https://explorer-testnet.haust.app/tx/${txHash}"
-            }
-          ],
           "verification": {
             "chain_type": {
               "verified": false,
@@ -224986,13 +225120,6 @@
           ],
           "rest_uris": [],
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1570754601.png",
-          "explorers": [
-            {
-              "kind": "blockscout",
-              "url": "https://haust-testnet-blockscout.eu-north-2.gateway.fm",
-              "tx_page": "https://haust-testnet-blockscout.eu-north-2.gateway.fm/tx/${txHash}"
-            }
-          ],
           "verification": {
             "chain_type": {
               "verified": false,
