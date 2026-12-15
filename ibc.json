@@ -157,6 +157,18 @@
           "channel_id": "channel-77"
         }
       },
+      "aether-1,osmosis-1": {
+        "aether-1": {
+          "client_id": "07-tendermint-0",
+          "connection_id": "connection-0",
+          "channel_id": "channel-0"
+        },
+        "osmosis-1": {
+          "client_id": "07-tendermint-3780",
+          "connection_id": "connection-11111",
+          "channel_id": "channel-111112"
+        }
+      },
       "agoric-3,archway-1": {
         "agoric-3": {
           "client_id": "07-tendermint-75",
@@ -11093,9 +11105,9 @@
       }
     }
   },
-  "lastUpdated": "2026-12-14T03:11:39.648Z",
+  "lastUpdated": "2026-12-15T03:11:56.537Z",
   "commitHashes": {
-    "mainnetHash": "a4a47a4aacefa8a9b0799c411bbc9bb3f27fc173",
-    "testnetHash": "a4a47a4aacefa8a9b0799c411bbc9bb3f27fc173"
+    "mainnetHash": "e9e9013ad0a1cc7cd9f1d2c85da9079324c9f4cf",
+    "testnetHash": "e9e9013ad0a1cc7cd9f1d2c85da9079324c9f4cf"
   }
 }
