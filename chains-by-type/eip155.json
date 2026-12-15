@@ -1,6 +1,6 @@
 {
   "sha": "e9e9013ad0a1cc7cd9f1d2c85da9079324c9f4cf",
-  "lastUpdated": "2026-12-15T03:11:54.526Z",
+  "lastUpdated": "2026-12-15T03:14:29.701Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -20822,15 +20822,15 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://erpc.xdcrpc.com",
-              "provider": "xdcrpc"
-            },
-            {
               "address": "https://rpc.ankr.com/xdc",
               "provider": "ankr"
             },
             {
               "address": "https://rpc.xdcrpc.com",
+              "provider": "xdcrpc"
+            },
+            {
+              "address": "https://erpc.xdcrpc.com",
               "provider": "xdcrpc"
             },
             {
@@ -31884,12 +31884,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://opbnb-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
               "address": "https://opbnb.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://opbnb-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
             }
           ],
           "rest_uris": [],
@@ -47583,12 +47583,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://zkevm-rpc.com",
-              "provider": "zkevm-rpc"
-            },
-            {
               "address": "https://polygon-zkevm.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://zkevm-rpc.com",
+              "provider": "zkevm-rpc"
             }
           ],
           "rest_uris": [],
@@ -49838,16 +49838,16 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://rpc.api.moonbeam.network",
+              "provider": "moonbeam"
+            },
+            {
               "address": "https://moonbeam.public.blastapi.io",
               "provider": "blastapi"
             },
             {
               "address": "https://moonbeam.api.onfinality.io/public",
               "provider": "onfinality"
-            },
-            {
-              "address": "https://rpc.api.moonbeam.network",
-              "provider": "moonbeam"
             },
             {
               "address": "https://moonbeam.unitedbloc.com",
@@ -50028,12 +50028,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://moonriver.api.onfinality.io/public",
-              "provider": "onfinality"
-            },
-            {
               "address": "https://rpc.api.moonriver.moonbeam.network",
               "provider": "moonbeam"
+            },
+            {
+              "address": "https://moonriver.api.onfinality.io/public",
+              "provider": "onfinality"
             },
             {
               "address": "https://moonriver.public.blastapi.io",
@@ -51676,7 +51676,7 @@
             }
           ],
           "rest_uris": [],
-          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_vflow.jpg",
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/1408.png",
           "explorers": [
             {
               "kind": "subscan",
@@ -92712,16 +92712,16 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://rpc.eth.haqq.network",
+              "provider": "haqq"
+            },
+            {
               "address": "https://haqq-evm-rpc.publicnode.com",
               "provider": "publicnode"
             },
             {
               "address": "https://haqq.drpc.org",
               "provider": "drpc"
-            },
-            {
-              "address": "https://rpc.eth.haqq.network",
-              "provider": "haqq"
             }
           ],
           "rest_uris": [],
@@ -159983,16 +159983,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://moonbeam-alpha.api.onfinality.io/public",
-              "provider": "onfinality"
-            },
-            {
-              "address": "https://moonbase-alpha.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://rpc.api.moonbase.moonbeam.network",
               "provider": "moonbeam"
+            },
+            {
+              "address": "https://moonbeam-alpha.api.onfinality.io/public",
+              "provider": "onfinality"
             },
             {
               "address": "https://moonbase-alpha.public.blastapi.io",
@@ -160001,6 +159997,10 @@
             {
               "address": "https://moonbase.unitedbloc.com",
               "provider": "unitedbloc"
+            },
+            {
+              "address": "https://moonbase-alpha.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -199384,16 +199384,16 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://polygon-amoy.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
               "provider": "blockreq"
             },
             {
               "address": "https://polygon-amoy.rpc.thyme.sh/public",
               "provider": "thyme"
+            },
+            {
+              "address": "https://polygon-amoy.drpc.org",
+              "provider": "drpc"
             },
             {
               "address": "https://rpc.satelink.network/rpc/amoy",
@@ -202886,7 +202886,8 @@
               "originChainId": "101090",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/101090.png"
         },
         "101102": {
           "chain_name": "vord-testnet",
