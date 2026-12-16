@@ -31880,12 +31880,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://opbnb.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://opbnb-rpc.blockreq.com/v1/rpc/public",
               "provider": "blockreq"
+            },
+            {
+              "address": "https://opbnb.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -47583,12 +47583,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://polygon-zkevm.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://zkevm-rpc.com",
               "provider": "zkevm-rpc"
+            },
+            {
+              "address": "https://polygon-zkevm.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -60696,12 +60696,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://silicon-mainnet.nodeinfra.com",
-              "provider": "nodeinfra"
-            },
-            {
               "address": "https://rpc.silicon.network",
               "provider": "silicon"
+            },
+            {
+              "address": "https://silicon-mainnet.nodeinfra.com",
+              "provider": "nodeinfra"
             }
           ],
           "rest_uris": [],
@@ -104679,12 +104679,12 @@
               "provider": "daybreak-rpc"
             },
             {
-              "address": "https://holosol.xyz/evm/arbitrum",
-              "provider": "holosol"
-            },
-            {
               "address": "https://rpc.satelink.network/rpc/arbitrum",
               "provider": "satelink"
+            },
+            {
+              "address": "https://holosol.xyz/evm/arbitrum",
+              "provider": "holosol"
             }
           ],
           "rest_uris": [],
@@ -106919,12 +106919,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://nova.arbitrum.io/rpc",
-              "provider": "arbitrum"
-            },
-            {
               "address": "https://arbitrum-nova-rpc.publicnode.com",
               "provider": "publicnode"
+            },
+            {
+              "address": "https://nova.arbitrum.io/rpc",
+              "provider": "arbitrum"
             }
           ],
           "rest_uris": [],
@@ -137684,7 +137684,7 @@
             }
           ],
           "rest_uris": [],
-          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_arithmos.jpg",
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/7777002.png",
           "explorers": [
             {
               "kind": "Arithmos Explorer",
@@ -199525,20 +199525,20 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
-              "address": "https://polygon-amoy.rpc.thyme.sh/public",
-              "provider": "thyme"
-            },
-            {
               "address": "https://polygon-amoy.drpc.org",
               "provider": "drpc"
             },
             {
+              "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
+            },
+            {
               "address": "https://rpc.satelink.network/rpc/amoy",
               "provider": "satelink"
+            },
+            {
+              "address": "https://polygon-amoy.rpc.thyme.sh/public",
+              "provider": "thyme"
             }
           ],
           "rest_uris": [],
@@ -221216,7 +221216,7 @@
             }
           ],
           "rest_uris": [],
-          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_dendritic.jpg",
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/20261206.png",
           "explorers": [
             {
               "kind": "Dendritic Explorer",
