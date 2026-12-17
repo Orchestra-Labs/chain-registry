@@ -1,6 +1,6 @@
 {
-  "sha": "1043f0d3945ea6ed3e7d700059fd0dc17a95c644",
-  "lastUpdated": "2026-12-16T03:12:10.408Z",
+  "sha": "ba9c0d161493b86e30019db72d704db8da337113",
+  "lastUpdated": "2026-12-17T03:11:45.229Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -14900,7 +14900,7 @@
         },
         "2": {
           "chain_name": "exp",
-          "status": "live",
+          "status": "killed",
           "website": "https://expanse.tech",
           "network_level": "mainnet",
           "pretty_name": "Expanse Network",
@@ -20429,7 +20429,7 @@
         },
         "40": {
           "chain_name": "TelosEVM",
-          "status": "live",
+          "status": "killed",
           "website": "https://telos.net",
           "network_level": "mainnet",
           "pretty_name": "Telos EVM Mainnet",
@@ -20469,9 +20469,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -33190,7 +33190,7 @@
         },
         "238": {
           "chain_name": "blast",
-          "status": "live",
+          "status": "killed",
           "website": "https://docs.blastchain.org",
           "network_level": "mainnet",
           "pretty_name": "Blast Mainnet",
@@ -33226,9 +33226,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -45552,7 +45552,7 @@
         },
         "980": {
           "chain_name": "top_evm",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.topnetwork.org/",
           "network_level": "mainnet",
           "pretty_name": "TOP Mainnet EVM",
@@ -51210,7 +51210,7 @@
         },
         "1370": {
           "chain_name": "RAMA",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.ramestta.com",
           "network_level": "mainnet",
           "pretty_name": "Ramestta Mainnet",
@@ -51251,9 +51251,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -51793,7 +51793,7 @@
         },
         "1425": {
           "chain_name": "onino",
-          "status": "killed",
+          "status": "live",
           "website": "https://onino.io",
           "network_level": "mainnet",
           "pretty_name": "ONINO Mainnet",
@@ -51833,7 +51833,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -53890,7 +53891,7 @@
         },
         "1717": {
           "chain_name": "DRC",
-          "status": "killed",
+          "status": "live",
           "website": "https://doric.network",
           "network_level": "mainnet",
           "pretty_name": "Doric Network",
@@ -53927,9 +53928,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -74494,7 +74495,7 @@
         },
         "6880": {
           "chain_name": "mtt-network",
-          "status": "live",
+          "status": "killed",
           "website": "https://mtt.network",
           "network_level": "mainnet",
           "pretty_name": "MTT Network",
@@ -74530,9 +74531,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -78302,8 +78303,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -89334,7 +89334,7 @@
         },
         "9369": {
           "chain_name": "z",
-          "status": "killed",
+          "status": "live",
           "website": "https://zero.tech",
           "network_level": "mainnet",
           "pretty_name": "Z Chain",
@@ -89371,9 +89371,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -92971,7 +92971,7 @@
         },
         "11504": {
           "chain_name": "geb-signet",
-          "status": "live",
+          "status": "killed",
           "website": "https://geb.network",
           "network_level": "mainnet",
           "pretty_name": "GEB Signet",
@@ -93001,9 +93001,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/11504.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -95168,7 +95168,7 @@
         },
         "15551": {
           "chain_name": "loop",
-          "status": "live",
+          "status": "killed",
           "website": "http://theloopnetwork.org/",
           "network_level": "mainnet",
           "pretty_name": "LoopNetwork Mainnet",
@@ -95200,8 +95200,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -118413,6 +118412,7 @@
             }
           ],
           "rest_uris": [],
+          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_logchain.jpg",
           "explorers": [
             {
               "kind": "LOG Chain Explorer",
@@ -118441,7 +118441,7 @@
               "amount": "0",
               "displayAmount": "0",
               "isIbc": false,
-              "logo": "",
+              "logo": "https://icons.llamao.fi/icons/chains/rsz_logchain.jpg",
               "symbol": "LOG",
               "name": "LOG",
               "exponent": 18,
@@ -121526,7 +121526,7 @@
         },
         "96369": {
           "chain_name": "lux",
-          "status": "live",
+          "status": "killed",
           "website": "https://lux.network",
           "network_level": "mainnet",
           "pretty_name": "Lux Mainnet",
@@ -121568,9 +121568,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -126106,7 +126106,7 @@
         },
         "200200": {
           "chain_name": "zoo",
-          "status": "live",
+          "status": "killed",
           "website": "https://zoo.network",
           "network_level": "mainnet",
           "pretty_name": "Zoo Mainnet",
@@ -126148,9 +126148,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -127364,7 +127364,7 @@
         },
         "224400": {
           "chain_name": "conet-mainnet",
-          "status": "live",
+          "status": "killed",
           "website": "https://conet.network",
           "network_level": "mainnet",
           "pretty_name": "CONET Mainnet",
@@ -127405,8 +127405,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC answers another chain ID"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -128628,7 +128627,7 @@
         },
         "290783": {
           "chain_name": "betax",
-          "status": "live",
+          "status": "killed",
           "website": "https://betaxchain.com",
           "network_level": "mainnet",
           "pretty_name": "BetaXChain Mainnet",
@@ -128658,9 +128657,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/290783.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -134497,6 +134496,77 @@
             }
           }
         },
+        "888999": {
+          "chain_name": "droox",
+          "status": "live",
+          "website": "https://droox.app",
+          "network_level": "mainnet",
+          "pretty_name": "Droox Chain",
+          "chain_type": "eip155",
+          "chain_id": "888999",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://rpc.droox.app",
+              "provider": "droox"
+            }
+          ],
+          "rest_uris": [],
+          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_droox.jpg",
+          "explorers": [
+            {
+              "kind": "DrooxScan",
+              "url": "https://scan.droox.app",
+              "tx_page": "https://scan.droox.app/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "slip44"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "https://icons.llamao.fi/icons/chains/rsz_droox.jpg",
+              "symbol": "DROOX",
+              "name": "Droox Coin",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "Droox Chain",
+              "chainId": "888999",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "888999",
+              "tokenType": "native"
+            }
+          }
+        },
         "900000": {
           "chain_name": "psc-s0",
           "status": "killed",
@@ -139997,6 +140067,77 @@
             }
           }
         },
+        "20261212": {
+          "chain_name": "nloc",
+          "status": "live",
+          "website": "https://nloc.cc",
+          "network_level": "mainnet",
+          "pretty_name": "NodeLoc",
+          "chain_type": "eip155",
+          "chain_id": "20261212",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://rpc.nloc.cc",
+              "provider": "nloc"
+            }
+          ],
+          "rest_uris": [],
+          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_nloc.jpg",
+          "explorers": [
+            {
+              "kind": "NodeLoc Explorer",
+              "url": "https://explorer.nloc.cc",
+              "tx_page": "https://explorer.nloc.cc/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "slip44"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "https://icons.llamao.fi/icons/chains/rsz_nloc.jpg",
+              "symbol": "NLOC",
+              "name": "NLOC",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "NodeLoc",
+              "chainId": "20261212",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "20261212",
+              "tokenType": "native"
+            }
+          }
+        },
         "21000000": {
           "chain_name": "corn",
           "status": "killed",
@@ -144915,7 +145056,7 @@
         },
         "383414847825": {
           "chain_name": "zeniq",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.zeniq.dev/",
           "network_level": "mainnet",
           "pretty_name": "Zeniq",
@@ -144957,9 +145098,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -145263,7 +145404,7 @@
         },
         "428962654539583": {
           "chain_name": "yomi",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.kamigotchi.io/",
           "network_level": "mainnet",
           "pretty_name": "Yominet",
@@ -145293,9 +145434,9 @@
           "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_yominet.jpg",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -151239,6 +151380,10 @@
             {
               "address": "https://rpc.zksync-era-testnet.zksync.dev",
               "provider": "zksync"
+            },
+            {
+              "address": "https://zksync-sepolia.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -163746,7 +163891,7 @@
         },
         "1962": {
           "chain_name": "TREX",
-          "status": "live",
+          "status": "killed",
           "website": "https://trex.xyz/",
           "network_level": "testnet",
           "pretty_name": "T-Rex Testnet",
@@ -163776,9 +163921,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1962.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -190398,6 +190543,82 @@
             }
           }
         },
+        "28667": {
+          "chain_name": "aton-lab",
+          "status": "live",
+          "website": "https://aton-chain.com",
+          "network_level": "testnet",
+          "pretty_name": "ATON Lab",
+          "chain_type": "eip155",
+          "chain_id": "28667",
+          "bech32_prefix": "",
+          "slip44": 1,
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://wallet-rpc-lab.aton-chain.com/wallet",
+              "provider": "aton-chain"
+            },
+            {
+              "address": "https://rpc-lab.aton-chain.com/public",
+              "provider": "aton-chain"
+            }
+          ],
+          "rest_uris": [],
+          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_atonlab.jpg",
+          "explorers": [
+            {
+              "kind": "ATON Lab Explorer",
+              "url": "https://explorer.aton-chain.com/lab",
+              "tx_page": "https://explorer.aton-chain.com/lab/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "sources-conflict"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "https://icons.llamao.fi/icons/chains/rsz_atonlab.jpg",
+              "symbol": "ATHR",
+              "name": "ATHR",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "ATON Lab",
+              "chainId": "28667",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "28667",
+              "tokenType": "native"
+            }
+          }
+        },
         "28882": {
           "chain_name": "BobaSepolia",
           "status": "live",
@@ -211136,7 +211357,7 @@
         },
         "485590": {
           "chain_name": "gully-test",
-          "status": "live",
+          "status": "killed",
           "website": "https://gullychain.xyz",
           "network_level": "testnet",
           "pretty_name": "Gully Chain Testnet",
@@ -211174,9 +211395,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -221188,7 +221409,7 @@
         },
         "20261206": {
           "chain_name": "dnd-test",
-          "status": "killed",
+          "status": "live",
           "website": "https://dendritic.network",
           "network_level": "testnet",
           "pretty_name": "Dendritic Testnet",
@@ -221226,9 +221447,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
