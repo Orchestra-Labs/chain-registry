@@ -19244,16 +19244,16 @@
               "provider": "flare"
             },
             {
-              "address": "https://flare.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
               "address": "https://rpc.ankr.com/flare",
               "provider": "ankr"
             },
             {
               "address": "https://rpc.au.cc/flare",
               "provider": "au"
+            },
+            {
+              "address": "https://flare.rpc.thirdweb.com",
+              "provider": "thirdweb"
             },
             {
               "address": "https://01-gravelines-003-01.rpc.tatum.io/ext/bc/C/rpc",
@@ -22806,12 +22806,12 @@
               "provider": "syscoin"
             },
             {
-              "address": "https://57.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
               "address": "https://syscoin-evm.publicnode.com",
               "provider": "publicnode"
+            },
+            {
+              "address": "https://57.rpc.thirdweb.com",
+              "provider": "thirdweb"
             },
             {
               "address": "https://syscoin.public-rpc.com",
@@ -25156,16 +25156,16 @@
               "provider": "gateway"
             },
             {
-              "address": "https://gnosis.api.onfinality.io/public",
-              "provider": "onfinality"
-            },
-            {
               "address": "https://gnosis.oat.farm",
               "provider": "oat"
             },
             {
               "address": "https://gnosis-rpc.publicnode.com",
               "provider": "publicnode"
+            },
+            {
+              "address": "https://gnosis.api.onfinality.io/public",
+              "provider": "onfinality"
             },
             {
               "address": "https://rpc.ankr.com/gnosis",
@@ -31880,12 +31880,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://opbnb.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://opbnb-rpc.blockreq.com/v1/rpc/public",
               "provider": "blockreq"
+            },
+            {
+              "address": "https://opbnb.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -43350,6 +43350,10 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://qng.rpc.qitmeer.io",
+              "provider": "qitmeer"
+            },
+            {
               "address": "https://rpc.dimai.ai",
               "provider": "dimai"
             },
@@ -43372,10 +43376,6 @@
             {
               "address": "https://evm-dataseed.meerscan.com",
               "provider": "meerscan"
-            },
-            {
-              "address": "https://qng.rpc.qitmeer.io",
-              "provider": "qitmeer"
             },
             {
               "address": "https://mainnet.meerlabs.com",
@@ -147960,12 +147960,12 @@
               "provider": "flare"
             },
             {
-              "address": "https://flare-testnet-coston2.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
               "address": "https://coston2.enosys.global/ext/C/rpc",
               "provider": "enosys"
+            },
+            {
+              "address": "https://flare-testnet-coston2.rpc.thirdweb.com",
+              "provider": "thirdweb"
             },
             {
               "address": "https://02-chicago-005-02.rpc.tatum.io/ext/bc/C/rpc",
@@ -176972,12 +176972,12 @@
               "provider": "blastapi"
             },
             {
-              "address": "https://7001.rpc.thirdweb.com",
-              "provider": "thirdweb"
-            },
-            {
               "address": "https://zeta-chain-testnet.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://7001.rpc.thirdweb.com",
+              "provider": "thirdweb"
             },
             {
               "address": "https://zetachain-athens-evm.blockpi.network/v1/rpc/public",
@@ -199747,12 +199747,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
               "address": "https://polygon-amoy.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
             },
             {
               "address": "https://rpc.satelink.network/rpc/amoy",

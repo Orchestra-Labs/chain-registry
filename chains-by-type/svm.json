@@ -248701,12 +248701,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://solana-devnet.api.onfinality.io/public",
-              "provider": "OnFinality"
-            },
-            {
               "address": "https://api.devnet.solana.com",
               "provider": "Solana"
+            },
+            {
+              "address": "https://solana-devnet.api.onfinality.io/public",
+              "provider": "OnFinality"
             }
           ],
           "rest_uris": [],
