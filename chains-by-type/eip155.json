@@ -1,6 +1,6 @@
 {
-  "sha": "f25e504b63e446d6424b5feb4f6522b955924162",
-  "lastUpdated": "2026-12-18T03:11:45.461Z",
+  "sha": "1272e2600e84517771b3b64b3e8e6b1599e1a8a8",
+  "lastUpdated": "2026-12-19T03:11:55.268Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -19347,7 +19347,7 @@
         },
         "15": {
           "chain_name": "diode",
-          "status": "live",
+          "status": "killed",
           "website": "https://diode.io/prenet",
           "network_level": "mainnet",
           "pretty_name": "Diode Prenet",
@@ -36147,9 +36147,9 @@
           "rest_uris": [],
           "explorers": [
             {
-              "kind": "KCC Explorer",
-              "url": "https://explorer.kcc.io/en",
-              "tx_page": "https://explorer.kcc.io/en/tx/${txHash}"
+              "kind": "Codex Scan",
+              "url": "https://scan.codex.io/kcs",
+              "tx_page": "https://scan.codex.io/kcs/tx/${txHash}"
             }
           ],
           "verification": {
@@ -39436,7 +39436,7 @@
         },
         "505": {
           "chain_name": "doto",
-          "status": "killed",
+          "status": "live",
           "website": "https://dotone.online",
           "network_level": "mainnet",
           "pretty_name": "DotOne Smart Chain",
@@ -39473,9 +39473,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -41948,7 +41948,6 @@
             "network_level": {
               "verified": false,
               "by": [
-                "chainlist.org",
                 "slip44"
               ]
             }
@@ -45552,7 +45551,7 @@
         },
         "980": {
           "chain_name": "top_evm",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.topnetwork.org/",
           "network_level": "mainnet",
           "pretty_name": "TOP Mainnet EVM",
@@ -47172,7 +47171,7 @@
         },
         "1062": {
           "chain_name": "bighive",
-          "status": "killed",
+          "status": "live",
           "website": "https://bighive-beets.com",
           "network_level": "mainnet",
           "pretty_name": "Bighive Mainnet",
@@ -47209,9 +47208,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -47595,9 +47594,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/1101.png",
           "explorers": [
             {
-              "kind": "blockscout",
-              "url": "https://zkevm.polygonscan.com",
-              "tx_page": "https://zkevm.polygonscan.com/tx/${txHash}"
+              "kind": "Codex Scan",
+              "url": "https://scan.codex.io/polygonzkevm",
+              "tx_page": "https://scan.codex.io/polygonzkevm/tx/${txHash}"
             }
           ],
           "verification": {
@@ -56524,7 +56523,7 @@
         },
         "1982": {
           "chain_name": "innbc",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.innbcchain.io",
           "network_level": "mainnet",
           "pretty_name": "INNBC Chain",
@@ -56561,9 +56560,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -60385,7 +60384,7 @@
         },
         "2330": {
           "chain_name": "alt",
-          "status": "killed",
+          "status": "live",
           "website": "https://altcoinchain.org",
           "network_level": "mainnet",
           "pretty_name": "Altcoinchain",
@@ -60422,9 +60421,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -60675,7 +60674,7 @@
         },
         "2355": {
           "chain_name": "silicon-zk",
-          "status": "live",
+          "status": "killed",
           "website": "https://docs.silicon.network",
           "network_level": "mainnet",
           "pretty_name": "Silicon zkEVM",
@@ -60715,9 +60714,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -72673,7 +72672,7 @@
         },
         "5858": {
           "chain_name": "ChangChain",
-          "status": "killed",
+          "status": "live",
           "website": "https://changcoin.foundation/",
           "network_level": "mainnet",
           "pretty_name": "Chang Chain Foundation Mainnet",
@@ -72709,9 +72708,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -76713,7 +76712,7 @@
         },
         "7667": {
           "chain_name": "CarrChain-Mainnet",
-          "status": "killed",
+          "status": "live",
           "website": "https://carrchain.io",
           "network_level": "mainnet",
           "pretty_name": "CarrChain Mainnet",
@@ -76743,9 +76742,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/7667.png",
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -78303,7 +78302,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -87427,7 +87427,7 @@
         },
         "8822": {
           "chain_name": "iotaevm",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.iota.org",
           "network_level": "mainnet",
           "pretty_name": "IOTA EVM",
@@ -87464,9 +87464,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -95168,7 +95168,7 @@
         },
         "15551": {
           "chain_name": "loop",
-          "status": "killed",
+          "status": "live",
           "website": "http://theloopnetwork.org/",
           "network_level": "mainnet",
           "pretty_name": "LoopNetwork Mainnet",
@@ -95200,7 +95200,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -102198,9 +102199,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -116377,7 +116378,7 @@
         },
         "65450": {
           "chain_name": "SRC",
-          "status": "live",
+          "status": "killed",
           "website": "https://scolcoin.com",
           "network_level": "mainnet",
           "pretty_name": "Scolcoin Mainnet",
@@ -116419,9 +116420,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -116732,6 +116733,70 @@
             }
           },
           "insecure_endpoints": true
+        },
+        "67727": {
+          "chain_name": "opr",
+          "status": "live",
+          "website": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app",
+          "network_level": "mainnet",
+          "pretty_name": "Oppar",
+          "chain_type": "eip155",
+          "chain_id": "67727",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc",
+              "provider": "lovable"
+            }
+          ],
+          "rest_uris": [],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "chainlist.org",
+                "slip44"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "",
+              "symbol": "OPR",
+              "name": "Oppar",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "Oppar",
+              "chainId": "67727",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "67727",
+              "tokenType": "native"
+            }
+          }
         },
         "68414": {
           "chain_name": "nxpc",
@@ -130879,6 +130944,10 @@
               "provider": "publicnode"
             },
             {
+              "address": "https://api.blockvectra.com/v1/scroll_mainnet/public",
+              "provider": "blockvectra"
+            },
+            {
               "address": "https://rpc.ankr.com/scroll",
               "provider": "ankr"
             },
@@ -134544,6 +134613,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -137773,6 +137843,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -140115,6 +140186,7 @@
             "network_level": {
               "verified": false,
               "by": [
+                "chainlist.org",
                 "slip44"
               ]
             }
@@ -146340,7 +146412,7 @@
         },
         "41": {
           "chain_name": "TelosEVMTestnet",
-          "status": "killed",
+          "status": "live",
           "website": "https://telos.net",
           "network_level": "testnet",
           "pretty_name": "Telos EVM Testnet",
@@ -146381,9 +146453,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -166840,7 +166912,7 @@
         },
         "2340": {
           "chain_name": "olym",
-          "status": "live",
+          "status": "killed",
           "website": "https://atleta.network",
           "network_level": "testnet",
           "pretty_name": "Atleta Olympia",
@@ -166887,9 +166959,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/2340.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -175564,7 +175636,7 @@
         },
         "6060": {
           "chain_name": "BCH",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.versatizecoin.com/",
           "network_level": "testnet",
           "pretty_name": "BC Hyper Chain Testnet",
@@ -175601,9 +175673,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -177634,6 +177706,77 @@
               "price": 0,
               "originDenom": "wei",
               "originChainId": "7575",
+              "tokenType": "native"
+            }
+          }
+        },
+        "7652": {
+          "chain_name": "krm-test",
+          "status": "live",
+          "website": "https://karchain.vercel.app",
+          "network_level": "testnet",
+          "pretty_name": "KarChain Testnet",
+          "chain_type": "eip155",
+          "chain_id": "7652",
+          "bech32_prefix": "",
+          "slip44": 1,
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://84-235-175-36.sslip.io/rpc",
+              "provider": "sslip"
+            }
+          ],
+          "rest_uris": [],
+          "explorers": [
+            {
+              "kind": "KarChain Explorer",
+              "url": "https://karchain.vercel.app/#/explorer",
+              "tx_page": "https://karchain.vercel.app/#/explorer/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "names"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "",
+              "symbol": "KRM",
+              "name": "Test KRM",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "KarChain Testnet",
+              "chainId": "7652",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "7652",
               "tokenType": "native"
             }
           }
@@ -190320,6 +190463,70 @@
             }
           }
         },
+        "28001": {
+          "chain_name": "aere-testnet",
+          "status": "live",
+          "website": "https://aere.network/testnet.html",
+          "network_level": "testnet",
+          "pretty_name": "Aere Network Testnet",
+          "chain_type": "eip155",
+          "chain_id": "28001",
+          "bech32_prefix": "",
+          "slip44": 1,
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://testnet-rpc.aere.network",
+              "provider": "aere"
+            }
+          ],
+          "rest_uris": [],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "names"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "https://icons.llamao.fi/icons/chains/rsz_aere.jpg",
+              "symbol": "tAERE",
+              "name": "Testnet Aere",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "Aere Network Testnet",
+              "chainId": "28001",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "28001",
+              "tokenType": "native"
+            }
+          }
+        },
         "28482": {
           "chain_name": "gensyn-testnet",
           "status": "live",
@@ -200782,6 +200989,77 @@
               "price": 0,
               "originDenom": "wei",
               "originChainId": "88002",
+              "tokenType": "native"
+            }
+          }
+        },
+        "88101": {
+          "chain_name": "kubrix-zircon",
+          "status": "live",
+          "website": "https://kubrix.org",
+          "network_level": "testnet",
+          "pretty_name": "Kubrix Zircon Testnet",
+          "chain_type": "eip155",
+          "chain_id": "88101",
+          "bech32_prefix": "",
+          "fees": [
+            {
+              "denom": "wei",
+              "gasPriceStep": {
+                "low": 0.01,
+                "average": 0.025,
+                "high": 0.04
+              }
+            }
+          ],
+          "staking_denoms": [
+            "wei"
+          ],
+          "rpc_uris": [
+            {
+              "address": "https://zircon-rpc.kubrix.network",
+              "provider": "kubrix"
+            }
+          ],
+          "rest_uris": [],
+          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_kubrix.jpg",
+          "explorers": [
+            {
+              "kind": "KubrixScan Explorer",
+              "url": "https://explorer.kubrix.network",
+              "tx_page": "https://explorer.kubrix.network/tx/${txHash}"
+            }
+          ],
+          "verification": {
+            "chain_type": {
+              "verified": true,
+              "by": [
+                "rpc-probe"
+              ]
+            },
+            "network_level": {
+              "verified": false,
+              "by": [
+                "names"
+              ]
+            }
+          },
+          "assets": {
+            "wei": {
+              "denom": "wei",
+              "amount": "0",
+              "displayAmount": "0",
+              "isIbc": false,
+              "logo": "https://icons.llamao.fi/icons/chains/rsz_kubrix.jpg",
+              "symbol": "tKBRX",
+              "name": "Zircon Kubrix",
+              "exponent": 18,
+              "isFeeToken": true,
+              "networkName": "Kubrix Zircon Testnet",
+              "chainId": "88101",
+              "price": 0,
+              "originDenom": "wei",
+              "originChainId": "88101",
               "tokenType": "native"
             }
           }
@@ -227519,7 +227797,7 @@
         },
         "195049586845898": {
           "chain_name": "strato-testnet",
-          "status": "live",
+          "status": "killed",
           "website": "https://strato.nexus",
           "network_level": "testnet",
           "pretty_name": "STRATO Helium Testnet",
