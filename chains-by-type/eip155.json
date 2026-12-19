@@ -23108,16 +23108,16 @@
               "provider": "etc-network"
             },
             {
+              "address": "https://etc.etcdesktop.com",
+              "provider": "etcdesktop"
+            },
+            {
               "address": "https://etc.rivet.link",
               "provider": "rivet"
             },
             {
               "address": "https://besu-at.etc-network.info",
               "provider": "etc-network"
-            },
-            {
-              "address": "https://etc.etcdesktop.com",
-              "provider": "etcdesktop"
             },
             {
               "address": "https://etc.mytokenpocket.vip",
@@ -88799,12 +88799,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://shido-mainnet-archive-lb-nw5es9.zeeve.net/USjg7xqUmCZ4wCsqEOOE/rpc",
-              "provider": "zeeve"
-            },
-            {
               "address": "https://evm.shidoscan.net",
               "provider": "shidoscan"
+            },
+            {
+              "address": "https://shido-mainnet-archive-lb-nw5es9.zeeve.net/USjg7xqUmCZ4wCsqEOOE/rpc",
+              "provider": "zeeve"
             }
           ],
           "rest_uris": [],
@@ -106919,12 +106919,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://nova.arbitrum.io/rpc",
-              "provider": "arbitrum"
-            },
-            {
               "address": "https://arbitrum-nova-rpc.publicnode.com",
               "provider": "publicnode"
+            },
+            {
+              "address": "https://nova.arbitrum.io/rpc",
+              "provider": "arbitrum"
             }
           ],
           "rest_uris": [],
@@ -190525,7 +190525,8 @@
               "originChainId": "28001",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/28001.png"
         },
         "28482": {
           "chain_name": "gensyn-testnet",
@@ -201022,7 +201023,7 @@
             }
           ],
           "rest_uris": [],
-          "logo_uri": "https://icons.llamao.fi/icons/chains/rsz_kubrix.jpg",
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/88101.png",
           "explorers": [
             {
               "kind": "KubrixScan Explorer",
