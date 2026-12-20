@@ -20818,12 +20818,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.ankr.com/xdc",
-              "provider": "ankr"
-            },
-            {
               "address": "https://rpc.xdcrpc.com",
               "provider": "xdcrpc"
+            },
+            {
+              "address": "https://rpc.ankr.com/xdc",
+              "provider": "ankr"
             },
             {
               "address": "https://erpc.xdcrpc.com",
@@ -32164,11 +32164,11 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.bitnetmoney.com",
+              "address": "https://rpc.bitnetmoney.org",
               "provider": "bitnetmoney"
             },
             {
-              "address": "https://rpc.bitnetmoney.org",
+              "address": "https://rpc.bitnetmoney.com",
               "provider": "bitnetmoney"
             }
           ],
@@ -88797,12 +88797,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://evm.shidoscan.net",
-              "provider": "shidoscan"
-            },
-            {
               "address": "https://shido-mainnet-archive-lb-nw5es9.zeeve.net/USjg7xqUmCZ4wCsqEOOE/rpc",
               "provider": "zeeve"
+            },
+            {
+              "address": "https://evm.shidoscan.net",
+              "provider": "shidoscan"
             }
           ],
           "rest_uris": [],
@@ -100465,15 +100465,15 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://ducx-mainnet-node3.rocknblock.io",
+              "provider": "rocknblock"
+            },
+            {
               "address": "https://ducx-mainnet-node1.rocknblock.io",
               "provider": "rocknblock"
             },
             {
               "address": "https://ducx-mainnet-node2.rocknblock.io",
-              "provider": "rocknblock"
-            },
-            {
-              "address": "https://ducx-mainnet-node3.rocknblock.io",
               "provider": "rocknblock"
             }
           ],
