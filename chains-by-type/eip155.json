@@ -20819,12 +20819,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.xdcrpc.com",
-              "provider": "xdcrpc"
-            },
-            {
               "address": "https://rpc.ankr.com/xdc",
               "provider": "ankr"
+            },
+            {
+              "address": "https://rpc.xdcrpc.com",
+              "provider": "xdcrpc"
             },
             {
               "address": "https://erpc.xdcrpc.com",
@@ -88799,12 +88799,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://shido-mainnet-archive-lb-nw5es9.zeeve.net/USjg7xqUmCZ4wCsqEOOE/rpc",
-              "provider": "zeeve"
-            },
-            {
               "address": "https://evm.shidoscan.net",
               "provider": "shidoscan"
+            },
+            {
+              "address": "https://shido-mainnet-archive-lb-nw5es9.zeeve.net/USjg7xqUmCZ4wCsqEOOE/rpc",
+              "provider": "zeeve"
             }
           ],
           "rest_uris": [],
@@ -92708,16 +92708,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.eth.haqq.network",
-              "provider": "haqq"
-            },
-            {
               "address": "https://haqq-evm-rpc.publicnode.com",
               "provider": "publicnode"
             },
             {
               "address": "https://haqq.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://rpc.eth.haqq.network",
+              "provider": "haqq"
             }
           ],
           "rest_uris": [],
