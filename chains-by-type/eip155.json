@@ -92706,16 +92706,16 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://rpc.eth.haqq.network",
+              "provider": "haqq"
+            },
+            {
               "address": "https://haqq-evm-rpc.publicnode.com",
               "provider": "publicnode"
             },
             {
               "address": "https://haqq.drpc.org",
               "provider": "drpc"
-            },
-            {
-              "address": "https://rpc.eth.haqq.network",
-              "provider": "haqq"
             }
           ],
           "rest_uris": [],
@@ -106916,12 +106916,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://arbitrum-nova-rpc.publicnode.com",
-              "provider": "publicnode"
-            },
-            {
               "address": "https://nova.arbitrum.io/rpc",
               "provider": "arbitrum"
+            },
+            {
+              "address": "https://arbitrum-nova-rpc.publicnode.com",
+              "provider": "publicnode"
             }
           ],
           "rest_uris": [],
