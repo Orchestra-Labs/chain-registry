@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T03:14:29.700Z",
+  "lastUpdated": "2026-12-23T03:14:24.779Z",
   "data": {
     "centauri-1:ibc/F3EC9F834E57DF704FA3AEAF14E8391C2E58397FE56960AD70E67562990D8265": {
       "failureCount": 2,
@@ -80,17 +80,17 @@
       "redemptionStartTimestamp": 0
     },
     "osmo-test-5:ibc/1F42AC9631DBE03009219ECCFE151786F53A038DE9F7A07C709158514F1D5942": {
-      "failureCount": 5,
+      "failureCount": 1,
       "consecutiveInfraFailures": 0,
       "consecutiveNotFoundFailures": 0,
       "firstFailure": "2026-01-08T02:41:28.405Z",
-      "lastFailure": "2026-12-15T03:14:29.700Z",
-      "lastAttemptTimestamp": 1797304469700,
+      "lastFailure": "2026-12-23T03:14:24.779Z",
+      "lastAttemptTimestamp": 1797995664779,
       "lastErrorType": "unknown",
-      "markedUnresolvable": "2026-12-15T03:14:29.700Z",
-      "unresolvableUntil": 1797909269700,
+      "markedUnresolvable": null,
+      "unresolvableUntil": 0,
       "unresolvableCount": 6,
-      "redemptionStartTimestamp": 1797304469700
+      "redemptionStartTimestamp": 0
     },
     "cosmoshub-4:ibc/0C4417F123459B47B6933939BF6F128C362B0C1F9EDA6A6EBC08860E4672AF7E": {
       "failureCount": 4,

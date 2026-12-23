@@ -1,6 +1,6 @@
 {
   "sha": "e2b6258ff67b92aa127d0f10284fddad5a5a6cd6",
-  "lastUpdated": "2026-12-23T03:11:51.661Z",
+  "lastUpdated": "2026-12-23T03:14:24.780Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -35892,12 +35892,12 @@
               "provider": "filfox"
             },
             {
-              "address": "https://filecoin.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://filecoin-mainnet.chainstacklabs.com/rpc/v1",
               "provider": "chainstacklabs"
+            },
+            {
+              "address": "https://filecoin.drpc.org",
+              "provider": "drpc"
             }
           ],
           "rest_uris": [],
@@ -43348,10 +43348,6 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://qng.rpc.qitmeer.io",
-              "provider": "qitmeer"
-            },
-            {
               "address": "https://rpc.dimai.ai",
               "provider": "dimai"
             },
@@ -43374,6 +43370,10 @@
             {
               "address": "https://evm-dataseed.meerscan.com",
               "provider": "meerscan"
+            },
+            {
+              "address": "https://qng.rpc.qitmeer.io",
+              "provider": "qitmeer"
             },
             {
               "address": "https://mainnet.meerlabs.com",
@@ -69402,16 +69402,16 @@
               "provider": "drpc"
             },
             {
-              "address": "https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
               "address": "https://api.blockvectra.com/v1/robinhood_mainnet/public",
               "provider": "blockvectra"
             },
             {
               "address": "https://robinhood.daybreak-rpc.network",
               "provider": "daybreak-rpc"
+            },
+            {
+              "address": "https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
             }
           ],
           "rest_uris": [],
@@ -100469,15 +100469,15 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://ducx-mainnet-node3.rocknblock.io",
-              "provider": "rocknblock"
-            },
-            {
               "address": "https://ducx-mainnet-node1.rocknblock.io",
               "provider": "rocknblock"
             },
             {
               "address": "https://ducx-mainnet-node2.rocknblock.io",
+              "provider": "rocknblock"
+            },
+            {
+              "address": "https://ducx-mainnet-node3.rocknblock.io",
               "provider": "rocknblock"
             }
           ],
@@ -104668,16 +104668,16 @@
               "provider": "xrpc"
             },
             {
-              "address": "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
               "address": "https://api.blockvectra.com/v1/arb_mainnet/public",
               "provider": "blockvectra"
             },
             {
               "address": "https://arbitrum.daybreak-rpc.network",
               "provider": "daybreak-rpc"
+            },
+            {
+              "address": "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
             },
             {
               "address": "https://rpc.satelink.network/rpc/arbitrum",
@@ -108094,12 +108094,12 @@
               "provider": "xrpc"
             },
             {
-              "address": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
               "address": "https://api.blockvectra.com/v1/avax_mainnet/public",
               "provider": "blockvectra"
+            },
+            {
+              "address": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
             }
           ],
           "rest_uris": [],
@@ -161243,12 +161243,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://k8s.testnet.json-rpc.injective.network",
-              "provider": "injective"
-            },
-            {
               "address": "https://injectiveevm-testnet-rpc.polkachu.com",
               "provider": "polkachu"
+            },
+            {
+              "address": "https://k8s.testnet.json-rpc.injective.network",
+              "provider": "injective"
             }
           ],
           "rest_uris": [],
