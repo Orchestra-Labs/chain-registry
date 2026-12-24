@@ -1,6 +1,6 @@
 {
-  "sha": "e2b6258ff67b92aa127d0f10284fddad5a5a6cd6",
-  "lastUpdated": "2026-12-23T03:14:24.780Z",
+  "sha": "eb19bb951978e27e2304db8453628a4905a2febf",
+  "lastUpdated": "2026-12-24T03:12:13.379Z",
   "data": {
     "mainnet": {
       "cosmos": {
@@ -1289,6 +1289,10 @@
               "provider": "Citizen Web3"
             },
             {
+              "address": "https://althea.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/althea",
               "provider": "cosmos.directory"
             },
@@ -1305,6 +1309,10 @@
             {
               "address": "https://api.althea.citizenweb3.com",
               "provider": "Citizen Web3"
+            },
+            {
+              "address": "https://althea.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/althea",
@@ -1336,6 +1344,11 @@
               "kind": "🚀 WHEN MOON 🌕 WHEN LAMBO 🔥",
               "url": "https://explorer.whenmoonwhenlambo.money/althea",
               "tx_page": "https://explorer.whenmoonwhenlambo.money/althea/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/althea/",
+              "tx_page": "https://explorer.anode.team/main/althea/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -1846,7 +1859,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/migaloo/images/white-whale.png",
               "symbol": "WHALE",
-              "name": "Whale",
+              "name": "Migaloo",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Archway",
@@ -1922,6 +1935,10 @@
               "provider": "Polkachu"
             },
             {
+              "address": "https://arkeo.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/arkeo",
               "provider": "cosmos.directory"
             }
@@ -1948,6 +1965,10 @@
               "provider": "Polkachu"
             },
             {
+              "address": "https://arkeo.api.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rest.cosmos.directory/arkeo",
               "provider": "cosmos.directory"
             }
@@ -1972,6 +1993,11 @@
               "kind": "NodeStake",
               "url": "https://explorer.nodestake.org/arkeo",
               "tx_page": "https://explorer.nodestake.org/arkeo/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/arkeo/",
+              "tx_page": "https://explorer.anode.team/main/arkeo/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -2038,22 +2064,14 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://arkhadian-mainnet-rpc.bonynode.online/",
-              "provider": "arkhnetwork"
-            },
-            {
-              "address": "https://rpc.cosmos.directory/arkh",
-              "provider": "cosmos.directory"
+              "address": "https://arkh.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
             }
           ],
           "rest_uris": [
             {
-              "address": "https://arkhadian-mainnet-api.bonynode.online/",
-              "provider": "arkhnetwork"
-            },
-            {
-              "address": "https://rest.cosmos.directory/arkh",
-              "provider": "cosmos.directory"
+              "address": "https://arkh.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             }
           ],
           "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/arkh/images/arkh.png",
@@ -2062,6 +2080,11 @@
               "kind": "BonyNode Explorer",
               "url": "https://explorer.bonynode.online/arkhadian",
               "tx_page": "https://explorer.bonynode.online/arkhadian/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/arkh/",
+              "tx_page": "https://explorer.anode.team/main/arkh/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -2672,6 +2695,10 @@
               "provider": "Aura Network Foundation"
             },
             {
+              "address": "https://aura.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/aura",
               "provider": "cosmos.directory"
             },
@@ -2688,6 +2715,10 @@
             {
               "address": "https://aura.api.m.stavr.tech",
               "provider": "🔥STAVR🔥"
+            },
+            {
+              "address": "https://aura.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/aura",
@@ -2739,6 +2770,11 @@
               "kind": "STAKR.space explorer",
               "url": "https://explorer.stakr.space/aura/",
               "tx_page": "https://explorer.stakr.space/aura/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/aura/",
+              "tx_page": "https://explorer.anode.team/main/aura/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -4215,6 +4251,10 @@
               "provider": "Indonode"
             },
             {
+              "address": "https://axone.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/axone",
               "provider": "cosmos.directory"
             }
@@ -4237,6 +4277,10 @@
               "provider": "Indonode"
             },
             {
+              "address": "https://axone.api.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rest.cosmos.directory/axone",
               "provider": "cosmos.directory"
             }
@@ -4252,6 +4296,11 @@
               "kind": "NodeStake",
               "url": "https://explorer.nodestake.org/axone",
               "tx_page": "https://explorer.nodestake.org/axone/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/axone/",
+              "tx_page": "https://explorer.anode.team/main/axone/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -4562,7 +4611,6 @@
               "isFeeToken": false,
               "networkName": "Babylon Genesis",
               "chainId": "bbn-1",
-              "coinGeckoId": "lombard-staked-btc",
               "price": 0,
               "originDenom": "ibc/DBD9E339E1B093A052D76BECFFDE8435EAC114CF2133346B4D691F3F2068C957",
               "originChainId": "cosmoshub-4",
@@ -5190,6 +5238,10 @@
               "provider": "AlphaTeam"
             },
             {
+              "address": "https://beezee.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/beezee",
               "provider": "cosmos.directory"
             }
@@ -5206,6 +5258,10 @@
             {
               "address": "https://rest-2.getbze.com",
               "provider": "AlphaTeam"
+            },
+            {
+              "address": "https://beezee.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/beezee",
@@ -5238,6 +5294,11 @@
               "kind": "🚀 WHEN MOON 🌕 WHEN LAMBO 🔥",
               "url": "https://explorer.whenmoonwhenlambo.money/beezee",
               "tx_page": "https://explorer.whenmoonwhenlambo.money/beezee/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/beezee/",
+              "tx_page": "https://explorer.anode.team/main/beezee/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -5459,7 +5520,6 @@
               "isFeeToken": false,
               "networkName": "BeeZee",
               "chainId": "beezee-1",
-              "coinGeckoId": "atomone",
               "price": 0,
               "originDenom": "uatone",
               "originChainId": "atomone-1",
@@ -5577,7 +5637,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/atom.png",
               "symbol": "ATOM",
-              "name": "Cosmos Hub Atom",
+              "name": "Cosmos Hub",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "BeeZee",
@@ -5756,7 +5816,7 @@
             },
             {
               "address": "https://bitcanna.rpc.m.anode.team/",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://bcna.rpc.arcturian.tech/",
@@ -5774,7 +5834,7 @@
             },
             {
               "address": "https://bitcanna.api.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://bcna.api.arcturian.tech/",
@@ -5788,9 +5848,9 @@
           "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/bitcanna/images/bcna.png",
           "explorers": [
             {
-              "kind": "AlxVoy ⚡ ANODE.TEAM",
-              "url": "https://main.anode.team/bitcanna",
-              "tx_page": "https://main.anode.team/bitcanna/tx/${txHash}"
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/bitcanna/",
+              "tx_page": "https://explorer.anode.team/main/bitcanna/tx/${txHash}/"
             },
             {
               "kind": "atomscan",
@@ -5872,6 +5932,10 @@
               "provider": "ChainTools"
             },
             {
+              "address": "https://bitsong.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/bitsong",
               "provider": "cosmos.directory"
             }
@@ -5884,6 +5948,10 @@
             {
               "address": "https://bitsong.api.m.stavr.tech",
               "provider": "🔥STAVR🔥"
+            },
+            {
+              "address": "https://bitsong.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/bitsong",
@@ -5916,6 +5984,11 @@
               "kind": "🔥STAVR🔥",
               "url": "https://explorer.stavr.tech/Bitsong",
               "tx_page": "https://explorer.stavr.tech/Bitsong/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/bitsong/",
+              "tx_page": "https://explorer.anode.team/main/bitsong/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -8002,7 +8075,6 @@
               "isFeeToken": true,
               "networkName": "Carbon",
               "chainId": "carbon-1",
-              "coinGeckoId": "iris-network",
               "price": 0,
               "originDenom": "uiris",
               "originChainId": "irishub-1",
@@ -8648,7 +8720,7 @@
             },
             {
               "address": "https://c4e.rpc.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rpc.c4e.validatus.com:443",
@@ -8674,7 +8746,7 @@
             },
             {
               "address": "https://c4e.api.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://api.c4e.validatus.com:443",
@@ -8743,9 +8815,9 @@
               "tx_page": "https://explorer.theamsolutions.info/c4e-main/transactions/${txHash}"
             },
             {
-              "kind": "AlxVoy ⚡ ANODE.TEAM Explorer",
-              "url": "https://main.anode.team/c4e",
-              "tx_page": "https://main.anode.team/c4e/tx/${txHash}"
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/c4e/",
+              "tx_page": "https://explorer.anode.team/main/c4e/tx/${txHash}/"
             },
             {
               "kind": "ScanRun",
@@ -8854,6 +8926,10 @@
               "provider": "Crouton Digital"
             },
             {
+              "address": "https://cheqd.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/cheqd",
               "provider": "cosmos.directory"
             },
@@ -8890,6 +8966,10 @@
             {
               "address": "https://cheqd-mainnet-api.crouton.digital",
               "provider": "Crouton Digital"
+            },
+            {
+              "address": "https://cheqd.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/cheqd",
@@ -8961,6 +9041,11 @@
               "kind": "Kynraze Explorer",
               "url": "https://explorer.kynraze.com/cheqd",
               "tx_page": "https://explorer.kynraze.com/cheqd/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/cheqd/",
+              "tx_page": "https://explorer.anode.team/main/cheqd/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -9349,7 +9434,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/migaloo/images/white-whale.png",
               "symbol": "WHALE",
-              "name": "Whale",
+              "name": "Migaloo",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Chihuahua",
@@ -9507,42 +9592,14 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc-mainnet.terp.network:443",
-              "provider": "TerpNet Foundation"
-            },
-            {
-              "address": "https://terp-mainnet-rpc.itrocket.net:443",
-              "provider": "itrocket.net"
-            },
-            {
-              "address": "https://terp.rpc.nodex.one:443",
-              "provider": "nodex.one"
-            },
-            {
-              "address": "https://rpc.cosmos.directory/terpnetwork",
-              "provider": "cosmos.directory"
+              "address": "https://terp.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
             }
           ],
           "rest_uris": [
             {
-              "address": "https://api-mainnet.terp.network.io:443",
-              "provider": "ZenChainLabs"
-            },
-            {
-              "address": "https://terp-mainnet-api.itrocket.net:443",
-              "provider": "itrocket.net"
-            },
-            {
-              "address": "https://terp.api.nodex.one:443",
-              "provider": "nodex.one"
-            },
-            {
-              "address": "https://terp.api.m.stavr.tech",
-              "provider": "🔥STAVR🔥"
-            },
-            {
-              "address": "https://rest.cosmos.directory/terpnetwork",
-              "provider": "cosmos.directory"
+              "address": "https://terp.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             }
           ],
           "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/terpnetwork/images/terp.png",
@@ -9561,6 +9618,11 @@
               "kind": "🔥STAVR🔥",
               "url": "https://explorer.stavr.tech/Terp-Mainnet",
               "tx_page": "https://explorer.stavr.tech/Terp-Mainnet/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/terp/",
+              "tx_page": "https://explorer.anode.team/main/terp/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -10356,7 +10418,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "ethereum",
               "price": 0,
               "originDenom": "wei",
               "originChainId": "1",
@@ -10378,7 +10439,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "dai",
               "price": 0,
               "originDenom": "0x6b175474e89094c44da98b954eedeac495271d0f",
               "originChainId": "1",
@@ -10400,7 +10460,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "frax-share",
               "price": 0,
               "originDenom": "0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0",
               "originChainId": "1",
@@ -10422,7 +10481,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "frax",
               "price": 0,
               "originDenom": "0x853d955acef822db058eb8505911ed77f175b99e",
               "originChainId": "1",
@@ -10444,7 +10502,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "frax-ether",
               "price": 0,
               "originDenom": "0x5e8422345238f34275888049021821e8e08caa1f",
               "originChainId": "1",
@@ -10466,7 +10523,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "staked-frax-ether",
               "price": 0,
               "originDenom": "0xac3e018457b222d93114458476f3e3416abbe38f",
               "originChainId": "1",
@@ -10509,7 +10565,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "tether",
               "price": 0,
               "originDenom": "0xdac17f958d2ee523a2206206994597c13d831ec7",
               "originChainId": "1",
@@ -10531,7 +10586,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "curve-dao-token",
               "price": 0,
               "originDenom": "0xd533a949740bb3306d119cc777fa900ba034cd52",
               "originChainId": "1",
@@ -10553,7 +10607,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "wrapped-bitcoin",
               "price": 0,
               "originDenom": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
               "originChainId": "1",
@@ -10592,7 +10645,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "rocket-pool-eth",
               "price": 0,
               "originDenom": "0xae78736cd615f374d3085123a210448e74fc6393",
               "originChainId": "1",
@@ -10614,7 +10666,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "crvusd",
               "price": 0,
               "originDenom": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
               "originChainId": "1",
@@ -10636,7 +10687,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "dinero-staked-eth",
               "price": 0,
               "originDenom": "0x04c154b66cb340f3ae24111cc767e0184ed00cc6",
               "originChainId": "1",
@@ -10658,7 +10708,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "ether-fi-staked-eth",
               "price": 0,
               "originDenom": "0x35fa164735182de50811e8e2e824cfb9b6118ac2",
               "originChainId": "1",
@@ -10680,7 +10729,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "ethena",
               "price": 0,
               "originDenom": "0x57e114b691db790c35207b2e685d4a43181e6061",
               "originChainId": "1",
@@ -10702,7 +10750,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "ethena-usde",
               "price": 0,
               "originDenom": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
               "originChainId": "1",
@@ -10724,7 +10771,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "renzo-restaked-eth",
               "price": 0,
               "originDenom": "0xbf5495efe5db9ce00f80364c8b423567e58d2110",
               "originChainId": "1",
@@ -10763,7 +10809,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "wrapped-solana",
               "price": 0,
               "originDenom": "So11111111111111111111111111111111111111112",
               "originChainId": "solana-mainnet",
@@ -10785,7 +10830,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "msol",
               "price": 0,
               "originDenom": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
               "originChainId": "solana-mainnet",
@@ -10807,7 +10851,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "jito-staked-sol",
               "price": 0,
               "originDenom": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
               "originChainId": "solana-mainnet",
@@ -10829,7 +10872,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "blazestake-staked-sol",
               "price": 0,
               "originDenom": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
               "originChainId": "solana-mainnet",
@@ -10851,7 +10893,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "liquid-staking-token",
               "price": 0,
               "originDenom": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
               "originChainId": "solana-mainnet",
@@ -10873,7 +10914,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "edgevana-staked-sol",
               "price": 0,
               "originDenom": "edge86g9cVz87xcpKpy3J77vbp4wYd9idEV562CCntt",
               "originChainId": "solana-mainnet",
@@ -10895,7 +10935,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "helius-staked-sol",
               "price": 0,
               "originDenom": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
               "originChainId": "solana-mainnet",
@@ -10917,7 +10956,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "jupiter-staked-sol",
               "price": 0,
               "originDenom": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
               "originChainId": "solana-mainnet",
@@ -10939,7 +10977,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "dogwifcoin",
               "price": 0,
               "originDenom": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
               "originChainId": "solana-mainnet",
@@ -10961,7 +10998,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "tether",
               "price": 0,
               "originDenom": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
               "originChainId": "solana-mainnet",
@@ -10983,7 +11019,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "whine-coin",
               "price": 0,
               "originDenom": "ATeTQcUkWGs7AZ15mCiFUWCW9EUL7KpDZEHCN1Y8pump",
               "originChainId": "solana-mainnet",
@@ -11005,7 +11040,6 @@
               "isFeeToken": false,
               "networkName": "Picasso",
               "chainId": "centauri-1",
-              "coinGeckoId": "unicorn-3",
               "price": 0,
               "originDenom": "UwU8RVXB69Y6Dcju6cN2Qef6fykkq6UUNpB15rZku6Z",
               "originChainId": "solana-mainnet",
@@ -15167,7 +15201,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/akash/images/akt.png",
               "symbol": "AKT",
-              "name": "Akash Network",
+              "name": "Akash",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Elys Network",
@@ -15750,7 +15784,7 @@
             },
             {
               "address": "https://epix.rpc.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://epix-rpc.tintonode.win",
@@ -15796,7 +15830,7 @@
             },
             {
               "address": "https://epix.api.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://epix-api.tintonode.win",
@@ -15844,9 +15878,9 @@
               "tx_page": "https://explorer.nodesafe-app.xyz/epix/tx/${txHash}"
             },
             {
-              "kind": "AlxVoy ⚡ ANODE.TEAM",
+              "kind": "ANODE.TEAM",
               "url": "https://explorer.anode.team/main/epix/",
-              "tx_page": "https://explorer.anode.team/main/epix/tx/${txHash}"
+              "tx_page": "https://explorer.anode.team/main/epix/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -16311,6 +16345,10 @@
               "provider": "Kleomedes"
             },
             {
+              "address": "https://fetch.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/fetchhub",
               "provider": "cosmos.directory"
             }
@@ -16355,6 +16393,10 @@
             {
               "address": "https://fetchhub-api.kleomedes.network",
               "provider": "Kleomedes"
+            },
+            {
+              "address": "https://fetch.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/fetchhub",
@@ -16422,6 +16464,11 @@
               "kind": "moon-runners",
               "url": "https://moon-runners.net/fetchhub/mainnet",
               "tx_page": "https://moon-runners.net/fetchhub/mainnet/finder?search=${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/fetch/",
+              "tx_page": "https://explorer.anode.team/main/fetch/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -16472,7 +16519,10 @@
               "originDenom": "nanomobx",
               "originChainId": "fetchhub-4"
             }
-          }
+          },
+          "features": [
+            "interchain-accounts"
+          ]
         },
         "finschia-2": {
           "chain_name": "finschia",
@@ -16601,6 +16651,10 @@
               "provider": "NodesHub"
             },
             {
+              "address": "https://firmachain.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/firmachain",
               "provider": "cosmos.directory"
             },
@@ -16625,6 +16679,10 @@
             {
               "address": "https://firmachain.api.nodeshub.online:443",
               "provider": "NodesHub"
+            },
+            {
+              "address": "https://firmachain.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/firmachain",
@@ -16676,6 +16734,11 @@
               "kind": "🚀 WHEN MOON 🌕 WHEN LAMBO 🔥",
               "url": "https://explorer.whenmoonwhenlambo.money/firmachain",
               "tx_page": "https://explorer.whenmoonwhenlambo.money/firmachain/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/firmachain/",
+              "tx_page": "https://explorer.anode.team/main/firmachain/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -17435,6 +17498,10 @@
               "provider": "GL1Infra"
             },
             {
+              "address": "https://genesisl1.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/genesisl1",
               "provider": "cosmos.directory"
             }
@@ -17463,6 +17530,10 @@
             {
               "address": "https://api.vicky.gl1infra.online",
               "provider": "GL1Infra"
+            },
+            {
+              "address": "https://genesisl1.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/genesisl1",
@@ -17690,7 +17761,7 @@
             },
             {
               "address": "https://gitopia.rpc.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://gitopia.rpc.stakevillage.net",
@@ -17720,7 +17791,7 @@
             },
             {
               "address": "https://gitopia.api.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://gitopia.api.stakevillage.net",
@@ -17798,9 +17869,9 @@
               "tx_page": "https://exp.stakevillage.net/gitopia/tx/${txHash}"
             },
             {
-              "kind": "AlxVoy ⚡ ANODE.TEAM",
-              "url": "https://main.anode.team/gitopia",
-              "tx_page": "https://main.anode.team/gitopia/tx/${txHash}"
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/gitopia/",
+              "tx_page": "https://explorer.anode.team/main/gitopia/tx/${txHash}/"
             },
             {
               "kind": "L0vd.com ❤️",
@@ -18587,6 +18658,10 @@
               "provider": "Polkachu"
             },
             {
+              "address": "https://haqq.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/haqq",
               "provider": "cosmos.directory"
             },
@@ -18611,6 +18686,10 @@
             {
               "address": "https://haqq-api.polkachu.com",
               "provider": "Polkachu"
+            },
+            {
+              "address": "https://haqq.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/haqq",
@@ -18652,6 +18731,11 @@
               "kind": "🔥STAVR🔥 Explorer",
               "url": "https://explorer.stavr.tech/HAQQ-Mainnet",
               "tx_page": "https://explorer.stavr.tech/HAQQ-Mainnet/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/haqq/",
+              "tx_page": "https://explorer.anode.team/main/haqq/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -19600,6 +19684,10 @@
               "provider": "BlueStake 🚀"
             },
             {
+              "address": "https://ixo.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/impacthub",
               "provider": "cosmos.directory"
             },
@@ -19624,6 +19712,10 @@
             {
               "address": "https://ixo-api.bluestake.net",
               "provider": "BlueStake 🚀"
+            },
+            {
+              "address": "https://ixo.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/impacthub",
@@ -19660,6 +19752,11 @@
               "kind": "atomscan",
               "url": "https://atomscan.com/ixo",
               "tx_page": "https://atomscan.com/ixo/transactions/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/ixo/",
+              "tx_page": "https://explorer.anode.team/main/ixo/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -20600,7 +20697,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/migaloo/images/white-whale.png",
               "symbol": "WHALE",
-              "name": "Whale",
+              "name": "Migaloo",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Injective",
@@ -22915,12 +23012,11 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/atom.png",
               "symbol": "ATOM",
-              "name": "Cosmos Hub Atom",
+              "name": "Cosmos Hub",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Intento",
               "chainId": "intento-1",
-              "coinGeckoId": "cosmos",
               "price": 0,
               "originDenom": "uatom",
               "originChainId": "cosmoshub-4",
@@ -22938,7 +23034,6 @@
               "isFeeToken": true,
               "networkName": "Intento",
               "chainId": "intento-1",
-              "coinGeckoId": "osmosis",
               "price": 0,
               "originDenom": "uosmo",
               "originChainId": "osmosis-1",
@@ -23223,6 +23318,10 @@
               "provider": "Pocket Network"
             },
             {
+              "address": "https://jackal.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/jackal",
               "provider": "cosmos.directory"
             },
@@ -23239,6 +23338,10 @@
             {
               "address": "https://jackal.api.pocket.network",
               "provider": "Pocket Network"
+            },
+            {
+              "address": "https://jackal.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/jackal",
@@ -23295,6 +23398,11 @@
               "kind": "WhisperNode 🤐",
               "url": "https://mainnet.whispernode.com/jackal",
               "tx_page": "https://mainnet.whispernode.com/jackal/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/jackal/",
+              "tx_page": "https://explorer.anode.team/main/jackal/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -23443,7 +23551,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/atom.png",
               "symbol": "ATOM",
-              "name": "Cosmos Hub Atom",
+              "name": "Cosmos Hub",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Joltify",
@@ -24914,7 +25022,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/migaloo/images/white-whale.png",
               "symbol": "WHALE",
-              "name": "Whale",
+              "name": "Migaloo",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Juno",
@@ -28260,6 +28368,10 @@
               "provider": "Polkachu"
             },
             {
+              "address": "https://lava.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/lava",
               "provider": "cosmos.directory"
             }
@@ -28276,6 +28388,10 @@
             {
               "address": "https://lava-api.polkachu.com",
               "provider": "Polkachu"
+            },
+            {
+              "address": "https://lava.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/lava",
@@ -28343,6 +28459,11 @@
               "kind": "Crouton Digital",
               "url": "https://explorer.crouton.digital/mainnets/lava/overview",
               "tx_page": "https://explorer.crouton.digital/mainnets/lava/transactions/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/lava/",
+              "tx_page": "https://explorer.anode.team/main/lava/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -29337,6 +29458,10 @@
               "provider": "Indonode"
             },
             {
+              "address": "https://lumen.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/lumen",
               "provider": "cosmos.directory"
             }
@@ -29371,8 +29496,19 @@
               "provider": "Indonode"
             },
             {
+              "address": "https://lumen.api.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rest.cosmos.directory/lumen",
               "provider": "cosmos.directory"
+            }
+          ],
+          "explorers": [
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/lumen/",
+              "tx_page": "https://explorer.anode.team/main/lumen/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -29671,7 +29807,6 @@
               "isFeeToken": false,
               "networkName": "Lumera",
               "chainId": "lumera-mainnet-1",
-              "coinGeckoId": "osmosis",
               "price": 0,
               "originDenom": "uosmo",
               "originChainId": "osmosis-1",
@@ -29910,7 +30045,7 @@
             },
             {
               "address": "https://luxa.rpc.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rpc.cosmos.directory/luxa",
@@ -29928,7 +30063,7 @@
             },
             {
               "address": "https://luxa.api.m.anode.team",
-              "provider": "AlxVoy ⚡ ANODE.TEAM"
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/luxa",
@@ -29943,9 +30078,9 @@
               "tx_page": "https://explorer.onenov.xyz/luxa/tx/${txHash}"
             },
             {
-              "kind": "AlxVoy ⚡ ANODE.TEAM",
-              "url": "https://explorer.anode.team/main/luxa",
-              "tx_page": "https://explorer.anode.team/main/luxa/tx/${txHash}"
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/luxa/",
+              "tx_page": "https://explorer.anode.team/main/luxa/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -30445,7 +30580,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/atom.png",
               "symbol": "ATOM",
-              "name": "Cosmos Hub Atom",
+              "name": "Cosmos Hub",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "MANTRA",
@@ -31203,7 +31338,6 @@
               "isFeeToken": false,
               "networkName": "Migaloo",
               "chainId": "migaloo-1",
-              "coinGeckoId": "backbone-labs-staked-luna",
               "price": 0,
               "originDenom": "cw20:terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml",
               "originChainId": "phoenix-1",
@@ -31375,7 +31509,6 @@
               "isFeeToken": false,
               "networkName": "Migaloo",
               "chainId": "migaloo-1",
-              "coinGeckoId": "juris-protocol",
               "price": 0,
               "originDenom": "cw20:terra1vhgq25vwuhdhn9xjll0rhl2s67jzw78a4g2t78y5kz89q9lsdskq2pxcj2",
               "originChainId": "columbus-5",
@@ -32150,7 +32283,6 @@
               "isFeeToken": true,
               "networkName": "MilkyWay",
               "chainId": "moo-1",
-              "coinGeckoId": "initia",
               "price": 0,
               "originDenom": "uinit",
               "originChainId": "interwoven-1",
@@ -32302,6 +32434,10 @@
               "provider": "OneNov"
             },
             {
+              "address": "https://mucoin.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/mucoin",
               "provider": "cosmos.directory"
             }
@@ -32320,8 +32456,19 @@
               "provider": "OneNov"
             },
             {
+              "address": "https://mucoin.api.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rest.cosmos.directory/mucoin",
               "provider": "cosmos.directory"
+            }
+          ],
+          "explorers": [
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/mucoin/",
+              "tx_page": "https://explorer.anode.team/main/mucoin/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -33079,7 +33226,6 @@
               "isFeeToken": false,
               "networkName": "Neutron",
               "chainId": "neutron-1",
-              "coinGeckoId": "astroport-fi",
               "price": 0,
               "originDenom": "cw20:terra1nsuqsk6kh58ulczatwev87ttq2z6r3pusulg9r24mfj2fvtzd4uq3exn26",
               "originChainId": "phoenix-1",
@@ -33776,7 +33922,6 @@
               "isFeeToken": false,
               "networkName": "Neutron",
               "chainId": "neutron-1",
-              "coinGeckoId": "bitcoin",
               "price": 0,
               "originDenom": "sat",
               "originChainId": "bitcoin-mainnet",
@@ -35040,7 +35185,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/stride/images/stosmo.png",
               "symbol": "stOSMO",
-              "name": "Stride Staked OSMO",
+              "name": "Osmosis",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Nolus",
@@ -35206,7 +35351,6 @@
               "isFeeToken": false,
               "networkName": "Nolus",
               "chainId": "pirin-1",
-              "coinGeckoId": "stkatom",
               "price": 0,
               "originDenom": "ibc/CAA179E40F0266B0B29FB5EAA288FB9212E628822265D4141EBD1C47C3CBFCBC",
               "originChainId": "osmosis-1",
@@ -35332,7 +35476,6 @@
               "isFeeToken": false,
               "networkName": "Nolus",
               "chainId": "pirin-1",
-              "coinGeckoId": "osmosis-allbtc",
               "price": 0,
               "originDenom": "factory/osmo1z6r6qdknhgsc0zeracktgpcxf43j6sekq07nw8sxduc9lg0qjjlqfu25e3/alloyed/allBTC",
               "originChainId": "osmosis-1",
@@ -35350,7 +35493,6 @@
               "isFeeToken": false,
               "networkName": "Nolus",
               "chainId": "pirin-1",
-              "coinGeckoId": "osmosis-allsol",
               "price": 0,
               "originDenom": "factory/osmo1n3n75av8awcnw4jl62n3l48e6e4sxqmaf97w5ua6ddu4s475q5qq9udvx4/alloyed/allSOL",
               "originChainId": "osmosis-1",
@@ -35421,7 +35563,6 @@
               "isFeeToken": false,
               "networkName": "Nolus",
               "chainId": "pirin-1",
-              "coinGeckoId": "osmosis-alleth",
               "price": 0,
               "originDenom": "factory/osmo1k6c8jln7ejuqwtqmay3yvzrg3kueaczl96pk067ldg8u835w0yhsw27twm/alloyed/allETH",
               "originChainId": "osmosis-1",
@@ -35439,7 +35580,6 @@
               "isFeeToken": false,
               "networkName": "Nolus",
               "chainId": "pirin-1",
-              "coinGeckoId": "babylon",
               "price": 0,
               "originDenom": "ibc/EC3A4ACBA1CFBEE698472D3563B70985AEA5A7144C319B61B3EBDFB57B5E1535",
               "originChainId": "osmosis-1",
@@ -36361,7 +36501,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/akash/images/akt.png",
               "symbol": "AKT",
-              "name": "Akash Network",
+              "name": "Akash",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "OmniFlix",
@@ -36825,6 +36965,10 @@
               "provider": "Kynraze"
             },
             {
+              "address": "https://oraichain.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/oraichain",
               "provider": "cosmos.directory"
             }
@@ -36853,6 +36997,10 @@
             {
               "address": "https://oraichain-api.kynraze.com",
               "provider": "Kynraze"
+            },
+            {
+              "address": "https://oraichain.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/oraichain",
@@ -36909,6 +37057,11 @@
               "kind": "moon-runners",
               "url": "https://moon-runners.net/oraichain/mainnet",
               "tx_page": "https://moon-runners.net/oraichain/mainnet/finder?search=${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/oraichain/",
+              "tx_page": "https://explorer.anode.team/main/oraichain/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -38001,6 +38154,10 @@
               "provider": "Polkachu"
             },
             {
+              "address": "https://osmosis.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/osmosis",
               "provider": "cosmos.directory"
             },
@@ -38033,6 +38190,10 @@
             {
               "address": "https://osmosis.api.pocket.network",
               "provider": "Pocket Network"
+            },
+            {
+              "address": "https://osmosis.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/osmosis",
@@ -38118,6 +38279,11 @@
               "kind": "Kynraze Explorer",
               "url": "https://explorer.kynraze.com/osmosis",
               "tx_page": "https://explorer.kynraze.com/osmosis/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/osmosis/",
+              "tx_page": "https://explorer.anode.team/main/osmosis/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -38281,7 +38447,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/atom.png",
               "symbol": "ATOM",
-              "name": "Cosmos Hub Atom",
+              "name": "Cosmos Hub",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -38299,7 +38465,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cronos/images/cro.svg",
               "symbol": "CRO",
-              "name": "Cronos",
+              "name": "Cronos POS Chain",
               "exponent": 8,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -38368,7 +38534,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/terra/images/luna.png",
               "symbol": "LUNC",
-              "name": "Luna Classic",
+              "name": "Terra Classic",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -38570,7 +38736,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "pstake-finance",
               "price": 0,
               "originDenom": "ibc/A6E3AF63B3C906416A9AF7A556C59EA4BD50E617EFFE6299B99700CCB780E444",
               "originChainId": "core-1",
@@ -38583,7 +38748,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/akash/images/akt.png",
               "symbol": "AKT",
-              "name": "Akash Network",
+              "name": "Akash",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -38601,7 +38766,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/regen/images/regen.png",
               "symbol": "REGEN",
-              "name": "Regen Network",
+              "name": "Regen",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -38660,7 +38825,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "iris-network",
               "price": 0,
               "originDenom": "uiris",
               "originChainId": "irishub-2",
@@ -38742,7 +38906,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/impacthub/images/ixo.png",
               "symbol": "IXO",
-              "name": "IXO",
+              "name": "Impact Hub",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -38883,7 +39047,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/lumnetwork/images/lum.png",
               "symbol": "LUM",
-              "name": "Lum",
+              "name": "Lum Network",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -38988,7 +39152,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/konstellation/images/darc.png",
               "symbol": "DARC",
-              "name": "DARC",
+              "name": "Konstellation",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -39005,7 +39169,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/umee/images/umee.png",
               "symbol": "UMEE",
-              "name": "Umee",
+              "name": "UX Chain",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -39022,7 +39186,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/gravitybridge/images/grav.png",
               "symbol": "GRAV",
-              "name": "Graviton",
+              "name": "Gravity Bridge",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -39402,7 +39566,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/provenance/images/prov.png",
               "symbol": "HASH",
-              "name": "Hash",
+              "name": "Provenance",
               "exponent": 9,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -39522,7 +39686,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/luna.png",
               "symbol": "LUNA",
-              "name": "Luna",
+              "name": "Terra",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -39540,7 +39704,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/rizon/images/atolo.png",
               "symbol": "ATOLO",
-              "name": "Rizon Chain",
+              "name": "Rizon",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -39768,7 +39932,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/odin/images/odin.png",
               "symbol": "ODIN",
-              "name": "ODIN",
+              "name": "Odin Protocol",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -39904,7 +40068,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/lumenx/images/lumen.png",
               "symbol": "LUMEN",
-              "name": "LUMEN",
+              "name": "LumenX",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -40271,7 +40435,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/unification/images/fund.png",
               "symbol": "FUND",
-              "name": "Unification Network",
+              "name": "Unification",
               "exponent": 9,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -40428,7 +40592,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/acrechain/images/acre.png",
               "symbol": "ACRE",
-              "name": "Acre",
+              "name": "Acrechain",
               "exponent": 18,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -40480,7 +40644,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/medasdigital/images/medas.png",
               "symbol": "MEDAS",
-              "name": "Medas Digital",
+              "name": "Medas Digital Network",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -40519,7 +40683,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "amberdao",
               "price": 0,
               "originDenom": "cw20:secret1s09x2xvfd2lp2skgzm29w2xtena7s8fq98v852",
               "originChainId": "secret-4",
@@ -40532,7 +40695,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/onomy/images/nom.png",
               "symbol": "NOM",
-              "name": "Nom",
+              "name": "Onomy",
               "exponent": 18,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -40567,7 +40730,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/dyson/images/dys.png",
               "symbol": "DYS",
-              "name": "Dys",
+              "name": "Dyson Protocol",
               "exponent": 0,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -40926,7 +41089,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/arkh/images/arkh.png",
               "symbol": "ARKH",
-              "name": "Arkh",
+              "name": "Arkhadian",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -40977,7 +41140,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/migaloo/images/white-whale.png",
               "symbol": "WHALE",
-              "name": "Whale",
+              "name": "Migaloo",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -41199,7 +41362,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/omniflixhub/images/flix.png",
               "symbol": "FLIX",
-              "name": "Flix",
+              "name": "OmniFlix",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -41531,7 +41694,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/gitopia/images/lore.png",
               "symbol": "LORE",
-              "name": "LORE",
+              "name": "Gitopia",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -41688,7 +41851,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/composable/images/pica.svg",
               "symbol": "PICA",
-              "name": "Pica",
+              "name": "Picasso",
               "exponent": 12,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -41747,7 +41910,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/quasar/images/quasar.png",
               "symbol": "QSR.legacy",
-              "name": "Quasar (legacy)",
+              "name": "Quasar",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -41782,7 +41945,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/empowerchain/images/mpwr.svg",
               "symbol": "MPWR",
-              "name": "MPWR",
+              "name": "EmpowerChain",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -42273,7 +42436,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/stafihub/images/fis.svg",
               "symbol": "FIS",
-              "name": "FIS",
+              "name": "StaFi Hub",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -42549,7 +42712,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/qwoyn/images/qwoyn.png",
               "symbol": "QWOYN",
-              "name": "Qwoyn Network",
+              "name": "Qwoyn",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -42806,7 +42969,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/haqq/images/islm.png",
               "symbol": "ISLM",
-              "name": "Islamic Coin",
+              "name": "Haqq Network",
               "exponent": 18,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -42910,7 +43073,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/nyx/images/nyx.png",
               "symbol": "NYX",
-              "name": "NYX",
+              "name": "Nym",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -43258,7 +43421,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "astroport-fi",
               "price": 0,
               "originDenom": "cw20:terra1nsuqsk6kh58ulczatwev87ttq2z6r3pusulg9r24mfj2fvtzd4uq3exn26",
               "originChainId": "phoenix-1",
@@ -43340,7 +43502,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/scorum/images/scr.png",
               "symbol": "SCR",
-              "name": "Scorum",
+              "name": "Scorum Network",
               "exponent": 9,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -43357,7 +43519,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/chain4energy/images/c4e.png",
               "symbol": "C4E",
-              "name": "Chain4Energy",
+              "name": "C4E",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -43598,7 +43760,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/conscious/images/cvn.png",
               "symbol": "CVN",
-              "name": "Cvn",
+              "name": "ConsciousDAO",
               "exponent": 18,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -43739,7 +43901,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/dhealth/images/dhp.png",
               "symbol": "DHP",
-              "name": "Digital Health Point",
+              "name": "dHealth",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -43985,7 +44147,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "ethereum",
               "price": 0,
               "originDenom": "ibc/F9D075D4079FC56A9C49B601E54A45292C319D8B0E8CC0F8439041130AA7166C",
               "originChainId": "centauri-1",
@@ -44007,7 +44168,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "dai",
               "price": 0,
               "originDenom": "ibc/A342F6F8D1CDE1D934C50E8EAFF91E813D971E1BFEED7E557F1674E01004A533",
               "originChainId": "centauri-1",
@@ -44029,7 +44189,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "frax-share",
               "price": 0,
               "originDenom": "ibc/5F9BE030FC355733EC79307409FA98398BBFC747C9430B326C144A74F6808B29",
               "originChainId": "centauri-1",
@@ -44051,7 +44210,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "frax",
               "price": 0,
               "originDenom": "ibc/4F20D68B51ED559F99C3CD658383E91F45486D884BF546E7B25337A058562CDB",
               "originChainId": "centauri-1",
@@ -44073,7 +44231,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "tether",
               "price": 0,
               "originDenom": "ibc/37CC704EA53E96AB09A9C31D79142DE7DB252420F3AB18015F9870AE219947BD",
               "originChainId": "centauri-1",
@@ -44116,7 +44273,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "frax-ether",
               "price": 0,
               "originDenom": "ibc/458032E654E41DB91EF98F13E2CE4F9E0FE86BA3E0CDBEC074A854E9F5229A90",
               "originChainId": "centauri-1",
@@ -44138,7 +44294,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "staked-frax-ether",
               "price": 0,
               "originDenom": "ibc/4E0ECE7819D77B0F2B49F5C34B5E594A02D2BA8B1B0F103208F847B53EBFB69A",
               "originChainId": "centauri-1",
@@ -44433,7 +44588,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "curve-dao-token",
               "price": 0,
               "originDenom": "ibc/52C8C6197989684F891076F228F20CD1659AB6E1776E3B85E65CBBEC67DA5DED",
               "originChainId": "centauri-1",
@@ -44455,7 +44609,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "renzo-restaked-eth",
               "price": 0,
               "originDenom": "ibc/E317539F148285AAC77E7614101CBE94E20EDF169B233A5E0C867112972F9041",
               "originChainId": "centauri-1",
@@ -44477,7 +44630,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "ethena-usde",
               "price": 0,
               "originDenom": "ibc/FFD9EB71B4480ED4D73F7370A2AEBDB48447A0AAE27265F8060A957F0FF71983",
               "originChainId": "centauri-1",
@@ -44499,7 +44651,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "ethena",
               "price": 0,
               "originDenom": "ibc/B089810D5A6316AD5E9C7808733DC4AB11C7BA3033221D28711FC7206BACB929",
               "originChainId": "centauri-1",
@@ -44521,7 +44672,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "ether-fi-staked-eth",
               "price": 0,
               "originDenom": "ibc/34C23BA6BAA2EAE0199D85AD1E2E214F76B0BFAD42BF75542D15F71264EEB05B",
               "originChainId": "centauri-1",
@@ -44543,7 +44693,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "dinero-staked-eth",
               "price": 0,
               "originDenom": "ibc/36EF1EA47A09689C81D848B08E5240FA9FF13B17DB7DCF48B77D4D0D9B152821",
               "originChainId": "centauri-1",
@@ -44565,7 +44714,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "crvusd",
               "price": 0,
               "originDenom": "ibc/C9D79BE8E3E75CA2DFDC722C77D7B179C39A4802D59019C790A825FDE34B724A",
               "originChainId": "centauri-1",
@@ -44638,7 +44786,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "tether",
               "price": 0,
               "originDenom": "ibc/D105950618E47CA2AEC314282BC401625025F80A4F812808DEEBB1941C685575",
               "originChainId": "centauri-1",
@@ -44660,7 +44807,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "edgevana-staked-sol",
               "price": 0,
               "originDenom": "ibc/BADB5950C4A81AC201696EBCB33CD295137FA86F0AA620CDDE946D3700E0208C",
               "originChainId": "centauri-1",
@@ -44682,7 +44828,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "liquid-staking-token",
               "price": 0,
               "originDenom": "ibc/55F5B582483FEFA5422794292B079B4D49A5BAB9881E7C801F9F271F1D234F1D",
               "originChainId": "centauri-1",
@@ -44704,7 +44849,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "jito-staked-sol",
               "price": 0,
               "originDenom": "ibc/91A2FE07F8BDFC0552B1C9972FCCBF2CFD067DDE5F496D81E5132CE57762B0F2",
               "originChainId": "centauri-1",
@@ -44726,7 +44870,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "wrapped-solana",
               "price": 0,
               "originDenom": "ibc/2CC39C8141F257EBBA250F65B9D0F31DC8D153C225E51EC192DE6E3F65D43F0C",
               "originChainId": "centauri-1",
@@ -44783,7 +44926,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "whine-coin",
               "price": 0,
               "originDenom": "ibc/9D5DA3720001F91DD76B8F609A93F96688EC8185B54BF9A1A1450EB34FF2D912",
               "originChainId": "centauri-1",
@@ -45217,7 +45359,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/routerchain/images/router.png",
               "symbol": "ROUTE",
-              "name": "Router Chain",
+              "name": "Router Protocol",
               "exponent": 18,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -45360,7 +45502,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "unicorn-3",
               "price": 0,
               "originDenom": "ibc/586C150919550F6106711C7557DAAAEAB765DDF05648BAC0D96487AE90394BA1",
               "originChainId": "centauri-1",
@@ -45667,7 +45808,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/andromeda/images/andromeda-logo.png",
               "symbol": "ANDR",
-              "name": "Andr",
+              "name": "Andromeda",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -45821,7 +45962,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kimanetwork/images/kima.png",
               "symbol": "KIMA",
-              "name": "KIMA",
+              "name": "Kima Network",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -45907,7 +46048,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/int3face/images/int3.png",
               "symbol": "INT3",
-              "name": "Int3face Token",
+              "name": "Int3face",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -46214,7 +46355,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/atomone/images/atomone.png",
               "symbol": "ATONE",
-              "name": "Atone",
+              "name": "AtomOne",
               "exponent": 6,
               "isFeeToken": true,
               "networkName": "Osmosis",
@@ -46683,7 +46824,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kopi/images/kopi.svg",
               "symbol": "XKP",
-              "name": "XKP",
+              "name": "Kopi",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -47269,7 +47410,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/milkyway/images/milk.png",
               "symbol": "MILK",
-              "name": "Milk",
+              "name": "MilkyWay",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -47839,7 +47980,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/taketitan/images/taketitan.png",
               "symbol": "TITAN",
-              "name": "Titan",
+              "name": "TakeTitan",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -47907,7 +48048,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/hippoprotocol/images/logo.svg",
               "symbol": "HP",
-              "name": "Hippo",
+              "name": "Hippo Protocol",
               "exponent": 18,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -47959,7 +48100,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/qfs/images/qfs.png",
               "symbol": "QFS",
-              "name": "qfs",
+              "name": "Quantum Financial Systems",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -47993,7 +48134,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/symphony/images/mld.png",
               "symbol": "MLD",
-              "name": "Melody",
+              "name": "Symphony",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -48350,7 +48491,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/manifest/images/manifest.png",
               "symbol": "MFX",
-              "name": "Manifest Token",
+              "name": "Manifest",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -48435,7 +48576,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/lumera/images/lumera.png",
               "symbol": "LUME",
-              "name": "lume",
+              "name": "Lumera",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis",
@@ -48457,7 +48598,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "garudax",
               "price": 0,
               "originDenom": "cw20:terra12f3f5fzfzxckc0qlv3rmwwkjfhzevpwmx77345n0zuu2678vxf0sm6vvcw",
               "originChainId": "columbus-5",
@@ -48492,7 +48632,6 @@
               "isFeeToken": false,
               "networkName": "Osmosis",
               "chainId": "osmosis-1",
-              "coinGeckoId": "epix",
               "price": 0,
               "originDenom": "aepix",
               "originChainId": "epix_1916-1",
@@ -49296,7 +49435,6 @@
               "isFeeToken": false,
               "networkName": "Paxi",
               "chainId": "paxi-mainnet",
-              "coinGeckoId": "usd-coin",
               "price": 0,
               "originDenom": "uusdc",
               "originChainId": "noble-1",
@@ -49309,12 +49447,11 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/atom.png",
               "symbol": "ATOM",
-              "name": "Cosmos Hub Atom",
+              "name": "Cosmos Hub",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Paxi",
               "chainId": "paxi-mainnet",
-              "coinGeckoId": "cosmos",
               "price": 0,
               "originDenom": "uatom",
               "originChainId": "cosmoshub-4",
@@ -49332,7 +49469,6 @@
               "isFeeToken": false,
               "networkName": "Paxi",
               "chainId": "paxi-mainnet",
-              "coinGeckoId": "osmosis",
               "price": 0,
               "originDenom": "uosmo",
               "originChainId": "osmosis-1",
@@ -49392,6 +49528,10 @@
               "provider": "Polkachu"
             },
             {
+              "address": "https://persistence.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/persistence",
               "provider": "cosmos.directory"
             }
@@ -49416,6 +49556,10 @@
             {
               "address": "https://persistence.api.pocket.network",
               "provider": "Pocket Network"
+            },
+            {
+              "address": "https://persistence.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://persistence-api.highstakes.ch",
@@ -49467,6 +49611,11 @@
               "kind": "moon-runners",
               "url": "https://moon-runners.net/persistence/mainnet",
               "tx_page": "https://moon-runners.net/persistence/mainnet/finder?search=${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/persistence/",
+              "tx_page": "https://explorer.anode.team/main/persistence/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -49685,7 +49834,6 @@
               "isFeeToken": false,
               "networkName": "Persistence",
               "chainId": "core-1",
-              "coinGeckoId": "shade-protocol",
               "price": 0,
               "originDenom": "cw20:secret153wu605vvp934xhd4k9dtd640zsep5jkesstdm",
               "originChainId": "secret-4",
@@ -49761,7 +49909,9 @@
             }
           },
           "features": [
-            "interchain-accounts"
+            "ibc-callbacks",
+            "interchain-accounts",
+            "cosmwasm"
           ]
         },
         "planq_7070-2": {
@@ -50397,6 +50547,10 @@
               "provider": "Kleomedes"
             },
             {
+              "address": "https://provenance.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/provenance",
               "provider": "cosmos.directory"
             }
@@ -50429,6 +50583,10 @@
             {
               "address": "https://provenance-api.kleomedes.network",
               "provider": "Kleomedes"
+            },
+            {
+              "address": "https://provenance.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/provenance",
@@ -50466,6 +50624,11 @@
               "kind": "moon-runners",
               "url": "https://moon-runners.net/provenance/mainnet",
               "tx_page": "https://moon-runners.net/provenance/mainnet/finder?search=${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/provenance/",
+              "tx_page": "https://explorer.anode.team/main/provenance/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -55600,6 +55763,10 @@
               "provider": "Kynraze"
             },
             {
+              "address": "https://realio.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/realio",
               "provider": "cosmos.directory"
             }
@@ -55612,6 +55779,10 @@
             {
               "address": "https://realio-api.kynraze.com",
               "provider": "Kynraze"
+            },
+            {
+              "address": "https://realio.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/realio",
@@ -55659,6 +55830,11 @@
               "kind": "Kynraze Explorer",
               "url": "https://explorer.kynraze.com/realio",
               "tx_page": "https://explorer.kynraze.com/realio/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/realio/",
+              "tx_page": "https://explorer.anode.team/main/realio/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -56405,7 +56581,6 @@
               "isFeeToken": false,
               "networkName": "Router Protocol",
               "chainId": "router_9600-1",
-              "coinGeckoId": "usd-coin",
               "price": 0,
               "originDenom": "uusdc",
               "originChainId": "noble-1",
@@ -56544,7 +56719,6 @@
               "isFeeToken": false,
               "networkName": "Safrochain",
               "chainId": "safrochain-1",
-              "coinGeckoId": "usd-coin",
               "price": 0,
               "originDenom": "uusdc",
               "originChainId": "noble-1",
@@ -56562,7 +56736,6 @@
               "isFeeToken": false,
               "networkName": "Safrochain",
               "chainId": "safrochain-1",
-              "coinGeckoId": "osmosis",
               "price": 0,
               "originDenom": "uosmo",
               "originChainId": "osmosis-1",
@@ -58190,6 +58363,10 @@
               "provider": "Polkachu"
             },
             {
+              "address": "https://shentu.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/shentu",
               "provider": "cosmos.directory"
             }
@@ -58218,6 +58395,10 @@
             {
               "address": "https://shentu.api.pocket.network",
               "provider": "Pocket Network"
+            },
+            {
+              "address": "https://shentu.api.m.anode.team",
+              "provider": "ANODE.TEAM"
             },
             {
               "address": "https://rest.cosmos.directory/shentu",
@@ -58280,6 +58461,11 @@
               "kind": "Kynraze Explorer",
               "url": "https://explorer.kynraze.com/shentu",
               "tx_page": "https://explorer.kynraze.com/shentu/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/shentu/",
+              "tx_page": "https://explorer.anode.team/main/shentu/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -59794,7 +59980,6 @@
               "isFeeToken": false,
               "networkName": "Stargaze",
               "chainId": "stargaze-1",
-              "coinGeckoId": "collateralized-debt-token",
               "price": 0,
               "originDenom": "factory/osmo1s794h9rxggytja3a4pmwul53u98k06zy2qtrdvjnfuxruh7s8yjs6cyxgd/ucdt",
               "originChainId": "osmosis-1",
@@ -59812,7 +59997,6 @@
               "isFeeToken": false,
               "networkName": "Stargaze",
               "chainId": "stargaze-1",
-              "coinGeckoId": "membrane",
               "price": 0,
               "originDenom": "factory/osmo1s794h9rxggytja3a4pmwul53u98k06zy2qtrdvjnfuxruh7s8yjs6cyxgd/umbrn",
               "originChainId": "osmosis-1",
@@ -66208,7 +66392,6 @@
               "isFeeToken": false,
               "networkName": "Terra Classic",
               "chainId": "columbus-5",
-              "coinGeckoId": "usd-coin",
               "price": 0,
               "originDenom": "uusdc",
               "originChainId": "noble-1",
@@ -67230,7 +67413,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/migaloo/images/white-whale.png",
               "symbol": "WHALE",
-              "name": "Whale",
+              "name": "Migaloo",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Terra",
@@ -67734,7 +67917,6 @@
               "isFeeToken": false,
               "networkName": "The Jay Network",
               "chainId": "thejaynetwork",
-              "coinGeckoId": "cosmos",
               "price": 0,
               "originDenom": "uatom",
               "originChainId": "cosmoshub-4",
@@ -67752,7 +67934,6 @@
               "isFeeToken": false,
               "networkName": "The Jay Network",
               "chainId": "thejaynetwork",
-              "coinGeckoId": "celestia",
               "price": 0,
               "originDenom": "utia",
               "originChainId": "celestia",
@@ -68992,6 +69173,10 @@
               "provider": "Citizen Web3"
             },
             {
+              "address": "https://uptick.rpc.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rpc.cosmos.directory/uptick",
               "provider": "cosmos.directory"
             }
@@ -69034,6 +69219,10 @@
               "provider": "Citizen Web3"
             },
             {
+              "address": "https://uptick.api.m.anode.team",
+              "provider": "ANODE.TEAM"
+            },
+            {
               "address": "https://rest.cosmos.directory/uptick",
               "provider": "cosmos.directory"
             }
@@ -69074,6 +69263,11 @@
               "kind": "Sr20de",
               "url": "https://explorer.sr20de.xyz/uptick",
               "tx_page": "https://explorer.sr20de.xyz/uptick/tx/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/main/uptick/",
+              "tx_page": "https://explorer.anode.team/main/uptick/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -86249,7 +86443,7 @@
         },
         "2": {
           "chain_name": "exp",
-          "status": "live",
+          "status": "killed",
           "website": "https://expanse.tech",
           "network_level": "mainnet",
           "pretty_name": "Expanse Network",
@@ -109629,7 +109823,7 @@
         },
         "432": {
           "chain_name": "nutriemp",
-          "status": "live",
+          "status": "killed",
           "website": "https://nutriemp.com",
           "network_level": "mainnet",
           "pretty_name": "NutriEmp Chain",
@@ -109669,9 +109863,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -118520,7 +118714,7 @@
         },
         "1062": {
           "chain_name": "bighive",
-          "status": "live",
+          "status": "killed",
           "website": "https://bighive-beets.com",
           "network_level": "mainnet",
           "pretty_name": "Bighive Mainnet",
@@ -118557,9 +118751,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -123141,7 +123335,7 @@
         },
         "1425": {
           "chain_name": "onino",
-          "status": "live",
+          "status": "killed",
           "website": "https://onino.io",
           "network_level": "mainnet",
           "pretty_name": "ONINO Mainnet",
@@ -123181,8 +123375,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -128906,7 +129099,7 @@
         },
         "2027": {
           "chain_name": "gmb",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.crcfrcn.com",
           "network_level": "mainnet",
           "pretty_name": "CitizenChain",
@@ -128935,9 +129128,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -131733,7 +131926,7 @@
         },
         "2330": {
           "chain_name": "alt",
-          "status": "killed",
+          "status": "live",
           "website": "https://altcoinchain.org",
           "network_level": "mainnet",
           "pretty_name": "Altcoinchain",
@@ -131770,9 +131963,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -138277,11 +138470,10 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/3999.png",
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+                "rpc-probe"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -145844,7 +146036,7 @@
         },
         "6880": {
           "chain_name": "mtt-network",
-          "status": "live",
+          "status": "killed",
           "website": "https://mtt.network",
           "network_level": "mainnet",
           "pretty_name": "MTT Network",
@@ -145880,9 +146072,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -147926,7 +148118,7 @@
         },
         "7576": {
           "chain_name": "adil",
-          "status": "live",
+          "status": "killed",
           "website": "https://adilchain.io",
           "network_level": "mainnet",
           "pretty_name": "Adil Chain V2 Mainnet",
@@ -147966,8 +148158,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -149653,8 +149844,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -164287,9 +164477,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/11501.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -170272,7 +170462,7 @@
         },
         "21816": {
           "chain_name": "omc",
-          "status": "live",
+          "status": "killed",
           "website": "https://omchain.io",
           "network_level": "mainnet",
           "pretty_name": "omChain Mainnet",
@@ -171796,7 +171986,7 @@
         },
         "26483": {
           "chain_name": "ducatusx",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.ducatuscoins.com/ducatusx",
           "network_level": "mainnet",
           "pretty_name": "DucatusX",
@@ -171840,9 +172030,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -195918,7 +196108,7 @@
         },
         "140586": {
           "chain_name": "bexchain",
-          "status": "killed",
+          "status": "live",
           "website": "https://bexchain.com",
           "network_level": "mainnet",
           "pretty_name": "BEXChain",
@@ -195956,9 +196146,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -204676,7 +204866,7 @@
         },
         "777001": {
           "chain_name": "inkg",
-          "status": "killed",
+          "status": "live",
           "website": "https://inkg.org",
           "network_level": "mainnet",
           "pretty_name": "INKG Sovereign EVM",
@@ -204708,7 +204898,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -206996,7 +207187,7 @@
         },
         "1313114": {
           "chain_name": "etho",
-          "status": "live",
+          "status": "killed",
           "website": "https://ethoprotocol.com",
           "network_level": "mainnet",
           "pretty_name": "Etho Protocol",
@@ -207029,8 +207220,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -208521,7 +208711,7 @@
         },
         "5734951": {
           "chain_name": "jovay",
-          "status": "killed",
+          "status": "live",
           "website": "https://jovay.io",
           "network_level": "mainnet",
           "pretty_name": "Jovay Mainnet",
@@ -208554,7 +208744,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": true,
@@ -208995,7 +209186,7 @@
         },
         "7771777": {
           "chain_name": "vyo",
-          "status": "killed",
+          "status": "live",
           "website": "https://vyochain.com",
           "network_level": "mainnet",
           "pretty_name": "VALYGO Smartchain",
@@ -209036,9 +209227,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -209071,7 +209262,7 @@
         },
         "7773777": {
           "chain_name": "vyonft",
-          "status": "killed",
+          "status": "live",
           "website": "https://vyochain.com",
           "network_level": "mainnet",
           "pretty_name": "VALYGO NFT",
@@ -209112,9 +209303,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -468206,7 +468397,6 @@
               "isFeeToken": false,
               "networkName": "BitwayDevnet",
               "chainId": "bitway-devnet-1",
-              "coinGeckoId": "usd-coin",
               "price": 0,
               "originDenom": "uusdc",
               "originChainId": "grand-1",
@@ -468973,12 +469163,20 @@
             {
               "address": "https://rpc.cheqd.network",
               "provider": "cheqd"
+            },
+            {
+              "address": "https://cheqd.rpc.t.anode.team",
+              "provider": "ANODE.TEAM"
             }
           ],
           "rest_uris": [
             {
               "address": "https://api.cheqd.network",
               "provider": "cheqd"
+            },
+            {
+              "address": "https://cheqd.api.t.anode.team",
+              "provider": "ANODE.TEAM"
             }
           ],
           "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cheqd/images/cheq.png",
@@ -468987,6 +469185,11 @@
               "kind": "bigdipper",
               "url": "https://testnet-explorer.cheqd.io/",
               "tx_page": "https://testnet-explorer.cheqd.io/transactions/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/test/cheqd/",
+              "tx_page": "https://explorer.anode.team/test/cheqd/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -470922,12 +471125,20 @@
             {
               "address": "https://rpc-testnet.empe.io/",
               "provider": "empe"
+            },
+            {
+              "address": "https://empeiria.rpc.t.anode.team",
+              "provider": "ANODE.TEAM"
             }
           ],
           "rest_uris": [
             {
               "address": "https://lcd-testnet.empe.io/",
               "provider": "empe"
+            },
+            {
+              "address": "https://empeiria.api.t.anode.team",
+              "provider": "ANODE.TEAM"
             }
           ],
           "explorers": [
@@ -470935,6 +471146,11 @@
               "kind": "empe",
               "url": "https://explorer-testnet.empe.io",
               "tx_page": "https://explorer-testnet.empe.io/transactions/${txHash}"
+            },
+            {
+              "kind": "ANODE.TEAM",
+              "url": "https://explorer.anode.team/test/empeiria/",
+              "tx_page": "https://explorer.anode.team/test/empeiria/tx/${txHash}/"
             }
           ],
           "verification": {
@@ -474782,7 +474998,6 @@
               "isFeeToken": false,
               "networkName": "Lumera",
               "chainId": "lumera-testnet-2",
-              "coinGeckoId": "osmosis",
               "price": 0,
               "originDenom": "uosmo",
               "originChainId": "osmo-test-5",
@@ -476313,7 +476528,6 @@
               "isFeeToken": false,
               "networkName": "MANTRA Dukong Testnet",
               "chainId": "mantra-dukong-1",
-              "coinGeckoId": "usd-coin",
               "price": 0,
               "originDenom": "uusdc",
               "originChainId": "grand-1",
@@ -476348,7 +476562,6 @@
               "isFeeToken": false,
               "networkName": "MANTRA Dukong Testnet",
               "chainId": "mantra-dukong-1",
-              "coinGeckoId": "osmosis",
               "price": 0,
               "originDenom": "uosmo",
               "originChainId": "osmo-test-5",
@@ -478808,7 +479021,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/neutron/images/mars-token.png",
               "symbol": "MARS",
-              "name": "Mars",
+              "name": "Mars Hub Testnet",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis Testnet",
@@ -478843,7 +479056,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/akash/images/akt.png",
               "symbol": "AKT",
-              "name": "Akash Network",
+              "name": "Sandbox",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis Testnet",
@@ -478860,7 +479073,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kyve/images/kyve-token.png",
               "symbol": "KYVE",
-              "name": "KYVE",
+              "name": "KYVE Kaon",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis Testnet",
@@ -478895,7 +479108,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/persistence/images/xprt.png",
               "symbol": "XPRT",
-              "name": "Persistence",
+              "name": "Persistence Testnet",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis Testnet",
@@ -478913,7 +479126,7 @@
               "isIbc": true,
               "logo": "https://raw.githubusercontent.com/cosmos/chain-registry/master/saga/images/saga.png",
               "symbol": "TSAGA",
-              "name": "Saga",
+              "name": "Saga Testnet",
               "exponent": 6,
               "isFeeToken": false,
               "networkName": "Osmosis Testnet",
@@ -501716,7 +501929,7 @@
         },
         "1336": {
           "chain_name": "kiioro",
-          "status": "live",
+          "status": "killed",
           "website": "https://kiichain.io",
           "network_level": "testnet",
           "pretty_name": "Kii Testnet Oro",
@@ -501746,9 +501959,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/1336.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -518405,7 +518618,7 @@
         },
         "7575": {
           "chain_name": "tadil",
-          "status": "live",
+          "status": "killed",
           "website": "https://adilchain.io",
           "network_level": "testnet",
           "pretty_name": "ADIL Testnet",
@@ -518446,8 +518659,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -532642,7 +532854,7 @@
         },
         "33111": {
           "chain_name": "curtis",
-          "status": "live",
+          "status": "killed",
           "website": "https://curtis.hub.caldera.xyz",
           "network_level": "testnet",
           "pretty_name": "Curtis",
@@ -532679,9 +532891,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -535169,7 +535381,7 @@
         },
         "49797": {
           "chain_name": "tnrg",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.energi.world/",
           "network_level": "testnet",
           "pretty_name": "Energi Testnet",
@@ -535199,9 +535411,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -546098,7 +546310,7 @@
         },
         "123456": {
           "chain_name": "dadil",
-          "status": "live",
+          "status": "killed",
           "website": "https://adilchain.io",
           "network_level": "testnet",
           "pretty_name": "ADIL Devnet",
@@ -546138,8 +546350,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
