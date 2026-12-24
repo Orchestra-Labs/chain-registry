@@ -1,6 +1,6 @@
 {
   "sha": "eb19bb951978e27e2304db8453628a4905a2febf",
-  "lastUpdated": "2026-12-24T03:12:13.379Z",
+  "lastUpdated": "2026-12-24T03:14:49.307Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -20818,16 +20818,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.ankr.com/xdc",
-              "provider": "ankr"
-            },
-            {
               "address": "https://rpc.xdcrpc.com",
               "provider": "xdcrpc"
             },
             {
               "address": "https://erpc.xdcrpc.com",
               "provider": "xdcrpc"
+            },
+            {
+              "address": "https://rpc.ankr.com/xdc",
+              "provider": "ankr"
             },
             {
               "address": "https://erpc.xinfin.network",
@@ -35892,12 +35892,12 @@
               "provider": "filfox"
             },
             {
-              "address": "https://filecoin-mainnet.chainstacklabs.com/rpc/v1",
-              "provider": "chainstacklabs"
-            },
-            {
               "address": "https://filecoin.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://filecoin-mainnet.chainstacklabs.com/rpc/v1",
+              "provider": "chainstacklabs"
             }
           ],
           "rest_uris": [],
@@ -88797,12 +88797,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://evm.shidoscan.net",
-              "provider": "shidoscan"
-            },
-            {
               "address": "https://shido-mainnet-archive-lb-nw5es9.zeeve.net/USjg7xqUmCZ4wCsqEOOE/rpc",
               "provider": "zeeve"
+            },
+            {
+              "address": "https://evm.shidoscan.net",
+              "provider": "shidoscan"
             }
           ],
           "rest_uris": [],
