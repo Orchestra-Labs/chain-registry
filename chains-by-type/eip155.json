@@ -1,6 +1,6 @@
 {
   "sha": "eb19bb951978e27e2304db8453628a4905a2febf",
-  "lastUpdated": "2026-12-26T03:12:13.695Z",
+  "lastUpdated": "2026-12-26T03:14:48.121Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -49836,16 +49836,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.api.moonbeam.network",
-              "provider": "moonbeam"
-            },
-            {
               "address": "https://moonbeam.public.blastapi.io",
               "provider": "blastapi"
             },
             {
               "address": "https://moonbeam.api.onfinality.io/public",
               "provider": "onfinality"
+            },
+            {
+              "address": "https://rpc.api.moonbeam.network",
+              "provider": "moonbeam"
             },
             {
               "address": "https://moonbeam.unitedbloc.com",
@@ -50026,12 +50026,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.api.moonriver.moonbeam.network",
-              "provider": "moonbeam"
-            },
-            {
               "address": "https://moonriver.api.onfinality.io/public",
               "provider": "onfinality"
+            },
+            {
+              "address": "https://rpc.api.moonriver.moonbeam.network",
+              "provider": "moonbeam"
             },
             {
               "address": "https://moonriver.public.blastapi.io",
@@ -69398,16 +69398,16 @@
               "provider": "drpc"
             },
             {
-              "address": "https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
               "address": "https://api.blockvectra.com/v1/robinhood_mainnet/public",
               "provider": "blockvectra"
             },
             {
               "address": "https://robinhood.daybreak-rpc.network",
               "provider": "daybreak-rpc"
+            },
+            {
+              "address": "https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
             }
           ],
           "rest_uris": [],
@@ -79544,6 +79544,10 @@
               "provider": "baseazul"
             },
             {
+              "address": "https://xrpc.cl/base",
+              "provider": "xrpc"
+            },
+            {
               "address": "https://developer-access-mainnet.base.org/",
               "provider": "base"
             },
@@ -79554,10 +79558,6 @@
             {
               "address": "https://rpc.satelink.network/rpc/base",
               "provider": "satelink"
-            },
-            {
-              "address": "https://xrpc.cl/base",
-              "provider": "xrpc"
             }
           ],
           "rest_uris": [],
@@ -160272,12 +160272,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.api.moonbase.moonbeam.network",
-              "provider": "moonbeam"
-            },
-            {
               "address": "https://moonbeam-alpha.api.onfinality.io/public",
               "provider": "onfinality"
+            },
+            {
+              "address": "https://rpc.api.moonbase.moonbeam.network",
+              "provider": "moonbeam"
             },
             {
               "address": "https://moonbase-alpha.public.blastapi.io",
@@ -161238,12 +161238,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://injectiveevm-testnet-rpc.polkachu.com",
-              "provider": "polkachu"
-            },
-            {
               "address": "https://k8s.testnet.json-rpc.injective.network",
               "provider": "injective"
+            },
+            {
+              "address": "https://injectiveevm-testnet-rpc.polkachu.com",
+              "provider": "polkachu"
             }
           ],
           "rest_uris": [],
