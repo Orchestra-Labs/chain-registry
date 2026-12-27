@@ -1,6 +1,6 @@
 {
   "sha": "eb19bb951978e27e2304db8453628a4905a2febf",
-  "lastUpdated": "2026-12-26T03:14:48.121Z",
+  "lastUpdated": "2026-12-27T03:12:18.005Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -14900,7 +14900,7 @@
         },
         "2": {
           "chain_name": "exp",
-          "status": "killed",
+          "status": "live",
           "website": "https://expanse.tech",
           "network_level": "mainnet",
           "pretty_name": "Expanse Network",
@@ -24988,7 +24988,7 @@
         },
         "98": {
           "chain_name": "six",
-          "status": "live",
+          "status": "killed",
           "website": "https://six.network/",
           "network_level": "mainnet",
           "pretty_name": "Six Protocol",
@@ -38280,7 +38280,7 @@
         },
         "432": {
           "chain_name": "nutriemp",
-          "status": "killed",
+          "status": "live",
           "website": "https://nutriemp.com",
           "network_level": "mainnet",
           "pretty_name": "NutriEmp Chain",
@@ -38320,9 +38320,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -41528,7 +41528,7 @@
         },
         "698": {
           "chain_name": "Matchain",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.matchain.io",
           "network_level": "mainnet",
           "pretty_name": "Matchain",
@@ -41566,9 +41566,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -51791,7 +51791,7 @@
         },
         "1425": {
           "chain_name": "onino",
-          "status": "killed",
+          "status": "live",
           "website": "https://onino.io",
           "network_level": "mainnet",
           "pretty_name": "ONINO Mainnet",
@@ -51831,7 +51831,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -58647,7 +58648,7 @@
         },
         "2110": {
           "chain_name": "parallax",
-          "status": "killed",
+          "status": "live",
           "website": "https://parallaxprotocol.org",
           "network_level": "mainnet",
           "pretty_name": "Parallax",
@@ -58684,9 +58685,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -61245,7 +61246,7 @@
         },
         "2453": {
           "chain_name": "bilo",
-          "status": "live",
+          "status": "killed",
           "website": "https://explorer.bilo.network/#/hakkinda",
           "network_level": "mainnet",
           "pretty_name": "Bilo",
@@ -61282,9 +61283,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -61870,7 +61871,7 @@
         },
         "2583": {
           "chain_name": "blue",
-          "status": "live",
+          "status": "killed",
           "website": "https://chain.blue.org.mx",
           "network_level": "mainnet",
           "pretty_name": "BlueChain",
@@ -61899,9 +61900,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -65176,7 +65177,7 @@
         },
         "3424": {
           "chain_name": "EVOm",
-          "status": "killed",
+          "status": "live",
           "website": "https://evolveblockchain.io",
           "network_level": "mainnet",
           "pretty_name": "EVOLVE Mainnet",
@@ -65216,7 +65217,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -70494,7 +70496,7 @@
         },
         "5080": {
           "chain_name": "pzo",
-          "status": "killed",
+          "status": "live",
           "website": "https://pionechain.com",
           "network_level": "mainnet",
           "pretty_name": "Pione Zero",
@@ -70536,9 +70538,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -78299,7 +78301,8 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ]
+              ],
+              "note": "its RPC has no eth_sendRawTransaction"
             },
             "network_level": {
               "verified": false,
@@ -88703,7 +88706,7 @@
         },
         "9005": {
           "chain_name": "litho",
-          "status": "killed",
+          "status": "live",
           "website": "https://docs.litho.ai",
           "network_level": "mainnet",
           "pretty_name": "Lithosphere Mainnet",
@@ -88739,9 +88742,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -88842,7 +88845,7 @@
         },
         "9009": {
           "chain_name": "yo",
-          "status": "killed",
+          "status": "live",
           "website": "https://yochain.network",
           "network_level": "mainnet",
           "pretty_name": "YoChain",
@@ -88879,9 +88882,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -96932,7 +96935,7 @@
         },
         "19518": {
           "chain_name": "stc-mainnet",
-          "status": "killed",
+          "status": "live",
           "website": "https://smartenergypays.io/",
           "network_level": "mainnet",
           "pretty_name": "Smart Technology Chain Mainnet",
@@ -96969,9 +96972,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -100376,7 +100379,7 @@
         },
         "26262": {
           "chain_name": "bosa",
-          "status": "killed",
+          "status": "live",
           "website": "https://coinbosa.com",
           "network_level": "mainnet",
           "pretty_name": "Coinbosa Chain",
@@ -100406,9 +100409,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/26262.png",
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -119996,7 +119999,7 @@
         },
         "83592": {
           "chain_name": "ktn",
-          "status": "live",
+          "status": "killed",
           "website": "https://network.katronai.com",
           "network_level": "mainnet",
           "pretty_name": "Katron AI Mainnet",
@@ -120036,9 +120039,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -124563,7 +124566,7 @@
         },
         "140586": {
           "chain_name": "bexchain",
-          "status": "killed",
+          "status": "live",
           "website": "https://bexchain.com",
           "network_level": "mainnet",
           "pretty_name": "BEXChain",
@@ -124601,9 +124604,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -135433,7 +135436,7 @@
         },
         "1000001": {
           "chain_name": "wvm",
-          "status": "killed",
+          "status": "live",
           "website": "https://e-talk.xyz/webchain",
           "network_level": "mainnet",
           "pretty_name": "WebChain ETK",
@@ -135470,9 +135473,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -144560,7 +144563,7 @@
         },
         "3078101055": {
           "chain_name": "gut",
-          "status": "live",
+          "status": "killed",
           "website": "https://gut.network",
           "network_level": "mainnet",
           "pretty_name": "GUT Network",
@@ -144590,9 +144593,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/3078101055.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -186928,7 +186931,7 @@
         },
         "16869": {
           "chain_name": "tngrx",
-          "status": "killed",
+          "status": "live",
           "website": "https://nagara.network",
           "network_level": "testnet",
           "pretty_name": "Nagara Testnet",
@@ -186958,9 +186961,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -190748,7 +190751,7 @@
         },
         "28667": {
           "chain_name": "aton-lab",
-          "status": "killed",
+          "status": "live",
           "website": "https://aton-chain.com",
           "network_level": "testnet",
           "pretty_name": "ATON Lab",
@@ -190790,9 +190793,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -203037,7 +203040,7 @@
         },
         "99110": {
           "chain_name": "dorsen-test",
-          "status": "killed",
+          "status": "live",
           "website": "https://docs.dorsenscan.io",
           "network_level": "testnet",
           "pretty_name": "Dorsen Chain",
@@ -203074,9 +203077,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -219096,7 +219099,7 @@
         },
         "6281971": {
           "chain_name": "dogeos-chikyu",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.dogeos.com",
           "network_level": "testnet",
           "pretty_name": "DogeOS Chikyu Testnet",
@@ -219138,9 +219141,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -220299,9 +220302,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
