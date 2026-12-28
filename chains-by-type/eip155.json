@@ -1,6 +1,6 @@
 {
   "sha": "eb19bb951978e27e2304db8453628a4905a2febf",
-  "lastUpdated": "2026-12-27T03:14:53.517Z",
+  "lastUpdated": "2026-12-28T03:12:01.512Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -14900,7 +14900,7 @@
         },
         "2": {
           "chain_name": "exp",
-          "status": "live",
+          "status": "killed",
           "website": "https://expanse.tech",
           "network_level": "mainnet",
           "pretty_name": "Expanse Network",
@@ -47170,7 +47170,7 @@
         },
         "1062": {
           "chain_name": "bighive",
-          "status": "killed",
+          "status": "live",
           "website": "https://bighive-beets.com",
           "network_level": "mainnet",
           "pretty_name": "Bighive Mainnet",
@@ -47207,9 +47207,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -51791,7 +51791,7 @@
         },
         "1425": {
           "chain_name": "onino",
-          "status": "live",
+          "status": "killed",
           "website": "https://onino.io",
           "network_level": "mainnet",
           "pretty_name": "ONINO Mainnet",
@@ -51831,8 +51831,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -60383,7 +60382,7 @@
         },
         "2330": {
           "chain_name": "alt",
-          "status": "live",
+          "status": "killed",
           "website": "https://altcoinchain.org",
           "network_level": "mainnet",
           "pretty_name": "Altcoinchain",
@@ -60420,9 +60419,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -60673,7 +60672,7 @@
         },
         "2355": {
           "chain_name": "silicon-zk",
-          "status": "killed",
+          "status": "live",
           "website": "https://docs.silicon.network",
           "network_level": "mainnet",
           "pretty_name": "Silicon zkEVM",
@@ -60713,9 +60712,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -65249,7 +65248,7 @@
         },
         "3501": {
           "chain_name": "JFIN",
-          "status": "live",
+          "status": "killed",
           "website": "https://jfinchain.com",
           "network_level": "mainnet",
           "pretty_name": "JFIN Chain",
@@ -65288,8 +65287,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -74837,7 +74835,7 @@
         },
         "6999": {
           "chain_name": "psc",
-          "status": "live",
+          "status": "killed",
           "website": "https://www.polysmartchain.com/",
           "network_level": "mainnet",
           "pretty_name": "PolySmartChain",
@@ -74874,9 +74872,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -75586,9 +75584,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -76846,7 +76844,7 @@
         },
         "7676": {
           "chain_name": "rnr",
-          "status": "live",
+          "status": "killed",
           "website": "https://racaille.dev",
           "network_level": "mainnet",
           "pretty_name": "Racaille Smart Chain",
@@ -76883,9 +76881,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -78301,8 +78299,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -97704,7 +97701,7 @@
         },
         "20250": {
           "chain_name": "nch",
-          "status": "killed",
+          "status": "live",
           "website": "https://cheeseblockchain.com",
           "network_level": "mainnet",
           "pretty_name": "CHEESE Blockchain Mainnet",
@@ -97741,9 +97738,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -115653,7 +115650,7 @@
         },
         "61803": {
           "chain_name": "Etica",
-          "status": "live",
+          "status": "killed",
           "website": "https://eticaprotocol.org",
           "network_level": "mainnet",
           "pretty_name": "Etica Mainnet",
@@ -115694,9 +115691,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -121631,9 +121628,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -124566,7 +124563,7 @@
         },
         "140586": {
           "chain_name": "bexchain",
-          "status": "live",
+          "status": "killed",
           "website": "https://bexchain.com",
           "network_level": "mainnet",
           "pretty_name": "BEXChain",
@@ -124604,9 +124601,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -126211,9 +126208,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -135644,7 +135641,7 @@
         },
         "1313114": {
           "chain_name": "etho",
-          "status": "live",
+          "status": "killed",
           "website": "https://ethoprotocol.com",
           "network_level": "mainnet",
           "pretty_name": "Etho Protocol",
@@ -135677,8 +135674,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -137169,7 +137165,7 @@
         },
         "5734951": {
           "chain_name": "jovay",
-          "status": "live",
+          "status": "killed",
           "website": "https://jovay.io",
           "network_level": "mainnet",
           "pretty_name": "Jovay Mainnet",
@@ -137202,8 +137198,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": true,
