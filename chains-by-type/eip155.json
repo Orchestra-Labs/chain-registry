@@ -74858,15 +74858,15 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://seed0.polysmartchain.com/",
-              "provider": "polysmartchain"
-            },
-            {
               "address": "https://seed1.polysmartchain.com/",
               "provider": "polysmartchain"
             },
             {
               "address": "https://seed2.polysmartchain.com/",
+              "provider": "polysmartchain"
+            },
+            {
+              "address": "https://seed0.polysmartchain.com/",
               "provider": "polysmartchain"
             }
           ],
@@ -174871,10 +174871,6 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://opbnb-testnet-rpc.bnbchain.org",
-              "provider": "bnbchain"
-            },
-            {
               "address": "https://opbnb-testnet-rpc.publicnode.com",
               "provider": "publicnode"
             },
@@ -174885,6 +174881,10 @@
             {
               "address": "https://opbnb-testnet.nodereal.io/v1/e9a36765eb8a40b9bd12e680a1fd2bc5",
               "provider": "nodereal"
+            },
+            {
+              "address": "https://opbnb-testnet-rpc.bnbchain.org",
+              "provider": "bnbchain"
             }
           ],
           "rest_uris": [],
