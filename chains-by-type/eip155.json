@@ -19502,10 +19502,6 @@
               "provider": "flare"
             },
             {
-              "address": "https://rpc.au.cc/songbird",
-              "provider": "au"
-            },
-            {
               "address": "https://01-vinthill-006-02.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
@@ -19516,6 +19512,10 @@
             {
               "address": "https://01-gravelines-006-01.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
+            },
+            {
+              "address": "https://rpc.au.cc/songbird",
+              "provider": "au"
             },
             {
               "address": "https://songbird.enosys.global/ext/C/rpc",
@@ -20818,12 +20818,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.ankr.com/xdc",
-              "provider": "ankr"
-            },
-            {
               "address": "https://rpc.xdcrpc.com",
               "provider": "xdcrpc"
+            },
+            {
+              "address": "https://rpc.ankr.com/xdc",
+              "provider": "ankr"
             },
             {
               "address": "https://erpc.xdcrpc.com",
@@ -28685,11 +28685,11 @@
               "provider": "d-bis"
             },
             {
-              "address": "https://rpc.public-0138.defi-oracle.io",
+              "address": "https://rpc.defi-oracle.io",
               "provider": "defi-oracle"
             },
             {
-              "address": "https://rpc.defi-oracle.io",
+              "address": "https://rpc.public-0138.defi-oracle.io",
               "provider": "defi-oracle"
             }
           ],
@@ -49127,7 +49127,8 @@
               "originChainId": "1214",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/1214.png"
         },
         "1215": {
           "chain_name": "ADF",
@@ -60695,12 +60696,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://silicon-mainnet.nodeinfra.com",
-              "provider": "nodeinfra"
-            },
-            {
               "address": "https://rpc.silicon.network",
               "provider": "silicon"
+            },
+            {
+              "address": "https://silicon-mainnet.nodeinfra.com",
+              "provider": "nodeinfra"
             }
           ],
           "rest_uris": [],
@@ -74859,15 +74860,15 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://seed0.polysmartchain.com/",
+              "provider": "polysmartchain"
+            },
+            {
               "address": "https://seed1.polysmartchain.com/",
               "provider": "polysmartchain"
             },
             {
               "address": "https://seed2.polysmartchain.com/",
-              "provider": "polysmartchain"
-            },
-            {
-              "address": "https://seed0.polysmartchain.com/",
               "provider": "polysmartchain"
             }
           ],
@@ -164811,16 +164812,16 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.adiri.tel",
-              "provider": "adiri"
-            },
-            {
               "address": "https://rpc.adiri.telcoin.network",
               "provider": "telcoin"
             },
             {
               "address": "https://adiri.rpc.telcoin.network",
               "provider": "telcoin"
+            },
+            {
+              "address": "https://rpc.adiri.tel",
+              "provider": "adiri"
             }
           ],
           "rest_uris": [],
@@ -199949,12 +199950,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://polygon-amoy.drpc.org",
-              "provider": "drpc"
-            },
-            {
               "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
               "provider": "blockreq"
+            },
+            {
+              "address": "https://polygon-amoy.drpc.org",
+              "provider": "drpc"
             },
             {
               "address": "https://rpc.satelink.network/rpc/amoy",
