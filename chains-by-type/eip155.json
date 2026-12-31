@@ -19503,6 +19503,10 @@
               "provider": "flare"
             },
             {
+              "address": "https://rpc.au.cc/songbird",
+              "provider": "au"
+            },
+            {
               "address": "https://01-vinthill-006-02.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
             },
@@ -19513,10 +19517,6 @@
             {
               "address": "https://01-gravelines-006-01.rpc.tatum.io/ext/bc/C/rpc",
               "provider": "tatum"
-            },
-            {
-              "address": "https://rpc.au.cc/songbird",
-              "provider": "au"
             },
             {
               "address": "https://songbird.enosys.global/ext/C/rpc",
@@ -20819,12 +20819,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.xdcrpc.com",
-              "provider": "xdcrpc"
-            },
-            {
               "address": "https://rpc.ankr.com/xdc",
               "provider": "ankr"
+            },
+            {
+              "address": "https://rpc.xdcrpc.com",
+              "provider": "xdcrpc"
             },
             {
               "address": "https://erpc.xdcrpc.com",
@@ -28686,11 +28686,11 @@
               "provider": "d-bis"
             },
             {
-              "address": "https://rpc.defi-oracle.io",
+              "address": "https://rpc.public-0138.defi-oracle.io",
               "provider": "defi-oracle"
             },
             {
-              "address": "https://rpc.public-0138.defi-oracle.io",
+              "address": "https://rpc.defi-oracle.io",
               "provider": "defi-oracle"
             }
           ],
@@ -35888,16 +35888,16 @@
               "provider": "ankr"
             },
             {
-              "address": "https://filfox.info/rpc/v1",
-              "provider": "filfox"
-            },
-            {
               "address": "https://filecoin.drpc.org",
               "provider": "drpc"
             },
             {
               "address": "https://filecoin-mainnet.chainstacklabs.com/rpc/v1",
               "provider": "chainstacklabs"
+            },
+            {
+              "address": "https://filfox.info/rpc/v1",
+              "provider": "filfox"
             }
           ],
           "rest_uris": [],
@@ -40096,12 +40096,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://mainnet.rpc.river.build",
-              "provider": "river"
-            },
-            {
               "address": "https://towns-mainnet.calderachain.xyz/http",
               "provider": "calderachain"
+            },
+            {
+              "address": "https://mainnet.rpc.river.build",
+              "provider": "river"
             }
           ],
           "rest_uris": [],
@@ -74146,12 +74146,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://vexascan.com/rpc",
-              "provider": "vexascan"
-            },
-            {
               "address": "https://api.windcrypto.com/rpc",
               "provider": "windcrypto"
+            },
+            {
+              "address": "https://vexascan.com/rpc",
+              "provider": "vexascan"
             }
           ],
           "rest_uris": [],
@@ -140082,12 +140082,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.ma-chain.xyz",
-              "provider": "ma-chain"
-            },
-            {
               "address": "https://madataseed.xyz",
               "provider": "madataseed"
+            },
+            {
+              "address": "https://rpc.ma-chain.xyz",
+              "provider": "ma-chain"
             },
             {
               "address": "https://maclive.info",
@@ -141608,7 +141608,8 @@
               "originChainId": "192837465",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/192837465.png"
         },
         "203204205": {
           "chain_name": "myrxpq",
@@ -164814,16 +164815,16 @@
           ],
           "rpc_uris": [
             {
+              "address": "https://rpc.adiri.tel",
+              "provider": "adiri"
+            },
+            {
               "address": "https://rpc.adiri.telcoin.network",
               "provider": "telcoin"
             },
             {
               "address": "https://adiri.rpc.telcoin.network",
               "provider": "telcoin"
-            },
-            {
-              "address": "https://rpc.adiri.tel",
-              "provider": "adiri"
             }
           ],
           "rest_uris": [],
@@ -191170,7 +191171,8 @@
               "originChainId": "30067",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/30067.png"
         },
         "30103": {
           "chain_name": "ceri",
@@ -199952,12 +199954,12 @@
               "provider": "publicnode"
             },
             {
-              "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
-              "provider": "blockreq"
-            },
-            {
               "address": "https://polygon-amoy.drpc.org",
               "provider": "drpc"
+            },
+            {
+              "address": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
+              "provider": "blockreq"
             },
             {
               "address": "https://rpc.satelink.network/rpc/amoy",
@@ -224286,7 +224288,8 @@
               "originChainId": "356256156",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/356256156.png"
         },
         "420420417": {
           "chain_name": "pas",
