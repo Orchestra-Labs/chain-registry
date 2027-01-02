@@ -60622,12 +60622,12 @@
           ],
           "rpc_uris": [
             {
-              "address": "https://rpc.silicon.network",
-              "provider": "silicon"
-            },
-            {
               "address": "https://silicon-mainnet.nodeinfra.com",
               "provider": "nodeinfra"
+            },
+            {
+              "address": "https://rpc.silicon.network",
+              "provider": "silicon"
             }
           ],
           "rest_uris": [],
@@ -129859,7 +129859,8 @@
               "originChainId": "404040",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/404040.png"
         },
         "411994": {
           "chain_name": "pln",
@@ -171978,7 +171979,8 @@
               "originChainId": "4141",
               "tokenType": "native"
             }
-          }
+          },
+          "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/testnet/eip155/4141.png"
         },
         "4157": {
           "chain_name": "crossfi-testnet",
