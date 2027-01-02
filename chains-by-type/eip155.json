@@ -1,6 +1,6 @@
 {
   "sha": "9c935acb99dcd7deb4196182e0bb299618fe1f63",
-  "lastUpdated": "2027-01-01T03:12:08.338Z",
+  "lastUpdated": "2027-01-02T03:11:50.237Z",
   "data": {
     "mainnet": {
       "eip155": {
@@ -14900,7 +14900,7 @@
         },
         "2": {
           "chain_name": "exp",
-          "status": "live",
+          "status": "killed",
           "website": "https://expanse.tech",
           "network_level": "mainnet",
           "pretty_name": "Expanse Network",
@@ -14933,8 +14933,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -24989,7 +24988,7 @@
         },
         "98": {
           "chain_name": "six",
-          "status": "live",
+          "status": "killed",
           "website": "https://six.network/",
           "network_level": "mainnet",
           "pretty_name": "Six Protocol",
@@ -25048,78 +25047,6 @@
               "price": 0,
               "originDenom": "wei",
               "originChainId": "98",
-              "tokenType": "native"
-            }
-          }
-        },
-        "99": {
-          "chain_name": "poa",
-          "status": "killed",
-          "website": "https://poa.network",
-          "network_level": "mainnet",
-          "pretty_name": "POA Network Core",
-          "chain_type": "eip155",
-          "chain_id": "99",
-          "bech32_prefix": "",
-          "slip44": 178,
-          "fees": [
-            {
-              "denom": "wei",
-              "gasPriceStep": {
-                "low": 0.01,
-                "average": 0.025,
-                "high": 0.04
-              }
-            }
-          ],
-          "staking_denoms": [
-            "wei"
-          ],
-          "rpc_uris": [
-            {
-              "address": "https://core.poa.network",
-              "provider": "poa"
-            }
-          ],
-          "rest_uris": [],
-          "explorers": [
-            {
-              "kind": "blockscout",
-              "url": "https://blockscout.com/poa/core",
-              "tx_page": "https://blockscout.com/poa/core/tx/${txHash}"
-            }
-          ],
-          "verification": {
-            "chain_type": {
-              "verified": false,
-              "by": [
-                "ethereum-lists"
-              ]
-            },
-            "network_level": {
-              "verified": false,
-              "by": [
-                "chainlist.org",
-                "slip44"
-              ]
-            }
-          },
-          "assets": {
-            "wei": {
-              "denom": "wei",
-              "amount": "0",
-              "displayAmount": "0",
-              "isIbc": false,
-              "logo": "",
-              "symbol": "POA",
-              "name": "POA Network Core Ether",
-              "exponent": 18,
-              "isFeeToken": true,
-              "networkName": "POA Network Core",
-              "chainId": "99",
-              "price": 0,
-              "originDenom": "wei",
-              "originChainId": "99",
               "tokenType": "native"
             }
           }
@@ -33676,11 +33603,10 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+                "rpc-probe"
+              ]
             },
             "network_level": {
               "verified": true,
@@ -45283,7 +45209,7 @@
         },
         "970": {
           "chain_name": "ccn",
-          "status": "live",
+          "status": "killed",
           "website": "https://oortech.com",
           "network_level": "mainnet",
           "pretty_name": "Oort Mainnet",
@@ -45313,9 +45239,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/970.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -46878,7 +46804,7 @@
         },
         "1020": {
           "chain_name": "nura",
-          "status": "live",
+          "status": "killed",
           "website": "https://nurachain.net",
           "network_level": "mainnet",
           "pretty_name": "Nura Chain",
@@ -46915,9 +46841,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -47171,7 +47097,7 @@
         },
         "1062": {
           "chain_name": "bighive",
-          "status": "killed",
+          "status": "live",
           "website": "https://bighive-beets.com",
           "network_level": "mainnet",
           "pretty_name": "Bighive Mainnet",
@@ -47208,9 +47134,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -51793,7 +51719,7 @@
         },
         "1425": {
           "chain_name": "onino",
-          "status": "live",
+          "status": "killed",
           "website": "https://onino.io",
           "network_level": "mainnet",
           "pretty_name": "ONINO Mainnet",
@@ -51833,8 +51759,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -67064,9 +66989,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/4048.png",
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -76648,7 +76573,7 @@
         },
         "7599": {
           "chain_name": "skyx",
-          "status": "live",
+          "status": "killed",
           "website": "https://pro.skytradepro.com",
           "network_level": "mainnet",
           "pretty_name": "SkyX Network",
@@ -76678,9 +76603,9 @@
           "logo_uri": "https://raw.githubusercontent.com/Orchestra-Labs/chain-registry/main/logos/mainnet/eip155/7599.png",
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -95168,7 +95093,7 @@
         },
         "15551": {
           "chain_name": "loop",
-          "status": "live",
+          "status": "killed",
           "website": "http://theloopnetwork.org/",
           "network_level": "mainnet",
           "pretty_name": "LoopNetwork Mainnet",
@@ -95200,8 +95125,7 @@
               "verified": false,
               "by": [
                 "ethereum-lists"
-              ],
-              "note": "its RPC has no eth_sendRawTransaction"
+              ]
             },
             "network_level": {
               "verified": false,
@@ -97706,7 +97630,7 @@
         },
         "20250": {
           "chain_name": "nch",
-          "status": "live",
+          "status": "killed",
           "website": "https://cheeseblockchain.com",
           "network_level": "mainnet",
           "pretty_name": "CHEESE Blockchain Mainnet",
@@ -97743,9 +97667,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -130219,7 +130143,7 @@
         },
         "428428": {
           "chain_name": "ict",
-          "status": "killed",
+          "status": "live",
           "website": "https://incentium.org",
           "network_level": "mainnet",
           "pretty_name": "Incentium",
@@ -130248,9 +130172,9 @@
           "rest_uris": [],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -132166,6 +132090,11 @@
               "kind": "Blockscout",
               "url": "https://explorer.xai-chain.net",
               "tx_page": "https://explorer.xai-chain.net/tx/${txHash}"
+            },
+            {
+              "kind": "Codex Scan",
+              "url": "https://scan.codex.io/xai",
+              "tx_page": "https://scan.codex.io/xai/tx/${txHash}"
             }
           ],
           "verification": {
@@ -134568,7 +134497,7 @@
         },
         "888999": {
           "chain_name": "droox",
-          "status": "killed",
+          "status": "live",
           "website": "https://droox.app",
           "network_level": "mainnet",
           "pretty_name": "Droox Chain",
@@ -134605,9 +134534,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
@@ -138503,7 +138432,7 @@
         },
         "10241024": {
           "chain_name": "AlienX",
-          "status": "live",
+          "status": "killed",
           "website": "https://alienxchain.io/home",
           "network_level": "mainnet",
           "pretty_name": "AlienX Mainnet",
@@ -138540,9 +138469,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": true,
+              "verified": false,
               "by": [
-                "rpc-probe"
+                "ethereum-lists"
               ]
             },
             "network_level": {
@@ -139472,7 +139401,7 @@
         },
         "19880818": {
           "chain_name": "DBC",
-          "status": "killed",
+          "status": "live",
           "website": "https://www.deepbrainchain.org",
           "network_level": "mainnet",
           "pretty_name": "DeepBrainChain Mainnet",
@@ -139510,9 +139439,9 @@
           ],
           "verification": {
             "chain_type": {
-              "verified": false,
+              "verified": true,
               "by": [
-                "ethereum-lists"
+                "rpc-probe"
               ]
             },
             "network_level": {
